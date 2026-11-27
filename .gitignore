@@ -1,0 +1,49 @@
+# Local Vitis HLS / Eclipse state
+/.apc/
+/.settings/
+/.cproject
+/.project
+/.vitis_hls_log_all.xml
+**/.autopilot/
+**/.debug/
+**/.tcls/
+**/.Xil/
+
+# HLS build products; retain synthesis and simulation report directories
+**/csim/*
+!**/csim/report/
+**/syn/*
+!**/syn/report/
+**/sim/*
+!**/sim/report/
+
+# Implementation products; retain reports, including nested implementation runs
+**/impl/**
+!**/impl/**/
+!**/impl/**/report/**
+!**/impl/**/reports/**
+!**/impl/**/*.rpt
+
+# Generated solution viewer metadata
+/*/*_data.json
+
+# Tool logs, binaries and temporary files
+*.log
+*.jou
+*.str
+*.o
+*.obj
+*.a
+*.so
+*.exe
+*.bc
+*.wdb
+*.vcd
+*.tmp
+*.swp
+*.swo
+*~
+
+# Keep logs that serve as simulation / implementation reports
+!**/report/**/*.log
+!**/reports/**/*.log
