@@ -47,3 +47,7 @@
 # Keep logs that serve as simulation / implementation reports
 !**/report/**/*.log
 !**/reports/**/*.log
+
+__pycache__/
+*.pyc
+/software/outputs/
