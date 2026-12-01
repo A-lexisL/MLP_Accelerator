@@ -1,4 +1,4 @@
-#include "mlp.h"
+#include "../compute/mlp.h"
 
 #include <iostream>
 

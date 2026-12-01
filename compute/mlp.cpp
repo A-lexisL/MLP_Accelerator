@@ -1,7 +1,7 @@
 #include "mlp.h"
 
 static const mlp_data_t SIGMOID_TABLE[SIGMOID_SIZE] = {
-#include "sigmoid.csv"
+#include "../tests/sigmoid.csv"
 };
 
 static mlp_accumulator_data_t mlp_1st_layer_1d(const mlp_data_t input_vector[INPUT_SIZE], const mlp_data_t weight_vector[INPUT_SIZE+1]){

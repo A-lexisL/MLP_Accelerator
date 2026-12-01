@@ -80,7 +80,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--input-dir", type=Path,
-        default=software_dir.parent / "2.6 Starter Fixed" / "2.6 Starter Fixed",
+        default=software_dir.parent / "tests",
     )
     parser.add_argument("--output-dir", type=Path, default=software_dir)
     args = parser.parse_args()
