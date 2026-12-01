@@ -11,12 +11,12 @@ if {$action ni {csim synth cosim export}} {
 set project_dir [file dirname [file normalize [info script]]]
 open_project $project_dir
 set_top mlp
-add_files [file join $project_dir mlp.cpp]
-add_files [file join $project_dir mlp.h]
-add_files [file join $project_dir sigmoid.csv]
-add_files -tb [file join $project_dir test_mlp.cpp]
+add_files [file join $project_dir compute mlp.cpp]
+add_files [file join $project_dir compute mlp.h]
+add_files [file join $project_dir tests sigmoid.csv]
+add_files -tb [file join $project_dir tests test_mlp.cpp]
 foreach name {X.inc w_hid.inc w_out.inc labels.inc} {
-    add_files -tb [file join $project_dir $name]
+    add_files -tb [file join $project_dir tests $name]
 }
 open_solution "solution1" -flow_target vivado
 set_part {xc7z020clg400-1}

@@ -1,0 +1,148 @@
+INFO: [COSIM-47] Using XSIM for RTL simulation.
+INFO: [COSIM-14] Instrumenting C test bench ...
+   Build using "/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/tps/lnx64/gcc-8.3.0/bin/g++"
+   Compiling apatb_mlp_wrapper.cpp
+   Compiling mlp_wrapper.cpp_pre.cpp.tb.cpp
+   Compiling mlp.cpp_pre.cpp.tb.cpp
+   Compiling test_mlp_wrapper.cpp_pre.cpp.tb.cpp
+   Compiling apatb_mlp_wrapper_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM-302] Starting C TB testing ... 
+INFO: [COSIM-333] Generating C post check test bench ...
+INFO: [COSIM-12] Generating RTL test bench ...
+INFO: [COSIM-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM-323] Starting verilog simulation. 
+INFO: [COSIM-15] Starting XSIM ...
+INFO: [COSIM-316] Starting C post checking ...
+PASS: persistent input/weights, repeated inference and weight reload
+Vivado Simulator v2022.1.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: /home/lsr/Containers/vivado-2022.1-home/Xilinx/Vivado/2022.1/bin/unwrapped/lnx64.o/xelab xil_defaultlib.apatb_mlp_wrapper_top glbl -Oenable_linking_all_libraries -prj mlp_wrapper.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_20 -L floating_point_v7_1_14 --lib ieee_proposed=./ieee_proposed -s mlp_wrapper 
+Multi-threading is on. Using 10 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_mlp_wrapper_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_slave_control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_mul_8ns_8ns_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mul_8ns_8ns_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_urem_64s_4ns_3_68_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_urem_64s_4ns_3_68_1_divider
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_urem_64s_4ns_3_68_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_mac_muladd_8ns_8ns_16ns_17_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mac_muladd_8ns_8ns_16ns_17_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mac_muladd_8ns_8ns_16ns_17_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP_bkb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP_bkb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_stored_weights1_V_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_stored_weights1_V_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_stored_input_V_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_stored_input_V_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_hidden_matrix_V_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_hidden_matrix_V_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_control_s_axi
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_control_s_axi_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd0' [/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_control_s_axi.v:219]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd0' [/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_control_s_axi.v:239]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd1' [/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_control_s_axi.v:265]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd0' [/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper_control_s_axi.v:279]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.mlp_wrapper_stored_weights1_V_RA...
+Compiling module xil_defaultlib.mlp_wrapper_stored_input_V_RAM_A...
+Compiling module xil_defaultlib.mlp_wrapper_hidden_matrix_V_RAM_...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_mul_8ns_8ns_16_1_1(N...
+Compiling module xil_defaultlib.mlp_wrapper_mac_muladd_8ns_8ns_1...
+Compiling module xil_defaultlib.mlp_wrapper_mac_muladd_8ns_8ns_1...
+Compiling module xil_defaultlib.mlp_wrapper_flow_control_loop_pi...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_urem_64s_4ns_3_68_1_...
+Compiling module xil_defaultlib.mlp_wrapper_urem_64s_4ns_3_68_1(...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi_ram(ME...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi_ram(ME...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi_ram(DE...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi_ram(ME...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi
+Compiling module xil_defaultlib.mlp_wrapper
+Compiling module xil_defaultlib.AESL_axi_slave_control
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1063. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1072. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1113. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1180. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1189. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1230. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1297. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1306. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/AESL_axi_slave_control.v" Line 1347. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+Compiling module xil_defaultlib.nodf_module_intf
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=4)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_mlp_wrapper_top
+Compiling module work.glbl
+Built simulation snapshot mlp_wrapper
+
+****** xsim v2022.1.2 (64-bit)
+  **** SW Build 3605665 on Fri Aug  5 22:52:02 MDT 2022
+  **** IP Build 3603185 on Sat Aug  6 04:07:44 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/mlp_wrapper/xsim_script.tcl
+# xsim {mlp_wrapper} -autoloadwcfg -tclbatch {mlp_wrapper.tcl}
+Time resolution is 1 ps
+source mlp_wrapper.tcl
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 11 [0.00%] @ "125000"
+// RTL Simulation : 1 / 11 [48.23%] @ "22445000"
+// RTL Simulation : 2 / 11 [48.23%] @ "40085000"
+// RTL Simulation : 3 / 11 [48.23%] @ "57965000"
+// RTL Simulation : 4 / 11 [48.23%] @ "75605000"
+// RTL Simulation : 5 / 11 [48.23%] @ "98405000"
+// RTL Simulation : 6 / 11 [48.23%] @ "126605000"
+// RTL Simulation : 7 / 11 [48.23%] @ "150085000"
+// RTL Simulation : 8 / 11 [48.23%] @ "168005000"
+// RTL Simulation : 9 / 11 [48.23%] @ "191525000"
+// RTL Simulation : 10 / 11 [48.23%] @ "214325000"
+// RTL Simulation : 11 / 11 [100.00%] @ "231965000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 232025 ns : File "/home/lsr/project/learning/ece481/final_project/mlp/solution1/sim/verilog/mlp_wrapper.autotb.v" Line 323
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 15:28:15 2026...
+PASS: persistent input/weights, repeated inference and weight reload
+INFO: [COSIM-1000] *** C/RTL co-simulation finished: PASS ***

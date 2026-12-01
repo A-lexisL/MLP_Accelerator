@@ -1,8 +1,13 @@
 <AutoPilot:ProjectResources xmlns:AutoPilot="com.autoesl.autopilot.ui.directiveView">
     <sourceFile name="">
-        <directive functionName="mlp" label="" functionLabel="">
+        <directive functionName="mlp_wrapper" label="" functionLabel="">
             <pragma name="TOP">
-                <option name="name" value="mlp"/>
+                <option name="name" value="mlp_wrapper"/>
+            </pragma>
+        </directive>
+        <directive functionName="mlp_wrapper" label="" functionLabel="">
+            <pragma name="TOP">
+                <option name="name" value="mlp_wrapper"/>
             </pragma>
         </directive>
     </sourceFile>

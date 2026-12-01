@@ -6,7 +6,7 @@
         <unit>ns</unit>
         <ProductFamily>zynq</ProductFamily>
         <Part>xc7z020-clg400-1</Part>
-        <TopModelName>mlp</TopModelName>
+        <TopModelName>mlp_wrapper</TopModelName>
         <TargetClockPeriod>10.00</TargetClockPeriod>
         <ClockUncertainty>2.70</ClockUncertainty>
         <FlowTarget>vivado</FlowTarget>
@@ -15,26 +15,26 @@
         <PipelineType>no</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>6.508</EstimatedClockPeriod>
+            <EstimatedClockPeriod>6.952</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
-            <Best-caseLatency>593</Best-caseLatency>
-            <Average-caseLatency>593</Average-caseLatency>
+            <Best-caseLatency>1</Best-caseLatency>
+            <Average-caseLatency>190</Average-caseLatency>
             <Worst-caseLatency>593</Worst-caseLatency>
-            <Best-caseRealTimeLatency>5.930 us</Best-caseRealTimeLatency>
-            <Average-caseRealTimeLatency>5.930 us</Average-caseRealTimeLatency>
+            <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>1.900 us</Average-caseRealTimeLatency>
             <Worst-caseRealTimeLatency>5.930 us</Worst-caseRealTimeLatency>
-            <Interval-min>594</Interval-min>
+            <Interval-min>2</Interval-min>
             <Interval-max>594</Interval-max>
         </SummaryOfOverallLatency>
     </PerformanceEstimates>
     <AreaEstimates>
         <Resources>
-            <BRAM_18K>2</BRAM_18K>
+            <BRAM_18K>4</BRAM_18K>
             <DSP>5</DSP>
-            <FF>425</FF>
-            <LUT>1057</LUT>
+            <FF>9993</FF>
+            <LUT>8831</LUT>
             <URAM>0</URAM>
         </Resources>
         <AvailableResources>
@@ -47,8 +47,195 @@
     </AreaEstimates>
     <InterfaceSummary>
         <RtlPorts>
+            <name>s_axi_control_AWVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_AWREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_AWADDR</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>10</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_WVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_WREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_WDATA</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>32</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_WSTRB</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>4</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_ARVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_ARREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_ARADDR</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>10</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_RVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_RREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_RDATA</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>32</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_RRESP</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>2</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_BVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_BREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_BRESP</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>2</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
             <name>ap_clk</name>
-            <Object>mlp</Object>
+            <Object>mlp_wrapper</Object>
             <Type>return value</Type>
             <Scope/>
             <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -58,8 +245,8 @@
             <Attribute>control</Attribute>
         </RtlPorts>
         <RtlPorts>
-            <name>ap_rst</name>
-            <Object>mlp</Object>
+            <name>ap_rst_n</name>
+            <Object>mlp_wrapper</Object>
             <Type>return value</Type>
             <Scope/>
             <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -69,339 +256,63 @@
             <Attribute>control</Attribute>
         </RtlPorts>
         <RtlPorts>
-            <name>ap_start</name>
-            <Object>mlp</Object>
-            <Type>return value</Type>
-            <Scope/>
-            <IOProtocol>ap_ctrl_hs</IOProtocol>
-            <IOConfig/>
-            <Dir>in</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-        </RtlPorts>
-        <RtlPorts>
-            <name>ap_done</name>
-            <Object>mlp</Object>
+            <name>interrupt</name>
+            <Object>mlp_wrapper</Object>
             <Type>return value</Type>
             <Scope/>
             <IOProtocol>ap_ctrl_hs</IOProtocol>
             <IOConfig/>
             <Dir>out</Dir>
             <Bits>1</Bits>
-            <Attribute>control</Attribute>
-        </RtlPorts>
-        <RtlPorts>
-            <name>ap_idle</name>
-            <Object>mlp</Object>
-            <Type>return value</Type>
-            <Scope/>
-            <IOProtocol>ap_ctrl_hs</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-        </RtlPorts>
-        <RtlPorts>
-            <name>ap_ready</name>
-            <Object>mlp</Object>
-            <Type>return value</Type>
-            <Scope/>
-            <IOProtocol>ap_ctrl_hs</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-        </RtlPorts>
-        <RtlPorts>
-            <name>input_matrix_address0</name>
-            <Object>input_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>9</Bits>
-            <Attribute>address</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>input_matrix_ce0</name>
-            <Object>input_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>input_matrix_q0</name>
-            <Object>input_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>in</Dir>
-            <Bits>8</Bits>
-            <Attribute>data</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>input_matrix_address1</name>
-            <Object>input_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>9</Bits>
-            <Attribute>address</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>input_matrix_ce1</name>
-            <Object>input_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>input_matrix_q1</name>
-            <Object>input_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>in</Dir>
-            <Bits>8</Bits>
-            <Attribute>data</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix1_address0</name>
-            <Object>weight_matrix1</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>4</Bits>
-            <Attribute>address</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix1_ce0</name>
-            <Object>weight_matrix1</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix1_q0</name>
-            <Object>weight_matrix1</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>in</Dir>
-            <Bits>8</Bits>
-            <Attribute>data</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix1_address1</name>
-            <Object>weight_matrix1</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>4</Bits>
-            <Attribute>address</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix1_ce1</name>
-            <Object>weight_matrix1</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix1_q1</name>
-            <Object>weight_matrix1</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>in</Dir>
-            <Bits>8</Bits>
-            <Attribute>data</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix2_address0</name>
-            <Object>weight_matrix2</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>2</Bits>
-            <Attribute>address</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix2_ce0</name>
-            <Object>weight_matrix2</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix2_q0</name>
-            <Object>weight_matrix2</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>in</Dir>
-            <Bits>8</Bits>
-            <Attribute>data</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix2_address1</name>
-            <Object>weight_matrix2</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>2</Bits>
-            <Attribute>address</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix2_ce1</name>
-            <Object>weight_matrix2</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>weight_matrix2_q1</name>
-            <Object>weight_matrix2</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>in</Dir>
-            <Bits>8</Bits>
-            <Attribute>data</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>output_matrix_address0</name>
-            <Object>output_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>6</Bits>
-            <Attribute>address</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>output_matrix_ce0</name>
-            <Object>output_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>output_matrix_we0</name>
-            <Object>output_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>1</Bits>
-            <Attribute>control</Attribute>
-            <CType>int</CType>
-        </RtlPorts>
-        <RtlPorts>
-            <name>output_matrix_d0</name>
-            <Object>output_matrix</Object>
-            <Type>array</Type>
-            <Scope/>
-            <IOProtocol>ap_memory</IOProtocol>
-            <IOConfig/>
-            <Dir>out</Dir>
-            <Bits>8</Bits>
-            <Attribute>data</Attribute>
-            <CType>int</CType>
+            <Attribute>unknown</Attribute>
         </RtlPorts>
     </InterfaceSummary>
     <RTLDesignHierarchy>
         <TopModule MAX_DEPTH="3">
-            <ModuleName>mlp</ModuleName>
+            <ModuleName>mlp_wrapper</ModuleName>
             <InstancesList>
                 <Instance>
-                    <InstName>grp_mlp_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP_fu_80</InstName>
-                    <ModuleName>mlp_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP</ModuleName>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP_fu_190</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP</ModuleName>
                     <IsCompInst>true</IsCompInst>
-                    <ID>80</ID>
-                    <BindInstances>sub_ln232_fu_332_p2 add_ln21_7_fu_344_p2 add_ln21_fu_353_p2 sub_ln232_1_fu_393_p2 add_ln21_1_fu_529_p2 add_ln21_2_fu_446_p2 add_ln21_3_fu_543_p2 add_ln21_4_fu_480_p2 add_ln21_5_fu_590_p2 add_ln21_6_fu_490_p2 add_ln28_fu_779_p2 mac_muladd_8ns_8ns_16ns_17_4_1_U4 mul_8ns_8ns_16_1_1_U1 mac_muladd_8ns_8ns_16ns_17_4_1_U5 mul_8ns_8ns_16_1_1_U2 mac_muladd_8ns_8ns_16ns_17_4_1_U6 mul_8ns_8ns_16_1_1_U3 mac_muladd_8ns_8ns_16ns_17_4_1_U7 mac_muladd_8ns_8ns_16ns_17_4_1_U4 mac_muladd_8ns_8ns_16ns_17_4_1_U5 add_ln886_3_fu_680_p2 add_ln886_4_fu_684_p2 mac_muladd_8ns_8ns_16ns_17_4_1_U6 mac_muladd_8ns_8ns_16ns_17_4_1_U7 add_ln886_10_fu_704_p2 add_ln886_7_fu_708_p2 add_ln886_9_fu_722_p2 add_ln886_8_fu_728_p2 add_ln23_fu_571_p2 SIGMOID_TABLE_V_U</BindInstances>
+                    <ID>190</ID>
+                    <BindInstances>sub_ln232_fu_326_p2 add_ln21_7_fu_338_p2 add_ln21_fu_347_p2 sub_ln232_1_fu_387_p2 add_ln21_1_fu_523_p2 add_ln21_2_fu_440_p2 add_ln21_3_fu_537_p2 add_ln21_4_fu_474_p2 add_ln21_5_fu_584_p2 add_ln21_6_fu_484_p2 add_ln28_fu_773_p2 mac_muladd_8ns_8ns_16ns_17_4_1_U4 mul_8ns_8ns_16_1_1_U1 mac_muladd_8ns_8ns_16ns_17_4_1_U5 mul_8ns_8ns_16_1_1_U2 mac_muladd_8ns_8ns_16ns_17_4_1_U6 mul_8ns_8ns_16_1_1_U3 mac_muladd_8ns_8ns_16ns_17_4_1_U7 mac_muladd_8ns_8ns_16ns_17_4_1_U4 mac_muladd_8ns_8ns_16ns_17_4_1_U5 add_ln886_3_fu_674_p2 add_ln886_4_fu_678_p2 mac_muladd_8ns_8ns_16ns_17_4_1_U6 mac_muladd_8ns_8ns_16ns_17_4_1_U7 add_ln886_10_fu_698_p2 add_ln886_7_fu_702_p2 add_ln886_9_fu_716_p2 add_ln886_8_fu_722_p2 add_ln23_fu_565_p2 SIGMOID_TABLE_V_U</BindInstances>
                 </Instance>
                 <Instance>
-                    <InstName>grp_mlp_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP_fu_92</InstName>
-                    <ModuleName>mlp_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP</ModuleName>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1_fu_202</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1</ModuleName>
                     <IsCompInst>true</IsCompInst>
-                    <ID>92</ID>
-                    <BindInstances>add_ln48_fu_140_p2 mul_8ns_8ns_16_1_1_U14 mac_muladd_8ns_8ns_16ns_17_4_1_U15 mac_muladd_8ns_8ns_16ns_17_4_1_U15 add_ln886_1_fu_191_p2</BindInstances>
+                    <ID>202</ID>
+                    <BindInstances>sub_ln11_fu_144_p2 add_ln8_fu_156_p2 add_ln8_1_fu_165_p2 sub_ln11_2_fu_217_p2 add_ln11_1_fu_235_p2 add_ln11_2_fu_284_p2 add_ln10_fu_241_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP_fu_210</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>210</ID>
+                    <BindInstances>add_ln8_2_fu_127_p2 add_ln8_fu_139_p2 add_ln11_3_fu_179_p2 add_ln10_fu_210_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP_fu_218</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>218</ID>
+                    <BindInstances>add_ln10_fu_79_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP_fu_230</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>230</ID>
+                    <BindInstances>add_ln48_fu_148_p2 mul_8ns_8ns_16_1_1_U14 mac_muladd_8ns_8ns_16ns_17_4_1_U15 mac_muladd_8ns_8ns_16ns_17_4_1_U15 add_ln886_1_fu_199_p2</BindInstances>
                 </Instance>
             </InstancesList>
-            <BindInstances>hidden_matrix_V_U</BindInstances>
+            <BindInstances>hidden_matrix_V_U stored_weights1_V_U stored_input_V_U</BindInstances>
         </TopModule>
     </RTLDesignHierarchy>
     <ModuleInformation>
         <Module>
-            <Name>mlp_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP</Name>
+            <Name>mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP</Name>
             <Loops>
                 <MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP/>
             </Loops>
@@ -454,17 +365,17 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln232_fu_332_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:232" URAM="0" VARIABLE="sub_ln232"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_7_fu_344_p2" SOURCE="mlp/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_7"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_fu_353_p2" SOURCE="mlp/mlp.cpp:21" URAM="0" VARIABLE="add_ln21"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln232_1_fu_393_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:232" URAM="0" VARIABLE="sub_ln232_1"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_1_fu_529_p2" SOURCE="mlp/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_1"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_2_fu_446_p2" SOURCE="mlp/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_2"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_3_fu_543_p2" SOURCE="mlp/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_3"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_4_fu_480_p2" SOURCE="mlp/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_4"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_5_fu_590_p2" SOURCE="mlp/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_5"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_6_fu_490_p2" SOURCE="mlp/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_6"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln28_fu_779_p2" SOURCE="mlp/mlp.cpp:28" URAM="0" VARIABLE="add_ln28"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln232_fu_326_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:232" URAM="0" VARIABLE="sub_ln232"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_7_fu_338_p2" SOURCE="mlp/compute/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_7"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_fu_347_p2" SOURCE="mlp/compute/mlp.cpp:21" URAM="0" VARIABLE="add_ln21"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln232_1_fu_387_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:232" URAM="0" VARIABLE="sub_ln232_1"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_1_fu_523_p2" SOURCE="mlp/compute/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_1"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_2_fu_440_p2" SOURCE="mlp/compute/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_2"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_3_fu_537_p2" SOURCE="mlp/compute/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_3"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_4_fu_474_p2" SOURCE="mlp/compute/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_4"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_5_fu_584_p2" SOURCE="mlp/compute/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_5"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_6_fu_484_p2" SOURCE="mlp/compute/mlp.cpp:21" URAM="0" VARIABLE="add_ln21_6"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln28_fu_773_p2" SOURCE="mlp/compute/mlp.cpp:28" URAM="0" VARIABLE="add_ln28"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U4" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:1540" URAM="0" VARIABLE="mul_ln1540"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U1" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:1540" URAM="0" VARIABLE="mul_ln1540_2"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U5" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:1540" URAM="0" VARIABLE="mul_ln1540_3"/>
@@ -474,20 +385,20 @@
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U7" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:1540" URAM="0" VARIABLE="mul_ln1540_7"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U4" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U5" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_2"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_3_fu_680_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_3"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_4_fu_684_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_4"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_3_fu_674_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_3"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_4_fu_678_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_4"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U6" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_5"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U7" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_6"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_10_fu_704_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_10"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_7_fu_708_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_7"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_9_fu_722_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_9"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_8_fu_728_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_8"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln23_fu_571_p2" SOURCE="mlp/mlp.cpp:23" URAM="0" VARIABLE="add_ln23"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_10_fu_698_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_10"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_7_fu_702_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_7"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_9_fu_716_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_9"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_8_fu_722_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_8"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln23_fu_565_p2" SOURCE="mlp/compute/mlp.cpp:23" URAM="0" VARIABLE="add_ln23"/>
                 <BindNode BINDTYPE="storage" BRAM="1" BUNDLEDNAME="" DISPNAME="bind_storage rom_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="rom_1p" PRAGMA="" RTLNAME="SIGMOID_TABLE_V_U" SOURCE="" URAM="0" VARIABLE="SIGMOID_TABLE_V"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>mlp_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP</Name>
+            <Name>mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP</Name>
             <Loops>
                 <MLP_2ND_LAYER_2D_OUTER_LOOP/>
             </Loops>
@@ -540,53 +451,235 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln48_fu_140_p2" SOURCE="mlp/mlp.cpp:48" URAM="0" VARIABLE="add_ln48"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln48_fu_148_p2" SOURCE="mlp/compute/mlp.cpp:48" URAM="0" VARIABLE="add_ln48"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U14" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:1540" URAM="0" VARIABLE="mul_ln1540"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U15" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:1540" URAM="0" VARIABLE="mul_ln1540_1"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp48" LATENCY="3" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U15" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_1_fu_191_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_1"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln886_1_fu_199_p2" SOURCE="/home/lsr/Containers/vivado-2022.1-home/Xilinx/Vitis_HLS/2022.1/common/technology/autopilot/ap_int_base.h:886" URAM="0" VARIABLE="add_ln886_1"/>
             </BindNodes>
         </Module>
         <Module>
-            <Name>mlp</Name>
+            <Name>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1</Name>
+            <Loops>
+                <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP/>
+            </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
                     <TargetClockPeriod>10.00</TargetClockPeriod>
                     <ClockUncertainty>2.70</ClockUncertainty>
-                    <EstimatedClockPeriod>6.508</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>6.952</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>593</Best-caseLatency>
-                    <Average-caseLatency>593</Average-caseLatency>
-                    <Worst-caseLatency>593</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>5.930 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>5.930 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>5.930 us</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>594</PipelineInitiationInterval>
+                    <Best-caseLatency>519</Best-caseLatency>
+                    <Average-caseLatency>519</Average-caseLatency>
+                    <Worst-caseLatency>519</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>5.190 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>5.190 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>5.190 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>519</PipelineInitiationInterval>
                     <PipelineType>no</PipelineType>
                 </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                        <Name>MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</Name>
+                        <TripCount>448</TripCount>
+                        <Latency>517</Latency>
+                        <AbsoluteTimeLatency>5.170 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>71</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <InstanceList/>
+                    </MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                </SummaryOfLoopLatency>
             </PerformanceEstimates>
             <AreaEstimates>
                 <Resources>
-                    <BRAM_18K>2</BRAM_18K>
-                    <AVAIL_BRAM>280</AVAIL_BRAM>
-                    <UTIL_BRAM>~0</UTIL_BRAM>
-                    <DSP>5</DSP>
-                    <AVAIL_DSP>220</AVAIL_DSP>
-                    <UTIL_DSP>2</UTIL_DSP>
-                    <FF>425</FF>
+                    <FF>9047</FF>
                     <AVAIL_FF>106400</AVAIL_FF>
-                    <UTIL_FF>~0</UTIL_FF>
-                    <LUT>1057</LUT>
+                    <UTIL_FF>8</UTIL_FF>
+                    <LUT>6954</LUT>
                     <AVAIL_LUT>53200</AVAIL_LUT>
-                    <UTIL_LUT>1</UTIL_LUT>
+                    <UTIL_LUT>13</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
                     <URAM>0</URAM>
                     <AVAIL_URAM>0</AVAIL_URAM>
                     <UTIL_URAM>0</UTIL_URAM>
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="storage" BRAM="1" BUNDLEDNAME="" DISPNAME="bind_storage ram_s2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_s2p" PRAGMA="" RTLNAME="hidden_matrix_V_U" SOURCE="mlp/mlp.cpp:61" URAM="0" VARIABLE="hidden_matrix_V"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln11_fu_144_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:11" URAM="0" VARIABLE="sub_ln11"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln8_fu_156_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:8" URAM="0" VARIABLE="add_ln8"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln8_1_fu_165_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:8" URAM="0" VARIABLE="add_ln8_1"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln11_2_fu_217_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:11" URAM="0" VARIABLE="sub_ln11_2"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln11_1_fu_235_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:11" URAM="0" VARIABLE="add_ln11_1"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln11_2_fu_284_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:11" URAM="0" VARIABLE="add_ln11_2"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln10_fu_241_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:10" URAM="0" VARIABLE="add_ln10"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</Name>
+            <Loops>
+                <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>6.615</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>18</Best-caseLatency>
+                    <Average-caseLatency>18</Average-caseLatency>
+                    <Worst-caseLatency>18</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.180 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.180 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.180 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>18</PipelineInitiationInterval>
+                    <PipelineType>no</PipelineType>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                        <Name>MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</Name>
+                        <TripCount>16</TripCount>
+                        <Latency>16</Latency>
+                        <AbsoluteTimeLatency>0.160 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>2</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <InstanceList/>
+                    </MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                </SummaryOfLoopLatency>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>18</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>148</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln8_2_fu_127_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:8" URAM="0" VARIABLE="add_ln8_2"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln8_fu_139_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:8" URAM="0" VARIABLE="add_ln8"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln11_3_fu_179_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:11" URAM="0" VARIABLE="add_ln11_3"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln10_fu_210_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:10" URAM="0" VARIABLE="add_ln10"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP</Name>
+            <Loops>
+                <MLP_COPY_MATRIX_INNER_LOOP/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>3.153</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>5</Best-caseLatency>
+                    <Average-caseLatency>5</Average-caseLatency>
+                    <Worst-caseLatency>5</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>50.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>50.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>50.000 ns</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>5</PipelineInitiationInterval>
+                    <PipelineType>no</PipelineType>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <MLP_COPY_MATRIX_INNER_LOOP>
+                        <Name>MLP_COPY_MATRIX_INNER_LOOP</Name>
+                        <TripCount>3</TripCount>
+                        <Latency>3</Latency>
+                        <AbsoluteTimeLatency>30.000 ns</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>2</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <InstanceList/>
+                    </MLP_COPY_MATRIX_INNER_LOOP>
+                </SummaryOfLoopLatency>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>7</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>56</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln10_fu_79_p2" SOURCE="mlp/wrapper/mlp_wrapper.cpp:10" URAM="0" VARIABLE="add_ln10"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>mlp_wrapper</Name>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>6.952</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>1</Best-caseLatency>
+                    <Average-caseLatency>190</Average-caseLatency>
+                    <Worst-caseLatency>593</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>1.900 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>5.930 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>2 ~ 594</PipelineInitiationInterval>
+                    <PipelineType>no</PipelineType>
+                </SummaryOfOverallLatency>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <BRAM_18K>4</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>1</UTIL_BRAM>
+                    <DSP>5</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>2</UTIL_DSP>
+                    <FF>9993</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>9</UTIL_FF>
+                    <LUT>8831</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>16</UTIL_LUT>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="storage" BRAM="1" BUNDLEDNAME="" DISPNAME="bind_storage ram_s2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_s2p" PRAGMA="" RTLNAME="hidden_matrix_V_U" SOURCE="mlp/compute/mlp.cpp:61" URAM="0" VARIABLE="hidden_matrix_V"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_s2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_s2p" PRAGMA="" RTLNAME="stored_weights1_V_U" SOURCE="" URAM="0" VARIABLE="stored_weights1_V"/>
+                <BindNode BINDTYPE="storage" BRAM="1" BUNDLEDNAME="" DISPNAME="bind_storage ram_s2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_s2p" PRAGMA="" RTLNAME="stored_input_V_U" SOURCE="" URAM="0" VARIABLE="stored_input_V"/>
             </BindNodes>
         </Module>
     </ModuleInformation>
@@ -628,49 +721,119 @@
         </config_storage>
     </UserConfigCommands>
     <Args>
-        <Arg ArgName="input_matrix" index="0" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
+        <Arg ArgName="command" index="0" direction="in" srcType="unsigned int" srcSize="32">
             <hwRefs>
-                <hwRef type="port" interface="input_matrix_address0" name="input_matrix_address0" usage="address" direction="out"/>
-                <hwRef type="port" interface="input_matrix_ce0" name="input_matrix_ce0" usage="control" direction="out"/>
-                <hwRef type="port" interface="input_matrix_q0" name="input_matrix_q0" usage="data" direction="in"/>
-                <hwRef type="port" interface="input_matrix_address1" name="input_matrix_address1" usage="address" direction="out"/>
-                <hwRef type="port" interface="input_matrix_ce1" name="input_matrix_ce1" usage="control" direction="out"/>
-                <hwRef type="port" interface="input_matrix_q1" name="input_matrix_q1" usage="data" direction="in"/>
+                <hwRef type="register" interface="s_axi_control" name="command" usage="data" direction="in"/>
             </hwRefs>
         </Arg>
-        <Arg ArgName="weight_matrix1" index="1" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
+        <Arg ArgName="input_matrix" index="1" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
             <hwRefs>
-                <hwRef type="port" interface="weight_matrix1_address0" name="weight_matrix1_address0" usage="address" direction="out"/>
-                <hwRef type="port" interface="weight_matrix1_ce0" name="weight_matrix1_ce0" usage="control" direction="out"/>
-                <hwRef type="port" interface="weight_matrix1_q0" name="weight_matrix1_q0" usage="data" direction="in"/>
-                <hwRef type="port" interface="weight_matrix1_address1" name="weight_matrix1_address1" usage="address" direction="out"/>
-                <hwRef type="port" interface="weight_matrix1_ce1" name="weight_matrix1_ce1" usage="control" direction="out"/>
-                <hwRef type="port" interface="weight_matrix1_q1" name="weight_matrix1_q1" usage="data" direction="in"/>
+                <hwRef type="memory" interface="s_axi_control" name="input_matrix" usage="data" direction="in"/>
             </hwRefs>
         </Arg>
-        <Arg ArgName="weight_matrix2" index="2" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
+        <Arg ArgName="weight_matrix1" index="2" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
             <hwRefs>
-                <hwRef type="port" interface="weight_matrix2_address0" name="weight_matrix2_address0" usage="address" direction="out"/>
-                <hwRef type="port" interface="weight_matrix2_ce0" name="weight_matrix2_ce0" usage="control" direction="out"/>
-                <hwRef type="port" interface="weight_matrix2_q0" name="weight_matrix2_q0" usage="data" direction="in"/>
-                <hwRef type="port" interface="weight_matrix2_address1" name="weight_matrix2_address1" usage="address" direction="out"/>
-                <hwRef type="port" interface="weight_matrix2_ce1" name="weight_matrix2_ce1" usage="control" direction="out"/>
-                <hwRef type="port" interface="weight_matrix2_q1" name="weight_matrix2_q1" usage="data" direction="in"/>
+                <hwRef type="memory" interface="s_axi_control" name="weight_matrix1" usage="data" direction="in"/>
             </hwRefs>
         </Arg>
-        <Arg ArgName="output_matrix" index="3" direction="out" srcType="ap_uint&lt;8&gt;*" srcSize="8">
+        <Arg ArgName="weight_matrix2" index="3" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
             <hwRefs>
-                <hwRef type="port" interface="output_matrix_address0" name="output_matrix_address0" usage="address" direction="out"/>
-                <hwRef type="port" interface="output_matrix_ce0" name="output_matrix_ce0" usage="control" direction="out"/>
-                <hwRef type="port" interface="output_matrix_we0" name="output_matrix_we0" usage="control" direction="out"/>
-                <hwRef type="port" interface="output_matrix_d0" name="output_matrix_d0" usage="data" direction="out"/>
+                <hwRef type="memory" interface="s_axi_control" name="weight_matrix2" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="output_matrix" index="4" direction="out" srcType="ap_uint&lt;8&gt;*" srcSize="8">
+            <hwRefs>
+                <hwRef type="memory" interface="s_axi_control" name="output_matrix" usage="data" direction="out"/>
             </hwRefs>
         </Arg>
     </Args>
+    <ReturnValue ReturnValueName="srcType">unsigned int</ReturnValue>
+    <ReturnValue ReturnValueName="srcSize">32</ReturnValue>
+    <ReturnValue ReturnValueName="hwRefs" type="register" interface="s_axi_control" name="ap_return" usage="data" direction="out"/>
     <Interfaces>
+        <Interface InterfaceName="s_axi_control" type="axi4lite" busTypeName="aximm" mode="slave" dataWidth="32" addrWidth="10" portPrefix="s_axi_control_" paramPrefix="C_S_AXI_CONTROL_">
+            <ports>
+                <port>s_axi_control_ARADDR</port>
+                <port>s_axi_control_ARREADY</port>
+                <port>s_axi_control_ARVALID</port>
+                <port>s_axi_control_AWADDR</port>
+                <port>s_axi_control_AWREADY</port>
+                <port>s_axi_control_AWVALID</port>
+                <port>s_axi_control_BREADY</port>
+                <port>s_axi_control_BRESP</port>
+                <port>s_axi_control_BVALID</port>
+                <port>s_axi_control_RDATA</port>
+                <port>s_axi_control_RREADY</port>
+                <port>s_axi_control_RRESP</port>
+                <port>s_axi_control_RVALID</port>
+                <port>s_axi_control_WDATA</port>
+                <port>s_axi_control_WREADY</port>
+                <port>s_axi_control_WSTRB</port>
+                <port>s_axi_control_WVALID</port>
+            </ports>
+            <memories>
+                <memorie memorieName="weight_matrix1" offset="32" range="16"/>
+                <memorie memorieName="weight_matrix2" offset="48" range="8"/>
+                <memorie memorieName="output_matrix" offset="64" range="64"/>
+                <memorie memorieName="input_matrix" offset="512" range="512"/>
+            </memories>
+            <registers>
+                <register offset="0x00" name="CTRL" access="RW" description="Control signals" range="32">
+                    <fields>
+                        <field offset="0" width="1" name="AP_START" access="RW" description="Control signal Register for 'ap_start'."/>
+                        <field offset="1" width="1" name="AP_DONE" access="R" description="Control signal Register for 'ap_done'."/>
+                        <field offset="2" width="1" name="AP_IDLE" access="R" description="Control signal Register for 'ap_idle'."/>
+                        <field offset="3" width="1" name="AP_READY" access="R" description="Control signal Register for 'ap_ready'."/>
+                        <field offset="4" width="3" name="RESERVED_1" access="R" description="Reserved.  0s on read."/>
+                        <field offset="7" width="1" name="AUTO_RESTART" access="RW" description="Control signal Register for 'auto_restart'."/>
+                        <field offset="8" width="1" name="RESERVED_2" access="R" description="Reserved.  0s on read."/>
+                        <field offset="9" width="1" name="INTERRUPT" access="R" description="Control signal Register for 'interrupt'."/>
+                        <field offset="10" width="22" name="RESERVED_3" access="R" description="Reserved.  0s on read."/>
+                    </fields>
+                </register>
+                <register offset="0x04" name="GIER" access="RW" description="Global Interrupt Enable Register" range="32">
+                    <fields>
+                        <field offset="0" width="1" name="Enable" access="RW" description="Master enable for the device interrupt output to the system interrupt controller: 0 = Disabled, 1 = Enabled"/>
+                        <field offset="1" width="31" name="RESERVED" access="R" description="Reserved.  0s on read."/>
+                    </fields>
+                </register>
+                <register offset="0x08" name="IP_IER" access="RW" description="IP Interrupt Enable Register" range="32">
+                    <fields>
+                        <field offset="0" width="1" name="CHAN0_INT_EN" access="RW" description="Enable Channel 0 (ap_done) Interrupt.  0 = Disabled, 1 = Enabled."/>
+                        <field offset="1" width="1" name="CHAN1_INT_EN" access="RW" description="Enable Channel 1 (ap_ready) Interrupt.  0 = Disabled, 1 = Enabled."/>
+                        <field offset="2" width="30" name="RESERVED_0" access="R" description="Reserved.  0s on read."/>
+                    </fields>
+                </register>
+                <register offset="0x0c" name="IP_ISR" access="RW" description="IP Interrupt Status Register" range="32">
+                    <fields>
+                        <field offset="0" width="1" name="CHAN0_INT_ST" access="R" description="Channel 0 (ap_done) Interrupt Status. 0 = No Channel 0 interrupt, 1 = Channel 0 interrupt."/>
+                        <field offset="1" width="1" name="CHAN1_INT_ST" access="R" description="Channel 1 (ap_ready) Interrupt Status. 0 = No Channel 1 interrupt, 1 = Channel 1 interrupt."/>
+                        <field offset="2" width="30" name="RESERVED_0" access="R" description="Reserved.  0s on read."/>
+                    </fields>
+                </register>
+                <register offset="0x10" name="ap_return" access="R" description="Data signal of ap_return" range="32">
+                    <fields>
+                        <field offset="0" width="32" name="ap_return" access="R" description="Bit 31 to 0 of ap_return"/>
+                    </fields>
+                </register>
+                <register offset="0x18" name="command" access="W" description="Data signal of command" range="32">
+                    <fields>
+                        <field offset="0" width="32" name="command" access="W" description="Bit 31 to 0 of command"/>
+                    </fields>
+                </register>
+            </registers>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="24" argName="command"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="512" argName="input_matrix"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="32" argName="weight_matrix1"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="48" argName="weight_matrix2"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="64" argName="output_matrix"/>
+            </constraints>
+        </Interface>
         <Interface InterfaceName="ap_clk" type="clock" busTypeName="clock" mode="slave">
             <busParams>
-                <busParam busParamName="ASSOCIATED_RESET">ap_rst</busParam>
+                <busParam busParamName="ASSOCIATED_BUSIF">s_axi_control</busParam>
+                <busParam busParamName="ASSOCIATED_RESET">ap_rst_n</busParam>
             </busParams>
             <portMaps>
                 <portMap portMapName="ap_clk">CLK</portMap>
@@ -679,213 +842,55 @@
                 <port>ap_clk</port>
             </ports>
         </Interface>
-        <Interface InterfaceName="ap_rst" type="reset" busTypeName="reset" mode="slave">
+        <Interface InterfaceName="ap_rst_n" type="reset" busTypeName="reset" mode="slave">
             <busParams>
-                <busParam busParamName="POLARITY">ACTIVE_HIGH</busParam>
+                <busParam busParamName="POLARITY">ACTIVE_LOW</busParam>
             </busParams>
             <portMaps>
-                <portMap portMapName="ap_rst">RST</portMap>
+                <portMap portMapName="ap_rst_n">RST</portMap>
             </portMaps>
             <ports>
-                <port>ap_rst</port>
+                <port>ap_rst_n</port>
             </ports>
         </Interface>
-        <Interface InterfaceName="ap_ctrl" type="ap_ctrl" busTypeName="acc_handshake" mode="slave">
+        <Interface InterfaceName="interrupt" type="interrupt" busTypeName="interrupt" mode="master" dataWidth="1">
+            <busParams>
+                <busParam busParamName="SENSITIVITY">LEVEL_HIGH</busParam>
+            </busParams>
             <portMaps>
-                <portMap portMapName="ap_start">start</portMap>
-                <portMap portMapName="ap_done">done</portMap>
-                <portMap portMapName="ap_idle">idle</portMap>
-                <portMap portMapName="ap_ready">ready</portMap>
+                <portMap portMapName="interrupt">INTERRUPT</portMap>
             </portMaps>
             <ports>
-                <port>ap_done</port>
-                <port>ap_idle</port>
-                <port>ap_ready</port>
-                <port>ap_start</port>
+                <port>interrupt</port>
             </ports>
-        </Interface>
-        <Interface InterfaceName="input_matrix_address0" type="data" busTypeName="data" protocol="ap_memory" mode="master" dataWidth="9">
-            <portMaps>
-                <portMap portMapName="input_matrix_address0">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>input_matrix_address0</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="input_matrix"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="input_matrix_q0" type="data" busTypeName="data" protocol="ap_memory" mode="slave" dataWidth="8">
-            <portMaps>
-                <portMap portMapName="input_matrix_q0">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>input_matrix_q0</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="input_matrix"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="input_matrix_address1" type="data" busTypeName="data" protocol="ap_memory" mode="master" dataWidth="9">
-            <portMaps>
-                <portMap portMapName="input_matrix_address1">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>input_matrix_address1</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="input_matrix"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="input_matrix_q1" type="data" busTypeName="data" protocol="ap_memory" mode="slave" dataWidth="8">
-            <portMaps>
-                <portMap portMapName="input_matrix_q1">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>input_matrix_q1</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="input_matrix"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="weight_matrix1_address0" type="data" busTypeName="data" protocol="ap_memory" mode="master" dataWidth="4">
-            <portMaps>
-                <portMap portMapName="weight_matrix1_address0">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>weight_matrix1_address0</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="weight_matrix1"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="weight_matrix1_q0" type="data" busTypeName="data" protocol="ap_memory" mode="slave" dataWidth="8">
-            <portMaps>
-                <portMap portMapName="weight_matrix1_q0">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>weight_matrix1_q0</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="weight_matrix1"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="weight_matrix1_address1" type="data" busTypeName="data" protocol="ap_memory" mode="master" dataWidth="4">
-            <portMaps>
-                <portMap portMapName="weight_matrix1_address1">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>weight_matrix1_address1</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="weight_matrix1"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="weight_matrix1_q1" type="data" busTypeName="data" protocol="ap_memory" mode="slave" dataWidth="8">
-            <portMaps>
-                <portMap portMapName="weight_matrix1_q1">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>weight_matrix1_q1</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="weight_matrix1"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="weight_matrix2_address0" type="data" busTypeName="data" protocol="ap_memory" mode="master" dataWidth="2">
-            <portMaps>
-                <portMap portMapName="weight_matrix2_address0">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>weight_matrix2_address0</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="weight_matrix2"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="weight_matrix2_q0" type="data" busTypeName="data" protocol="ap_memory" mode="slave" dataWidth="8">
-            <portMaps>
-                <portMap portMapName="weight_matrix2_q0">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>weight_matrix2_q0</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="weight_matrix2"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="weight_matrix2_address1" type="data" busTypeName="data" protocol="ap_memory" mode="master" dataWidth="2">
-            <portMaps>
-                <portMap portMapName="weight_matrix2_address1">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>weight_matrix2_address1</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="weight_matrix2"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="weight_matrix2_q1" type="data" busTypeName="data" protocol="ap_memory" mode="slave" dataWidth="8">
-            <portMaps>
-                <portMap portMapName="weight_matrix2_q1">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>weight_matrix2_q1</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="weight_matrix2"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="output_matrix_address0" type="data" busTypeName="data" protocol="ap_memory" mode="master" dataWidth="6">
-            <portMaps>
-                <portMap portMapName="output_matrix_address0">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>output_matrix_address0</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="output_matrix"/>
-            </constraints>
-        </Interface>
-        <Interface InterfaceName="output_matrix_d0" type="data" busTypeName="data" protocol="ap_memory" mode="master" dataWidth="8">
-            <portMaps>
-                <portMap portMapName="output_matrix_d0">DATA</portMap>
-            </portMaps>
-            <ports>
-                <port>output_matrix_d0</port>
-            </ports>
-            <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0" argName="output_matrix"/>
-            </constraints>
         </Interface>
     </Interfaces>
     <ReportHWInterface>
         <section name="HW Interfaces" level="0">
-            <item name="AP_MEMORY">
+            <item name="S_AXILITE Interfaces">
                 <table isCollapsed="0">
-                    <keys size="2">Interface, Bitwidth</keys>
-                    <column name="input_matrix_address0">9, , </column>
-                    <column name="input_matrix_address1">9, , </column>
-                    <column name="input_matrix_q0">8, , </column>
-                    <column name="input_matrix_q1">8, , </column>
-                    <column name="output_matrix_address0">6, , </column>
-                    <column name="output_matrix_d0">8, , </column>
-                    <column name="weight_matrix1_address0">4, , </column>
-                    <column name="weight_matrix1_address1">4, , </column>
-                    <column name="weight_matrix1_q0">8, , </column>
-                    <column name="weight_matrix1_q1">8, , </column>
-                    <column name="weight_matrix2_address0">2, , </column>
-                    <column name="weight_matrix2_address1">2, , </column>
-                    <column name="weight_matrix2_q0">8, , </column>
-                    <column name="weight_matrix2_q1">8, , </column>
+                    <keys size="6">Interface, Data Width, Address Width, Offset, Register, Resource Estimate</keys>
+                    <column name="s_axi_control">32, 10, 24, 0, BRAM=1, , , , </column>
+                </table>
+            </item>
+            <item name="S_AXILITE Registers">
+                <table isCollapsed="0">
+                    <keys size="7">Interface, Register, Offset, Width, Access, Description, Bit Fields</keys>
+                    <column name="s_axi_control">CTRL, 0x00, 32, RW, Control signals, 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT</column>
+                    <column name="s_axi_control">GIER, 0x04, 32, RW, Global Interrupt Enable Register, 0=Enable</column>
+                    <column name="s_axi_control">IP_IER, 0x08, 32, RW, IP Interrupt Enable Register, 0=CHAN0_INT_EN 1=CHAN1_INT_EN</column>
+                    <column name="s_axi_control">IP_ISR, 0x0c, 32, RW, IP Interrupt Status Register, 0=CHAN0_INT_ST 1=CHAN1_INT_ST</column>
+                    <column name="s_axi_control">ap_return, 0x10, 32, R, Data signal of ap_return, </column>
+                    <column name="s_axi_control">command, 0x18, 32, W, Data signal of command, </column>
                 </table>
             </item>
             <item name="TOP LEVEL CONTROL">
                 <table isCollapsed="0">
                     <keys size="3">Interface, Type, Ports</keys>
                     <column name="ap_clk">clock, ap_clk, </column>
-                    <column name="ap_rst">reset, ap_rst, </column>
-                    <column name="ap_ctrl">ap_ctrl_hs, ap_done ap_idle ap_ready ap_start, </column>
+                    <column name="ap_rst_n">reset, ap_rst_n, </column>
+                    <column name="interrupt">interrupt, interrupt, </column>
+                    <column name="ap_ctrl">ap_ctrl_hs, , </column>
                 </table>
             </item>
         </section>
@@ -895,41 +900,40 @@
             <item name="Top Function Arguments">
                 <table isCollapsed="1">
                     <keys size="3">Argument, Direction, Datatype</keys>
+                    <column name="command">in, unsigned int</column>
                     <column name="input_matrix">in, ap_uint&lt;8&gt; const *</column>
                     <column name="weight_matrix1">in, ap_uint&lt;8&gt; const *</column>
                     <column name="weight_matrix2">in, ap_uint&lt;8&gt; const *</column>
                     <column name="output_matrix">out, ap_uint&lt;8&gt;*</column>
+                    <column name="return">out, unsigned int</column>
                 </table>
             </item>
             <item name="SW-to-HW Mapping">
                 <table isCollapsed="1">
-                    <keys size="4">Argument, HW Interface, HW Type, HW Usage</keys>
-                    <column name="input_matrix">input_matrix_address0, port, offset, </column>
-                    <column name="input_matrix">input_matrix_ce0, port, , </column>
-                    <column name="input_matrix">input_matrix_q0, port, , </column>
-                    <column name="input_matrix">input_matrix_address1, port, offset, </column>
-                    <column name="input_matrix">input_matrix_ce1, port, , </column>
-                    <column name="input_matrix">input_matrix_q1, port, , </column>
-                    <column name="weight_matrix1">weight_matrix1_address0, port, offset, </column>
-                    <column name="weight_matrix1">weight_matrix1_ce0, port, , </column>
-                    <column name="weight_matrix1">weight_matrix1_q0, port, , </column>
-                    <column name="weight_matrix1">weight_matrix1_address1, port, offset, </column>
-                    <column name="weight_matrix1">weight_matrix1_ce1, port, , </column>
-                    <column name="weight_matrix1">weight_matrix1_q1, port, , </column>
-                    <column name="weight_matrix2">weight_matrix2_address0, port, offset, </column>
-                    <column name="weight_matrix2">weight_matrix2_ce0, port, , </column>
-                    <column name="weight_matrix2">weight_matrix2_q0, port, , </column>
-                    <column name="weight_matrix2">weight_matrix2_address1, port, offset, </column>
-                    <column name="weight_matrix2">weight_matrix2_ce1, port, , </column>
-                    <column name="weight_matrix2">weight_matrix2_q1, port, , </column>
-                    <column name="output_matrix">output_matrix_address0, port, offset, </column>
-                    <column name="output_matrix">output_matrix_ce0, port, , </column>
-                    <column name="output_matrix">output_matrix_we0, port, , </column>
-                    <column name="output_matrix">output_matrix_d0, port, , </column>
+                    <keys size="4">Argument, HW Interface, HW Type, HW Info</keys>
+                    <column name="command">s_axi_control, register, name=command offset=0x18 range=32, </column>
+                    <column name="input_matrix">s_axi_control, memory, name=input_matrix offset=512 range=512, </column>
+                    <column name="weight_matrix1">s_axi_control, memory, name=weight_matrix1 offset=32 range=16, </column>
+                    <column name="weight_matrix2">s_axi_control, memory, name=weight_matrix2 offset=48 range=8, </column>
+                    <column name="output_matrix">s_axi_control, memory, name=output_matrix offset=64 range=64, </column>
+                    <column name="return">s_axi_control, register, name=ap_return offset=0x10 range=32, </column>
                 </table>
             </item>
         </section>
     </ReportSWInterface>
-    <PragmaReport/>
+    <ReportBurst>
+        <section name="M_AXI Burst Information" level="0" HEADER_NOTE="Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings."/>
+    </ReportBurst>
+    <PragmaReport>
+        <Pragma type="interface" location="mlp/wrapper/mlp_wrapper.cpp:21" status="valid" parentFunction="mlp_wrapper" variable="command" isDirective="0" options="s_axilite port=command bundle=control"/>
+        <Pragma type="interface" location="mlp/wrapper/mlp_wrapper.cpp:22" status="valid" parentFunction="mlp_wrapper" variable="input_matrix" isDirective="0" options="s_axilite port=input_matrix bundle=control"/>
+        <Pragma type="interface" location="mlp/wrapper/mlp_wrapper.cpp:23" status="valid" parentFunction="mlp_wrapper" variable="weight_matrix1" isDirective="0" options="s_axilite port=weight_matrix1 bundle=control"/>
+        <Pragma type="interface" location="mlp/wrapper/mlp_wrapper.cpp:24" status="valid" parentFunction="mlp_wrapper" variable="weight_matrix2" isDirective="0" options="s_axilite port=weight_matrix2 bundle=control"/>
+        <Pragma type="interface" location="mlp/wrapper/mlp_wrapper.cpp:25" status="valid" parentFunction="mlp_wrapper" variable="output_matrix" isDirective="0" options="s_axilite port=output_matrix bundle=control"/>
+        <Pragma type="interface" location="mlp/wrapper/mlp_wrapper.cpp:26" status="valid" parentFunction="mlp_wrapper" variable="return" isDirective="0" options="s_axilite port=return bundle=control"/>
+        <Pragma type="reset" location="mlp/wrapper/mlp_wrapper.cpp:34" status="valid" parentFunction="mlp_wrapper" variable="weights_ready" isDirective="0" options="variable=weights_ready"/>
+        <Pragma type="reset" location="mlp/wrapper/mlp_wrapper.cpp:35" status="valid" parentFunction="mlp_wrapper" variable="input_ready" isDirective="0" options="variable=input_ready"/>
+        <Pragma type="reset" location="mlp/wrapper/mlp_wrapper.cpp:36" status="valid" parentFunction="mlp_wrapper" variable="output_valid" isDirective="0" options="variable=output_valid"/>
+    </PragmaReport>
 </profile>
 

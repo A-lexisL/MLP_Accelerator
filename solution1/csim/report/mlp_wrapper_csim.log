@@ -1,0 +1,9 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../tests/test_mlp_wrapper.cpp in debug mode
+   Compiling ../../../wrapper/mlp_wrapper.cpp in debug mode
+   Compiling ../../../compute/mlp.cpp in debug mode
+   Generating csim.exe
+PASS: persistent input/weights, repeated inference and weight reload
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
