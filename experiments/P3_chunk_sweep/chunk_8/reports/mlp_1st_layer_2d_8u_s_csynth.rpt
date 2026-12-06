@@ -1,0 +1,196 @@
+
+
+================================================================
+== Vitis HLS Report for 'mlp_1st_layer_2d_8u_s'
+================================================================
+* Date:           Mon Dec  7 02:39:04 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        chunk_8
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  6.888 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       11|       25|  0.110 us|  0.250 us|   11|   25|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +---------------------------------------------------------------------+----------------------------------------------------------+---------+---------+-----------+----------+-----+-----+------------------------------------------------+
+        |                                                                     |                                                          |  Latency (cycles) |  Latency (absolute)  |  Interval |                    Pipeline                    |
+        |                               Instance                              |                          Module                          |   min   |   max   |    min    |    max   | min | max |                      Type                      |
+        +---------------------------------------------------------------------+----------------------------------------------------------+---------+---------+-----------+----------+-----+-----+------------------------------------------------+
+        |grp_mlp_1st_layer_2d_8u_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_fu_127  |mlp_1st_layer_2d_8u_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP  |        2|       16|  20.000 ns|  0.160 us|    1|    9|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        +---------------------------------------------------------------------+----------------------------------------------------------+---------+---------+-----------+----------+-----+-----+------------------------------------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|      2|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        1|   10|     201|    379|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|    182|    -|
+|Register         |        -|    -|     144|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        1|   10|     345|    563|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |       ~0|    4|      ~0|      1|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +---------------------------------------------------------------------+----------------------------------------------------------+---------+----+-----+-----+-----+
+    |                               Instance                              |                          Module                          | BRAM_18K| DSP|  FF | LUT | URAM|
+    +---------------------------------------------------------------------+----------------------------------------------------------+---------+----+-----+-----+-----+
+    |grp_mlp_1st_layer_2d_8u_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_fu_127  |mlp_1st_layer_2d_8u_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP  |        1|  10|  201|  379|    0|
+    +---------------------------------------------------------------------+----------------------------------------------------------+---------+----+-----+-----+-----+
+    |Total                                                                |                                                          |        1|  10|  201|  379|    0|
+    +---------------------------------------------------------------------+----------------------------------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-----------------+----------+----+---+----+------------+------------+
+    |  Variable Name  | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |ap_block_state1  |        or|   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |Total            |          |   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------------+----+-----------+-----+-----------+
+    |              Name              | LUT| Input Size| Bits| Total Bits|
+    +--------------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                       |  59|         11|    1|         11|
+    |ap_done                         |   9|          2|    1|          2|
+    |reg_173                         |   9|          2|    8|         16|
+    |stored_weights1_address0_local  |  48|          9|    4|         36|
+    |stored_weights1_address1_local  |  48|          9|    4|         36|
+    |valid_sample_count_c_blk_n      |   9|          2|    1|          2|
+    +--------------------------------+----+-----------+-----+-----------+
+    |Total                           | 182|         35|   19|        103|
+    +--------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                       Name                                       | FF | LUT| Bits| Const Bits|
+    +----------------------------------------------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                                                         |  10|   0|   10|          0|
+    |ap_done_reg                                                                       |   1|   0|    1|          0|
+    |grp_mlp_1st_layer_2d_8u_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_fu_127_ap_start_reg  |   1|   0|    1|          0|
+    |output_4_reg_277                                                                  |   8|   0|   16|          8|
+    |output_reg_272                                                                    |   8|   0|   16|          8|
+    |reg_168                                                                           |   8|   0|    8|          0|
+    |reg_173                                                                           |   8|   0|    8|          0|
+    |stored_weights1_load_10_reg_252                                                   |   8|   0|    8|          0|
+    |stored_weights1_load_11_reg_257                                                   |   8|   0|    8|          0|
+    |stored_weights1_load_12_reg_262                                                   |   8|   0|    8|          0|
+    |stored_weights1_load_13_reg_267                                                   |   8|   0|    8|          0|
+    |stored_weights1_load_1_reg_212                                                    |   8|   0|    8|          0|
+    |stored_weights1_load_2_reg_217                                                    |   8|   0|    8|          0|
+    |stored_weights1_load_3_reg_222                                                    |   8|   0|    8|          0|
+    |stored_weights1_load_4_reg_227                                                    |   8|   0|    8|          0|
+    |stored_weights1_load_5_reg_232                                                    |   8|   0|    8|          0|
+    |stored_weights1_load_6_reg_237                                                    |   8|   0|    8|          0|
+    |stored_weights1_load_7_reg_242                                                    |   8|   0|    8|          0|
+    |stored_weights1_load_9_reg_247                                                    |   8|   0|    8|          0|
+    |valid_sample_count_read_reg_207                                                   |   4|   0|    4|          0|
+    +----------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                             | 144|   0|  160|         16|
+    +----------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------------------------+-----+-----+------------+----------------------+--------------+
+|              RTL Ports              | Dir | Bits|  Protocol  |     Source Object    |    C Type    |
++-------------------------------------+-----+-----+------------+----------------------+--------------+
+|ap_clk                               |   in|    1|  ap_ctrl_hs|  mlp_1st_layer_2d<8u>|  return value|
+|ap_rst                               |   in|    1|  ap_ctrl_hs|  mlp_1st_layer_2d<8u>|  return value|
+|ap_start                             |   in|    1|  ap_ctrl_hs|  mlp_1st_layer_2d<8u>|  return value|
+|ap_done                              |  out|    1|  ap_ctrl_hs|  mlp_1st_layer_2d<8u>|  return value|
+|ap_continue                          |   in|    1|  ap_ctrl_hs|  mlp_1st_layer_2d<8u>|  return value|
+|ap_idle                              |  out|    1|  ap_ctrl_hs|  mlp_1st_layer_2d<8u>|  return value|
+|ap_ready                             |  out|    1|  ap_ctrl_hs|  mlp_1st_layer_2d<8u>|  return value|
+|input_matrix_0_address0              |  out|    3|   ap_memory|        input_matrix_0|         array|
+|input_matrix_0_ce0                   |  out|    1|   ap_memory|        input_matrix_0|         array|
+|input_matrix_0_q0                    |   in|    8|   ap_memory|        input_matrix_0|         array|
+|input_matrix_1_address0              |  out|    3|   ap_memory|        input_matrix_1|         array|
+|input_matrix_1_ce0                   |  out|    1|   ap_memory|        input_matrix_1|         array|
+|input_matrix_1_q0                    |   in|    8|   ap_memory|        input_matrix_1|         array|
+|input_matrix_2_address0              |  out|    3|   ap_memory|        input_matrix_2|         array|
+|input_matrix_2_ce0                   |  out|    1|   ap_memory|        input_matrix_2|         array|
+|input_matrix_2_q0                    |   in|    8|   ap_memory|        input_matrix_2|         array|
+|input_matrix_3_address0              |  out|    3|   ap_memory|        input_matrix_3|         array|
+|input_matrix_3_ce0                   |  out|    1|   ap_memory|        input_matrix_3|         array|
+|input_matrix_3_q0                    |   in|    8|   ap_memory|        input_matrix_3|         array|
+|input_matrix_4_address0              |  out|    3|   ap_memory|        input_matrix_4|         array|
+|input_matrix_4_ce0                   |  out|    1|   ap_memory|        input_matrix_4|         array|
+|input_matrix_4_q0                    |   in|    8|   ap_memory|        input_matrix_4|         array|
+|input_matrix_5_address0              |  out|    3|   ap_memory|        input_matrix_5|         array|
+|input_matrix_5_ce0                   |  out|    1|   ap_memory|        input_matrix_5|         array|
+|input_matrix_5_q0                    |   in|    8|   ap_memory|        input_matrix_5|         array|
+|input_matrix_6_address0              |  out|    3|   ap_memory|        input_matrix_6|         array|
+|input_matrix_6_ce0                   |  out|    1|   ap_memory|        input_matrix_6|         array|
+|input_matrix_6_q0                    |   in|    8|   ap_memory|        input_matrix_6|         array|
+|hidden_fifo_din                      |  out|   16|     ap_fifo|           hidden_fifo|       pointer|
+|hidden_fifo_full_n                   |   in|    1|     ap_fifo|           hidden_fifo|       pointer|
+|hidden_fifo_write                    |  out|    1|     ap_fifo|           hidden_fifo|       pointer|
+|hidden_fifo_num_data_valid           |   in|   32|     ap_fifo|           hidden_fifo|       pointer|
+|hidden_fifo_fifo_cap                 |   in|   32|     ap_fifo|           hidden_fifo|       pointer|
+|valid_sample_count                   |   in|    4|     ap_none|    valid_sample_count|        scalar|
+|valid_sample_count_c_din             |  out|    4|     ap_fifo|  valid_sample_count_c|       pointer|
+|valid_sample_count_c_full_n          |   in|    1|     ap_fifo|  valid_sample_count_c|       pointer|
+|valid_sample_count_c_write           |  out|    1|     ap_fifo|  valid_sample_count_c|       pointer|
+|valid_sample_count_c_num_data_valid  |   in|    3|     ap_fifo|  valid_sample_count_c|       pointer|
+|valid_sample_count_c_fifo_cap        |   in|    3|     ap_fifo|  valid_sample_count_c|       pointer|
+|stored_weights1_address0             |  out|    4|   ap_memory|       stored_weights1|         array|
+|stored_weights1_ce0                  |  out|    1|   ap_memory|       stored_weights1|         array|
+|stored_weights1_q0                   |   in|    8|   ap_memory|       stored_weights1|         array|
+|stored_weights1_address1             |  out|    4|   ap_memory|       stored_weights1|         array|
+|stored_weights1_ce1                  |  out|    1|   ap_memory|       stored_weights1|         array|
+|stored_weights1_q1                   |   in|    8|   ap_memory|       stored_weights1|         array|
++-------------------------------------+-----+-----+------------+----------------------+--------------+
+

@@ -1,0 +1,62 @@
+<design_size title="Design Size Report">
+    <item name="Total Instructions per Compilation Phase">
+        <table>
+            <keys size="4">Phase, Step, Instructions, Description</keys>
+            <column name="Compile/Link">, 1763, After all functions are compiled and linked into a single design</column>
+            <column name="">, , </column>
+            <column name="Unroll/Inline">, , After user unroll and inline pragmas are applied</column>
+            <column name="">(1) unroll,   854, user unroll pragmas are applied</column>
+            <column name="">(2) simplification,   723, simplification of applied user unroll pragmas</column>
+            <column name="">(3) inline,   662, user inline pragmas are applied</column>
+            <column name="">(4) simplification,   558, simplification of applied user inline pragmas</column>
+            <column name="">, , </column>
+            <column name="Array/Struct">, , After user array partition and struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(1) array partition,   850, user array partition pragmas are applied</column>
+            <column name="">(2) simplification,   732, simplification of applied user array partition &amp; struct aggregate/disaggregate pragmas</column>
+            <column name="">(3) aggregate/disaggregate ,   736, user struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(4) array reshape,   782, apply array reshape pragmas</column>
+            <column name="">(5) access patterns,   799, array access pattern optmizations</column>
+            <column name="">, , </column>
+            <column name="Performance">, , After transformations are applied to meet performance pragma targets</column>
+            <column name="">(1) loop simplification,   799, loop and instruction simplification</column>
+            <column name="">(2) parallelization,   799, loops are unrolled or pipelined to meet performance targets</column>
+            <column name="">(3) array partition,   801, arrays are partitioned to meet performance targets</column>
+            <column name="">(4) simplification,   801, simplification of design after performance transformations</column>
+            <column name="">, , </column>
+            <column name="HW Transforms">, , After hardware transfomations</column>
+            <column name="">(1) lowering,   808, initial conversion to HW specific instructions</column>
+            <column name="">(2) optimizations,   806, high level synthesis optimizations</column>
+        </table>
+    </item>
+    <item name="Instructions per Function for each Compilation Phase">
+        <hiertable>
+            <header size="7" col0="Function" col1="Location" col2="Compile/Link" col3="Unroll/Inline" col4="Array/Struct" col5="Performance" col6="HW Transforms"/>
+            <rows>
+                <row id="0" col0="mlp_maxi_wrapper" col1="mlp_maxi_wrapper.cpp:55" col2="1763" col3="558" col4="799" col5="801" col6="806">
+                    <row id="5" col0="load_chunk" col1="mlp_maxi_wrapper.cpp:4" col2="23" col3="23" col4="64" col5="64" col6="72"/>
+                    <row id="4" col0="overlap_step" col1="mlp_maxi_wrapper.cpp:38" col2="1578" col2_disp="1,578 (2 calls)" col3="434" col3_disp="434 (2 calls)" col4="572" col4_disp="572 (2 calls)" col5="574" col5_disp="574 (2 calls)" col6="588" col6_disp="588 (2 calls)">
+                        <row id="5" col0="load_chunk" col1="mlp_maxi_wrapper.cpp:4" col2="46" col2_disp="  46 (2 calls)" col3="46" col3_disp=" 46 (2 calls)" col4="132" col4_disp="132 (2 calls)" col5="132" col5_disp="132 (2 calls)" col6="150" col6_disp="150 (2 calls)"/>
+                        <row id="6" col0="compute_and_store" col1="mlp_maxi_wrapper.cpp:19" col2="1526" col2_disp="1,526 (2 calls)" col3="382" col3_disp="382 (2 calls)" col4="434" col4_disp="434 (2 calls)" col5="436" col5_disp="436 (2 calls)" col6="428" col6_disp="428 (2 calls)">
+                            <row id="2" col0="mlp_compute_chunk" col1="mlp.cpp:88" col2="1476" col2_disp="1,476 (2 calls)" col3="342" col3_disp="342 (2 calls)" col4="396" col4_disp="396 (2 calls)" col5="394" col5_disp="394 (2 calls)" col6="378" col6_disp="378 (2 calls)">
+                                <row id="1" col0="mlp_1st_layer_2d&lt;4&gt;" col1="mlp.cpp:25" col2="728" col2_disp=" 728 (2 calls)" col3="258" col3_disp="258 (2 calls)" col4="284" col4_disp="284 (2 calls)" col5="282" col5_disp="282 (2 calls)" col6="274" col6_disp="274 (2 calls)">
+                                    <row id="9" col0="mlp_1st_layer_1d" col1="mlp.cpp:13" col2="504" col2_disp=" 504 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="8" col0="mlp_2nd_layer_2d&lt;4&gt;" col1="mlp.cpp:60" col2="726" col2_disp=" 726 (2 calls)" col3="72" col3_disp=" 72 (2 calls)" col4="100" col4_disp="100 (2 calls)" col5="100" col5_disp="100 (2 calls)" col6="88" col6_disp=" 88 (2 calls)">
+                                    <row id="7" col0="mlp_2nd_layer_1d" col1="mlp.cpp:47" col2="504" col2_disp=" 504 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                            </row>
+                        </row>
+                    </row>
+                </row>
+            </rows>
+            <notes/>
+        </hiertable>
+    </item>
+    <item name="Design Size Message Settings">
+        <table>
+            <keys size="3">Message Setting, Value, Description</keys>
+            <column name="config_compile -design_size_maximum_warning">100000, Show a warning when total design instructions exceeds this value</column>
+        </table>
+    </item>
+</design_size>
+

@@ -1,0 +1,356 @@
+
+
+================================================================
+== Synthesis Summary Report of 'mlp_maxi_wrapper'
+================================================================
++ General Information: 
+    * Date:           Mon Dec  7 02:37:20 2026
+    * Version:        2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:        chunk_4
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynq
+    * Target device:  xc7z020-clg400-1
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +------------------------------------------------------------------+------+------+---------+---------+----------+---------+------+----------+---------+---------+-----------+------------+-----+
+    |                              Modules                             | Issue|      | Latency | Latency | Iteration|         | Trip |          |         |         |           |            |     |
+    |                              & Loops                             | Type | Slack| (cycles)|   (ns)  |  Latency | Interval| Count| Pipelined|  BRAM   |   DSP   |     FF    |     LUT    | URAM|
+    +------------------------------------------------------------------+------+------+---------+---------+----------+---------+------+----------+---------+---------+-----------+------------+-----+
+    |+ mlp_maxi_wrapper                                                |     -|  0.00|        -|        -|         -|        -|     -|        no|   4 (1%)|  12 (5%)|  3426 (3%)|  6273 (11%)|    -|
+    | + mlp_maxi_wrapper_Pipeline_VITIS_LOOP_83_1_VITIS_LOOP_84_2      |     -|  0.48|       19|  190.000|         -|       19|     -|        no|        -|        -|   20 (~0%)|   138 (~0%)|    -|
+    |  o VITIS_LOOP_83_1_VITIS_LOOP_84_2                               |     -|  7.30|       17|  170.000|         3|        1|    16|       yes|        -|        -|          -|           -|    -|
+    | + mlp_maxi_wrapper_Pipeline_VITIS_LOOP_89_4                      |     -|  2.56|        5|   50.000|         -|        5|     -|        no|        -|        -|    7 (~0%)|    58 (~0%)|    -|
+    |  o VITIS_LOOP_89_4                                               |     -|  7.30|        3|   30.000|         2|        1|     3|       yes|        -|        -|          -|           -|    -|
+    | + load_chunk                                                     |     -|  0.00|       41|  410.000|         -|       41|     -|        no|        -|        -|   64 (~0%)|   365 (~0%)|    -|
+    |  + load_chunk_Pipeline_LOAD_CHUNK_LOOP                           |     -|  0.00|       31|  310.000|         -|       31|     -|        no|        -|        -|   41 (~0%)|   145 (~0%)|    -|
+    |   o LOAD_CHUNK_LOOP                                              |     -|  7.30|       29|  290.000|         3|        1|    28|       yes|        -|        -|          -|           -|    -|
+    | o PING_PONG_CHUNKS                                               |     -|  7.30|        -|        -|        45|        -|     -|        no|        -|        -|          -|           -|    -|
+    |  + overlap_step*                                                 |     -|  0.00|       41|  410.000|         -|       42|     -|  dataflow|  1 (~0%)|  12 (5%)|  918 (~0%)|   1837 (3%)|    -|
+    |   + load_chunk_1                                                 |     -|  0.00|       41|  410.000|         -|       41|     -|        no|        -|        -|  129 (~0%)|   486 (~0%)|    -|
+    |    + load_chunk_1_Pipeline_LOAD_CHUNK_LOOP                       |     -|  0.00|       31|  310.000|         -|       31|     -|        no|        -|        -|   41 (~0%)|   145 (~0%)|    -|
+    |     o LOAD_CHUNK_LOOP                                            |     -|  7.30|       29|  290.000|         3|        1|    28|       yes|        -|        -|          -|           -|    -|
+    |   + compute_and_store                                            |     -|  0.00|       41|  410.000|         -|       41|     -|        no|  1 (~0%)|  12 (5%)|  787 (~0%)|   1317 (2%)|    -|
+    |    + mlp_compute_chunk*                                          |     -|  0.41|       26|  260.000|         -|       22|     -|  dataflow|  1 (~0%)|  12 (5%)|  696 (~0%)|    907 (1%)|    -|
+    |     + mlp_1st_layer_2d_4u_s                                      |     -|  0.41|       21|  210.000|         -|       21|     -|        no|  1 (~0%)|  10 (4%)|  342 (~0%)|    559 (1%)|    -|
+    |      + mlp_1st_layer_2d_4u_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP  |     -|  0.41|       12|  120.000|         -|       12|     -|        no|  1 (~0%)|  10 (4%)|  199 (~0%)|   375 (~0%)|    -|
+    |       o MLP_1ST_LAYER_2D_OUTER_LOOP                              |     -|  7.30|       10|  100.000|         8|        1|     4|       yes|        -|        -|          -|           -|    -|
+    |     + mlp_2nd_layer_2d_4u_s                                      |     -|  1.23|       13|  130.000|         -|       13|     -|        no|        -|  2 (~0%)|  154 (~0%)|   182 (~0%)|    -|
+    |      + mlp_2nd_layer_2d_4u_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP  |     -|  1.23|       10|  100.000|         -|       10|     -|        no|        -|  2 (~0%)|  121 (~0%)|   114 (~0%)|    -|
+    |       o MLP_2ND_LAYER_2D_OUTER_LOOP                              |     -|  7.30|        8|   80.000|         6|        1|     4|       yes|        -|        -|          -|           -|    -|
+    |    + compute_and_store_Pipeline_STORE_CHUNK_LOOP                 |     -|  0.00|        7|   70.000|         -|        7|     -|        no|        -|        -|    9 (~0%)|    71 (~0%)|    -|
+    |     o STORE_CHUNK_LOOP                                           |     -|  7.30|        5|   50.000|         3|        1|     4|       yes|        -|        -|          -|           -|    -|
+    +------------------------------------------------------------------+------+------+---------+---------+----------+---------+------+----------+---------+---------+-----------+------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* M_AXI
++----------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+| Interface      | Read/Write | Data Width | Address Width | Latency | Offset | Register | Max Widen | Max Read     | Max Write    | Num Read    | Num Write   | Resource Estimate |
+|                |            | (SW->HW)   |               |         |        |          | Bitwidth  | Burst Length | Burst Length | Outstanding | Outstanding |                   |
++----------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+| m_axi_gmem_in  | READ_ONLY  | 8 -> 8     | 64            | 0       | slave  | 0        | 0         | 16           | 16           | 16          | 16          | BRAM=2            |
+| m_axi_gmem_out | WRITE_ONLY | 8 -> 8     | 64            | 0       | slave  | 0        | 0         | 16           | 16           | 16          | 16          | BRAM=1            |
++----------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+
+* S_AXILITE Interfaces
++---------------+------------+---------------+--------+----------+
+| Interface     | Data Width | Address Width | Offset | Register |
++---------------+------------+---------------+--------+----------+
+| s_axi_control | 32         | 7             | 24     | 0        |
++---------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++---------------+--------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface     | Register     | Offset | Width | Access | Description                      | Bit Fields                                                           |
++---------------+--------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_control | CTRL         | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_control | GIER         | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_control | IP_IER       | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_control | IP_ISR       | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_control | ap_return    | 0x10   | 32    | R      | Data signal of ap_return         |                                                                      |
+| s_axi_control | command      | 0x18   | 32    | W      | Data signal of command           |                                                                      |
+| s_axi_control | input_ddr_1  | 0x20   | 32    | W      | Data signal of input_ddr         |                                                                      |
+| s_axi_control | input_ddr_2  | 0x24   | 32    | W      | Data signal of input_ddr         |                                                                      |
+| s_axi_control | output_ddr_1 | 0x2c   | 32    | W      | Data signal of output_ddr        |                                                                      |
+| s_axi_control | output_ddr_2 | 0x30   | 32    | W      | Data signal of output_ddr        |                                                                      |
+| s_axi_control | sample_count | 0x38   | 32    | W      | Data signal of sample_count      |                                                                      |
++---------------+--------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------------+-----------+--------------------+
+| Argument       | Direction | Datatype           |
++----------------+-----------+--------------------+
+| command        | in        | unsigned int       |
+| input_ddr      | in        | ap_uint<8> const * |
+| output_ddr     | out       | ap_uint<8>*        |
+| sample_count   | in        | unsigned int       |
+| weight_matrix1 | in        | ap_uint<8> const * |
+| weight_matrix2 | in        | ap_uint<8> const * |
+| return         | out       | unsigned int       |
++----------------+-----------+--------------------+
+
+* SW-to-HW Mapping
++----------------+----------------+-----------+----------+----------------------------------------+
+| Argument       | HW Interface   | HW Type   | HW Usage | HW Info                                |
++----------------+----------------+-----------+----------+----------------------------------------+
+| command        | s_axi_control  | register  |          | name=command offset=0x18 range=32      |
+| input_ddr      | m_axi_gmem_in  | interface |          | channel=0                              |
+| input_ddr      | s_axi_control  | register  | offset   | name=input_ddr_1 offset=0x20 range=32  |
+| input_ddr      | s_axi_control  | register  | offset   | name=input_ddr_2 offset=0x24 range=32  |
+| output_ddr     | m_axi_gmem_out | interface |          | channel=0                              |
+| output_ddr     | s_axi_control  | register  | offset   | name=output_ddr_1 offset=0x2c range=32 |
+| output_ddr     | s_axi_control  | register  | offset   | name=output_ddr_2 offset=0x30 range=32 |
+| sample_count   | s_axi_control  | register  |          | name=sample_count offset=0x38 range=32 |
+| weight_matrix1 | s_axi_control  | memory    |          | name=weight_matrix1 offset=64 range=16 |
+| weight_matrix2 | s_axi_control  | memory    |          | name=weight_matrix2 offset=80 range=8  |
+| return         | s_axi_control  | register  |          | name=ap_return offset=0x10 range=32    |
++----------------+----------------+-----------+----------+----------------------------------------+
+
+
+================================================================
+== M_AXI Burst Information
+================================================================
+ Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings.
+
+* Inferred Burst Summary
++----------------+-----------+----------+-------+------------------+------------------------------------------------------------------------------------+
+| HW Interface   | Direction | Length   | Width | Loop             | Loop Location                                                                      |
++----------------+-----------+----------+-------+------------------+------------------------------------------------------------------------------------+
+| m_axi_gmem_in  | read      | variable | 8     | LOAD_CHUNK_LOOP  | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:11:5 |
+| m_axi_gmem_out | write     | variable | 8     | STORE_CHUNK_LOOP | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:30:5 |
++----------------+-----------+----------+-------+------------------+------------------------------------------------------------------------------------+
+
+* All M_AXI Variable Accesses
++----------------+------------+-------------------------------------------------------------------------------------+-----------+--------------+----------+------------------+------------------------------------------------------------------------------------+------------+------------------------------------------------------------------------------------------------------+
+| HW Interface   | Variable   | Access Location                                                                     | Direction | Burst Status | Length   | Loop             | Loop Location                                                                      | Resolution | Problem                                                                                              |
++----------------+------------+-------------------------------------------------------------------------------------+-----------+--------------+----------+------------------+------------------------------------------------------------------------------------+------------+------------------------------------------------------------------------------------------------------+
+| m_axi_gmem_in  | input_ddr  | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:13:40 | read      | Widen Fail   |          | LOAD_CHUNK_LOOP  | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:11:5 | 214-353    | Could not widen since type i8 size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem_in  | input_ddr  | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:13:40 | read      | Inferred     | variable | LOAD_CHUNK_LOOP  | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:11:5 |            |                                                                                                      |
+| m_axi_gmem_out | output_ddr | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:13:40 | write     | Widen Fail   |          | STORE_CHUNK_LOOP | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:30:5 | 214-353    | Could not widen since type i8 size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem_out | output_ddr | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:32:30 | write     | Inferred     | variable | STORE_CHUNK_LOOP | C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:30:5 |            |                                                                                                      |
++----------------+------------+-------------------------------------------------------------------------------------+-----------+--------------+----------+------------------+------------------------------------------------------------------------------------+------------+------------------------------------------------------------------------------------------------------+
+
+    * Resolution URL: docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=XXX-YYY.html (replace XXX-YYY with column value)
+
+================================================================
+== Bind Op Report
+================================================================
++-----------------------------------------------------------------+-----+--------+----------------+--------+-----------+---------+
+| Name                                                            | DSP | Pragma | Variable       | Op     | Impl      | Latency |
++-----------------------------------------------------------------+-----+--------+----------------+--------+-----------+---------+
+| + mlp_maxi_wrapper                                              | 12  |        |                |        |           |         |
+|   add_ln102_fu_425_p2                                           |     |        | add_ln102      | add    | fabric    | 0       |
+|   icmp_ln102_fu_440_p2                                          |     |        | icmp_ln102     | seteq  | auto      | 0       |
+|   icmp_ln113_fu_455_p2                                          |     |        | icmp_ln113     | setne  | auto      | 0       |
+|   chunk_count_fu_484_p2                                         |     |        | chunk_count    | add    | fabric    | 0       |
+|   icmp_ln114_fu_460_p2                                          |     |        | icmp_ln114     | seteq  | auto      | 0       |
+|   first_valid_fu_466_p3                                         |     |        | first_valid    | select | auto_sel  | 0       |
+|   icmp_ln123_fu_493_p2                                          |     |        | icmp_ln123     | seteq  | auto      | 0       |
+|   chunk_2_fu_498_p2                                             |     |        | chunk_2        | add    | fabric    | 0       |
+|   remaining_fu_539_p2                                           |     |        | remaining      | sub    | fabric    | 0       |
+|   icmp_ln121_fu_557_p2                                          |     |        | icmp_ln121     | seteq  | auto      | 0       |
+|   current_valid_fu_563_p3                                       |     |        | current_valid  | select | auto_sel  | 0       |
+|   has_next_fu_520_p2                                            |     |        | has_next       | setlt  | auto      | 0       |
+|   add_ln124_fu_525_p2                                           |     |        | add_ln124      | add    | fabric    | 0       |
+|   next_offset_fu_531_p3                                         |     |        | next_offset    | select | auto_sel  | 0       |
+|   sub_ln125_fu_571_p2                                           |     |        | sub_ln125      | sub    | fabric    | 0       |
+|   next_remaining_fu_575_p3                                      |     |        | next_remaining | select | auto_sel  | 0       |
+|   icmp_ln126_fu_596_p2                                          |     |        | icmp_ln126     | seteq  | auto      | 0       |
+|   next_valid_fu_602_p3                                          |     |        | next_valid     | select | auto_sel  | 0       |
+|   select_ln146_fu_630_p3                                        |     |        | select_ln146   | select | auto_sel  | 0       |
+|   or_ln146_1_fu_646_p2                                          |     |        | or_ln146_1     | or     | auto      | 0       |
+|  + mlp_maxi_wrapper_Pipeline_VITIS_LOOP_83_1_VITIS_LOOP_84_2    | 0   |        |                |        |           |         |
+|    icmp_ln83_fu_113_p2                                          |     |        | icmp_ln83      | seteq  | auto      | 0       |
+|    add_ln83_1_fu_119_p2                                         |     |        | add_ln83_1     | add    | fabric    | 0       |
+|    add_ln83_fu_136_p2                                           |     |        | add_ln83       | add    | fabric    | 0       |
+|    icmp_ln84_fu_142_p2                                          |     |        | icmp_ln84      | seteq  | auto      | 0       |
+|    select_ln83_fu_148_p3                                        |     |        | select_ln83    | select | auto_sel  | 0       |
+|    select_ln83_1_fu_156_p3                                      |     |        | select_ln83_1  | select | auto_sel  | 0       |
+|    add_ln85_fu_176_p2                                           |     |        | add_ln85       | add    | fabric    | 0       |
+|    add_ln84_fu_187_p2                                           |     |        | add_ln84       | add    | fabric    | 0       |
+|  + mlp_maxi_wrapper_Pipeline_VITIS_LOOP_89_4                    | 0   |        |                |        |           |         |
+|    icmp_ln89_fu_79_p2                                           |     |        | icmp_ln89      | seteq  | auto      | 0       |
+|    add_ln89_fu_85_p2                                            |     |        | add_ln89       | add    | fabric    | 0       |
+|  + load_chunk                                                   | 0   |        |                |        |           |         |
+|    valid_elements_fu_102_p2                                     |     |        | valid_elements | sub    | fabric    | 0       |
+|   + load_chunk_Pipeline_LOAD_CHUNK_LOOP                         | 0   |        |                |        |           |         |
+|     icmp_ln11_fu_227_p2                                         |     |        | icmp_ln11      | seteq  | auto      | 0       |
+|     add_ln11_fu_233_p2                                          |     |        | add_ln11       | add    | fabric    | 0       |
+|     add_ln13_fu_282_p2                                          |     |        | add_ln13       | add    | fabric    | 0       |
+|     add_ln11_1_fu_249_p2                                        |     |        | add_ln11_1     | add    | fabric    | 0       |
+|     icmp_ln11_1_fu_255_p2                                       |     |        | icmp_ln11_1    | seteq  | auto      | 0       |
+|     select_ln11_fu_261_p3                                       |     |        | select_ln11    | select | auto_sel  | 0       |
+|  + overlap_step                                                 | 12  |        |                |        |           |         |
+|   + load_chunk_1                                                | 0   |        |                |        |           |         |
+|     valid_elements_fu_114_p2                                    |     |        | valid_elements | sub    | fabric    | 0       |
+|     mul1_fu_126_p2                                              |     |        | mul1           | sub    | fabric    | 0       |
+|     add_ln11_fu_140_p2                                          |     |        | add_ln11       | add    | fabric    | 0       |
+|    + load_chunk_1_Pipeline_LOAD_CHUNK_LOOP                      | 0   |        |                |        |           |         |
+|      icmp_ln11_fu_227_p2                                        |     |        | icmp_ln11      | seteq  | auto      | 0       |
+|      add_ln11_1_fu_233_p2                                       |     |        | add_ln11_1     | add    | fabric    | 0       |
+|      add_ln13_fu_282_p2                                         |     |        | add_ln13       | add    | fabric    | 0       |
+|      add_ln11_2_fu_249_p2                                       |     |        | add_ln11_2     | add    | fabric    | 0       |
+|      icmp_ln11_2_fu_255_p2                                      |     |        | icmp_ln11_2    | seteq  | auto      | 0       |
+|      select_ln11_fu_261_p3                                      |     |        | select_ln11    | select | auto_sel  | 0       |
+|   + compute_and_store                                           | 12  |        |                |        |           |         |
+|     add_ln30_fu_132_p2                                          |     |        | add_ln30       | add    | fabric    | 0       |
+|    + mlp_compute_chunk                                          | 12  |        |                |        |           |         |
+|     + mlp_1st_layer_2d_4u_s                                     | 10  |        |                |        |           |         |
+|      + mlp_1st_layer_2d_4u_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP | 10  |        |                |        |           |         |
+|        icmp_ln29_fu_405_p2                                      |     |        | icmp_ln29      | seteq  | auto      | 0       |
+|        add_ln29_fu_411_p2                                       |     |        | add_ln29       | add    | fabric    | 0       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U46                       | 1   |        | temp           | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U46                       | 1   |        | zext_ln18_7    | zext   | dsp_slice | 3       |
+|        mul_8ns_8ns_16_1_1_U42                                   |     |        | temp_2         | mul    | auto      | 0       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U47                       | 1   |        | temp_3         | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U47                       | 1   |        | zext_ln18_9    | zext   | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_18ns_19_4_1_U52                       | 1   |        | temp_4         | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_18ns_19_4_1_U52                       | 1   |        | zext_ln19      | zext   | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U53                       | 1   |        | temp_5         | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U53                       | 1   |        | zext_ln18_11   | zext   | dsp_slice | 3       |
+|        mul_8ns_8ns_16_1_1_U43                                   |     |        | temp_6         | mul    | auto      | 0       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U48                       | 1   |        | temp_7         | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U48                       | 1   |        | zext_ln19_1    | zext   | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U46                       | 1   |        | add_ln19       | add    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U47                       | 1   |        | add_ln19_1     | add    | dsp_slice | 3       |
+|        add_ln19_2_fu_497_p2                                     |     |        | add_ln19_2     | add    | fabric    | 0       |
+|        mac_muladd_8ns_8ns_18ns_19_4_1_U52                       | 1   |        | add_ln19_3     | add    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U48                       | 1   |        | add_ln19_4     | add    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U53                       | 1   |        | add_ln19_5     | add    | dsp_slice | 3       |
+|        output_fu_532_p2                                         |     |        | output         | add    | fabric    | 0       |
+|        icmp_ln36_fu_557_p2                                      |     |        | icmp_ln36      | setne  | auto      | 0       |
+|        index_fu_597_p3                                          |     |        | index          | select | auto_sel  | 0       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U49                       | 1   |        | temp_8         | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U49                       | 1   |        | zext_ln18_10   | zext   | dsp_slice | 3       |
+|        mul_8ns_8ns_16_1_1_U44                                   |     |        | temp_9         | mul    | auto      | 0       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U50                       | 1   |        | temp_10        | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U50                       | 1   |        | zext_ln18_14   | zext   | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_18ns_19_4_1_U54                       | 1   |        | temp_11        | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_18ns_19_4_1_U54                       | 1   |        | zext_ln19_6    | zext   | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U55                       | 1   |        | temp_12        | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U55                       | 1   |        | zext_ln18_15   | zext   | dsp_slice | 3       |
+|        mul_8ns_8ns_16_1_1_U45                                   |     |        | temp_13        | mul    | auto      | 0       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U51                       | 1   |        | temp_14        | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U51                       | 1   |        | zext_ln19_8    | zext   | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U49                       | 1   |        | add_ln19_7     | add    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U50                       | 1   |        | add_ln19_8     | add    | dsp_slice | 3       |
+|        add_ln19_9_fu_516_p2                                     |     |        | add_ln19_9     | add    | fabric    | 0       |
+|        mac_muladd_8ns_8ns_18ns_19_4_1_U54                       | 1   |        | add_ln19_10    | add    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U51                       | 1   |        | add_ln19_11    | add    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U55                       | 1   |        | add_ln19_12    | add    | dsp_slice | 3       |
+|        output_2_fu_566_p2                                       |     |        | output_2       | add    | fabric    | 0       |
+|        icmp_ln36_1_fu_591_p2                                    |     |        | icmp_ln36_1    | setne  | auto      | 0       |
+|        index_1_fu_608_p3                                        |     |        | index_1        | select | auto_sel  | 0       |
+|     + mlp_2nd_layer_2d_4u_s                                     | 2   |        |                |        |           |         |
+|      + mlp_2nd_layer_2d_4u_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP | 2   |        |                |        |           |         |
+|        icmp_ln64_fu_125_p2                                      |     |        | icmp_ln64      | seteq  | auto      | 0       |
+|        add_ln64_fu_131_p2                                       |     |        | add_ln64       | add    | fabric    | 0       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U97                       | 1   |        | temp           | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U97                       | 1   |        | zext_ln53      | zext   | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_16ns_17_4_1_U97                       | 1   |        | output         | add    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U98                       | 1   |        | temp_1         | mul    | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U98                       | 1   |        | zext_ln53_1    | zext   | dsp_slice | 3       |
+|        mac_muladd_8ns_8ns_17ns_18_4_1_U98                       | 1   |        | output_1       | add    | dsp_slice | 3       |
+|        icmp_ln71_fu_179_p2                                      |     |        | icmp_ln71      | setne  | auto      | 0       |
+|    + compute_and_store_Pipeline_STORE_CHUNK_LOOP                | 0   |        |                |        |           |         |
+|      icmp_ln30_fu_97_p2                                         |     |        | icmp_ln30      | seteq  | auto      | 0       |
+|      add_ln30_1_fu_103_p2                                       |     |        | add_ln30_1     | add    | fabric    | 0       |
++-----------------------------------------------------------------+-----+--------+----------------+--------+-----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++------------------------------------------------------------------------------------+--------------+-------------+------+------+--------+--------------------------------------------------------------------------------+------+---------+------------------+
+| Name                                                                               | Usage        | Type        | BRAM | URAM | Pragma | Variable                                                                       | Impl | Latency | Bitwidth, Depth, |
+|                                                                                    |              |             |      |      |        |                                                                                |      |         | Banks            |
++------------------------------------------------------------------------------------+--------------+-------------+------+------+--------+--------------------------------------------------------------------------------+------+---------+------------------+
+| + mlp_maxi_wrapper                                                                 |              |             | 4    | 0    |        |                                                                                |      |         |                  |
+|   control_s_axi_U                                                                  | interface    | s_axilite   |      |      |        |                                                                                |      |         |                  |
+|   gmem_in_m_axi_U                                                                  | interface    | m_axi       | 2    |      |        |                                                                                |      |         |                  |
+|   gmem_out_m_axi_U                                                                 | interface    | m_axi       | 1    |      |        |                                                                                |      |         |                  |
+|   buffer_a_U                                                                       | ram_1p array |             |      |      |        | buffer_a                                                                       | auto | 1       | 8, 4, 1          |
+|   buffer_a_1_U                                                                     | ram_1p array |             |      |      |        | buffer_a_1                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_a_2_U                                                                     | ram_1p array |             |      |      |        | buffer_a_2                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_a_3_U                                                                     | ram_1p array |             |      |      |        | buffer_a_3                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_a_4_U                                                                     | ram_1p array |             |      |      |        | buffer_a_4                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_a_5_U                                                                     | ram_1p array |             |      |      |        | buffer_a_5                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_a_6_U                                                                     | ram_1p array |             |      |      |        | buffer_a_6                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_b_U                                                                       | ram_1p array |             |      |      |        | buffer_b                                                                       | auto | 1       | 8, 4, 1          |
+|   buffer_b_1_U                                                                     | ram_1p array |             |      |      |        | buffer_b_1                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_b_2_U                                                                     | ram_1p array |             |      |      |        | buffer_b_2                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_b_3_U                                                                     | ram_1p array |             |      |      |        | buffer_b_3                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_b_4_U                                                                     | ram_1p array |             |      |      |        | buffer_b_4                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_b_5_U                                                                     | ram_1p array |             |      |      |        | buffer_b_5                                                                     | auto | 1       | 8, 4, 1          |
+|   buffer_b_6_U                                                                     | ram_1p array |             |      |      |        | buffer_b_6                                                                     | auto | 1       | 8, 4, 1          |
+|   stored_weights1_U                                                                | ram_2p       |             |      |      |        | stored_weights1                                                                | auto | 1       | 8, 16, 1         |
+|   mlp_maxi_wrapper_unsigned_int_ap_uint_const_ap_uint_unsigned_int_ap_uint_const_U | ram_2p       |             |      |      |        | mlp_maxi_wrapper_unsigned_int_ap_uint_const_ap_uint_unsigned_int_ap_uint_const | auto | 1       | 8, 3, 1          |
+|  + overlap_step                                                                    |              |             | 1    | 0    |        |                                                                                |      |         |                  |
+|   + compute_and_store                                                              |              |             | 1    | 0    |        |                                                                                |      |         |                  |
+|     local_output_U                                                                 | ram_1p array |             |      |      |        | local_output                                                                   | auto | 1       | 1, 4, 1          |
+|    + mlp_compute_chunk                                                             |              |             | 1    | 0    |        |                                                                                |      |         |                  |
+|      hidden_fifo_U                                                                 | fifo channel | stream      |      |      |        | hidden_fifo                                                                    | srl  | 0       | 16, 2, 1         |
+|      valid_sample_count_c_U                                                        | fifo channel | scalar prop |      |      |        | valid_sample_count_c                                                           | srl  | 0       | 3, 2, 1          |
+|     + mlp_1st_layer_2d_4u_s                                                        |              |             | 1    | 0    |        |                                                                                |      |         |                  |
+|      + mlp_1st_layer_2d_4u_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP                    |              |             | 1    | 0    |        |                                                                                |      |         |                  |
+|        SIGMOID_TABLE_U                                                             | rom_2p       |             | 1    |      |        | SIGMOID_TABLE                                                                  | auto | 1       | 8, 256, 1        |
++------------------------------------------------------------------------------------+--------------+-------------+------+------+--------+--------------------------------------------------------------------------------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------------+-------------------------------------------------------------+-------------------------------------------------------------------------------------------+
+| Type            | Options                                                     | Location                                                                                  |
++-----------------+-------------------------------------------------------------+-------------------------------------------------------------------------------------------+
+| inline          | off                                                         | ../../MLP_Accelerator/compute/mlp.cpp:26 in mlp_1st_layer_2d                              |
+| pipeline        | II=1                                                        | ../../MLP_Accelerator/compute/mlp.cpp:30 in mlp_1st_layer_2d                              |
+| unroll          |                                                             | ../../MLP_Accelerator/compute/mlp.cpp:34 in mlp_1st_layer_2d                              |
+| inline          | off                                                         | ../../MLP_Accelerator/compute/mlp.cpp:61 in mlp_2nd_layer_2d                              |
+| pipeline        | II=1                                                        | ../../MLP_Accelerator/compute/mlp.cpp:65 in mlp_2nd_layer_2d                              |
+| dataflow        |                                                             | ../../MLP_Accelerator/compute/mlp.cpp:80 in mlp                                           |
+| stream          | variable=hidden_fifo depth=2                                | ../../MLP_Accelerator/compute/mlp.cpp:82 in mlp, hidden_fifo                              |
+| dataflow        |                                                             | ../../MLP_Accelerator/compute/mlp.cpp:93 in mlp_compute_chunk                             |
+| stream          | variable=hidden_fifo depth=2                                | ../../MLP_Accelerator/compute/mlp.cpp:95 in mlp_compute_chunk, hidden_fifo                |
+| inline          | off                                                         | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:8 in load_chunk                        |
+| pipeline        | II=1                                                        | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:12 in load_chunk                       |
+| inline          | off                                                         | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:25 in compute_and_store                |
+| pipeline        | II=1                                                        | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:31 in compute_and_store                |
+| inline          | off                                                         | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:48 in overlap_step                     |
+| dataflow        |                                                             | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:49 in overlap_step                     |
+| interface       | m_axi port=input_ddr offset=slave bundle=gmem_in depth=448  | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:61 in mlp_maxi_wrapper, input_ddr      |
+| interface       | m_axi port=output_ddr offset=slave bundle=gmem_out depth=64 | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:62 in mlp_maxi_wrapper, output_ddr     |
+| interface       | s_axilite port=input_ddr bundle=control                     | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:63 in mlp_maxi_wrapper, input_ddr      |
+| interface       | s_axilite port=output_ddr bundle=control                    | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:64 in mlp_maxi_wrapper, output_ddr     |
+| interface       | s_axilite port=sample_count bundle=control                  | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:65 in mlp_maxi_wrapper, sample_count   |
+| interface       | s_axilite port=command bundle=control                       | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:66 in mlp_maxi_wrapper, command        |
+| interface       | s_axilite port=weight_matrix1 bundle=control                | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:67 in mlp_maxi_wrapper, weight_matrix1 |
+| interface       | s_axilite port=weight_matrix2 bundle=control                | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:68 in mlp_maxi_wrapper, weight_matrix2 |
+| interface       | s_axilite port=return bundle=control                        | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:69 in mlp_maxi_wrapper, return         |
+| reset           | variable=weights_ready                                      | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:75 in mlp_maxi_wrapper, weights_ready  |
+| reset           | variable=output_valid                                       | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:76 in mlp_maxi_wrapper, output_valid   |
+| array_partition | variable=buffer_a complete dim=2                            | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:109 in mlp_maxi_wrapper, buffer_a      |
+| array_partition | variable=buffer_b complete dim=2                            | ../../MLP_Accelerator/wrapper/mlp_maxi_wrapper.cpp:110 in mlp_maxi_wrapper, buffer_b      |
++-----------------+-------------------------------------------------------------+-------------------------------------------------------------------------------------------+
+
+

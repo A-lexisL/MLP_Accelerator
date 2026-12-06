@@ -1,0 +1,58 @@
+================================================================
+== Design Size Report
+================================================================
+
+* Total Instructions per Compilation Phase
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Phase         | Step                        | Instructions | Description                                                                            |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Compile/Link  |                             | 1,763        | After all functions are compiled and linked into a single design                       |
+|               |                             |              |                                                                                        |
+| Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
+|               | (1) unroll                  |   854        | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |   723        | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |   662        | user inline pragmas are applied                                                        |
+|               | (4) simplification          |   558        | simplification of applied user inline pragmas                                          |
+|               |                             |              |                                                                                        |
+| Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
+|               | (1) array partition         |   850        | user array partition pragmas are applied                                               |
+|               | (2) simplification          |   732        | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |   736        | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |   782        | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |   799        | array access pattern optmizations                                                      |
+|               |                             |              |                                                                                        |
+| Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
+|               | (1) loop simplification     |   799        | loop and instruction simplification                                                    |
+|               | (2) parallelization         |   799        | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         |   801        | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |   801        | simplification of design after performance transformations                             |
+|               |                             |              |                                                                                        |
+| HW Transforms |                             |              | After hardware transfomations                                                          |
+|               | (1) lowering                |   808        | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |   807        | high level synthesis optimizations                                                     |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+
+* Instructions per Function for each Compilation Phase
++----------------------------+-------------------------+-----------------+---------------+---------------+---------------+---------------+
+| Function                   | Location                | Compile/Link    | Unroll/Inline | Array/Struct  | Performance   | HW Transforms |
++----------------------------+-------------------------+-----------------+---------------+---------------+---------------+---------------+
+| + mlp_maxi_wrapper         | mlp_maxi_wrapper.cpp:55 | 1,763           | 558           | 799           | 801           | 807           |
+|    load_chunk              | mlp_maxi_wrapper.cpp:4  |   23            |  23           |  64           |  64           |  72           |
+|  + overlap_step            | mlp_maxi_wrapper.cpp:38 | 1,578 (2 calls) | 434 (2 calls) | 572 (2 calls) | 574 (2 calls) | 588 (2 calls) |
+|     load_chunk             | mlp_maxi_wrapper.cpp:4  |   46 (2 calls)  |  46 (2 calls) | 132 (2 calls) | 132 (2 calls) | 150 (2 calls) |
+|   + compute_and_store      | mlp_maxi_wrapper.cpp:19 | 1,526 (2 calls) | 382 (2 calls) | 434 (2 calls) | 436 (2 calls) | 428 (2 calls) |
+|    + mlp_compute_chunk     | mlp.cpp:88              | 1,476 (2 calls) | 342 (2 calls) | 396 (2 calls) | 394 (2 calls) | 378 (2 calls) |
+|     + mlp_1st_layer_2d<16> | mlp.cpp:25              |  728 (2 calls)  | 258 (2 calls) | 284 (2 calls) | 282 (2 calls) | 274 (2 calls) |
+|        mlp_1st_layer_1d    | mlp.cpp:13              |  504 (2 calls)  |               |               |               |               |
+|     + mlp_2nd_layer_2d<16> | mlp.cpp:60              |  726 (2 calls)  |  72 (2 calls) | 100 (2 calls) | 100 (2 calls) |  88 (2 calls) |
+|        mlp_2nd_layer_1d    | mlp.cpp:47              |  504 (2 calls)  |               |               |               |               |
++----------------------------+-------------------------+-----------------+---------------+---------------+---------------+---------------+
+
+* Design Size Message Settings
++---------------------------------------------+--------+------------------------------------------------------------------+
+| Message Setting                             | Value  | Description                                                      |
++---------------------------------------------+--------+------------------------------------------------------------------+
+| config_compile -design_size_maximum_warning | 100000 | Show a warning when total design instructions exceeds this value |
++---------------------------------------------+--------+------------------------------------------------------------------+
+
+

@@ -1,0 +1,12 @@
+                             latency        interval
+transaction       0:              85              79
+transaction       1:              42              36
+transaction       2:              63              57
+transaction       3:             669             663
+transaction       4:             280             274
+transaction       5:             175             169
+transaction       6:             112             106
+transaction       7:              42              36
+transaction       8:              42              36
+transaction       9:              93              87
+transaction      10:             310               x
