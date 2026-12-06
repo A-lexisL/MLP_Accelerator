@@ -1,0 +1,227 @@
+
+****** vitis-run v2024.2 (64-bit)
+  **** SW Build 5238363 on 2024-11-10-08:15:25
+  **** Start of session at: Sun Dec  6 22:37:38 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+  **** HLS Build v2024.2 5238294
+INFO: [HLS 200-2005] Using work_dir C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a 
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.h' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.h' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.h' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/test_mlp_wrapper.cpp' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/test_mlp_wrapper.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/X.inc' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/X.inc' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/w_hid.inc' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/w_hid.inc' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/w_out.inc' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/w_out.inc' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/labels.inc' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/labels.inc' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/sigmoid.csv' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/drunk/481/Final_Project/MLP_Accelerator/tests/sigmoid.csv' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.top=mlp_wrapper' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(11)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(5)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xc7z020-clg400-1' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying ini 'clock=10ns' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(4)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying ini 'cosim.enable_dataflow_profiling=true' from C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls_config.cfg(6)
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "D:/Xilinux_Vivado/Vitis/2024.2/vcxx/libexec/clang++"
+   Compiling test_mlp_wrapper.cpp_pre.cpp.tb.cpp
+   Compiling mlp.cpp_pre.cpp.tb.cpp
+   Compiling mlp_wrapper.cpp_pre.cpp.tb.cpp
+   Compiling apatb_mlp_wrapper.cpp
+   Compiling apatb_mlp_wrapper_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+PASS: persistent input/weights, repeated inference and weight reload
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 64
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+
+C:\Users\drunk\481\Final_Project\MLP_HLS_BUILD\P2_hidden_output_dataflow\mlp_p2a\hls\sim\verilog>set PATH= 
+
+C:\Users\drunk\481\Final_Project\MLP_HLS_BUILD\P2_hidden_output_dataflow\mlp_p2a\hls\sim\verilog>call D:/Xilinux_Vivado/Vivado/2024.2/bin/xelab xil_defaultlib.apatb_mlp_wrapper_top glbl -Oenable_linking_all_libraries  -prj mlp_wrapper.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm  -L floating_point_v7_0_24 -L floating_point_v7_1_19 --lib "ieee_proposed=./ieee_proposed" -s mlp_wrapper  
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinux_Vivado/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_mlp_wrapper_top glbl -Oenable_linking_all_libraries -prj mlp_wrapper.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_24 -L floating_point_v7_1_19 --lib ieee_proposed=./ieee_proposed -s mlp_wrapper 
+Multi-threading is on. Using 14 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_slave_control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_deadlock_detection_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_detect_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_deadlock_detector.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_detector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_deadlock_report_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_report_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_mlp_wrapper_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_control_s_axi
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_control_s_axi_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_fifo_w16_d2_S.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_fifo_w16_d2_S
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_fifo_w16_d2_S_ShiftReg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mac_muladd_8ns_8ns_16ns_17_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mac_muladd_8ns_8ns_16ns_17_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mac_muladd_8ns_8ns_16ns_17_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mac_muladd_8ns_8ns_17ns_18_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mac_muladd_8ns_8ns_17ns_18_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mac_muladd_8ns_8ns_17ns_18_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mac_muladd_8ns_8ns_18ns_19_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mac_muladd_8ns_8ns_18ns_19_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mac_muladd_8ns_8ns_18ns_19_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_1st_layer_2d.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_1st_layer_2d
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_1st_layer_2d_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_1st_layer_2d_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_1st_layer_2d_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_SIGMOID_TABLE_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_1st_layer_2d_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_SIGMOID_TABLE_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_2nd_layer_2d.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_2nd_layer_2d
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_2nd_layer_2d_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_2nd_layer_2d_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_RAM_cud.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_RAM_cud
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_RAM_AUbkb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_RAM_AUbkb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_mul_8ns_8ns_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_mul_8ns_8ns_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_stored_weights1_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mlp_wrapper_stored_weights1_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd0' [C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_control_s_axi.v:223]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd0' [C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_control_s_axi.v:243]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd1' [C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_control_s_axi.v:269]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd0' [C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper_control_s_axi.v:283]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.mlp_wrapper_stored_weights1_RAM_...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_unsigned...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_unsigned...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_1st_layer_2d_Pip...
+Compiling module xil_defaultlib.mlp_wrapper_mul_8ns_8ns_16_1_1(N...
+Compiling module xil_defaultlib.mlp_wrapper_mac_muladd_8ns_8ns_1...
+Compiling module xil_defaultlib.mlp_wrapper_mac_muladd_8ns_8ns_1...
+Compiling module xil_defaultlib.mlp_wrapper_mac_muladd_8ns_8ns_1...
+Compiling module xil_defaultlib.mlp_wrapper_mac_muladd_8ns_8ns_1...
+Compiling module xil_defaultlib.mlp_wrapper_mac_muladd_8ns_8ns_1...
+Compiling module xil_defaultlib.mlp_wrapper_mac_muladd_8ns_8ns_1...
+Compiling module xil_defaultlib.mlp_wrapper_flow_control_loop_pi...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_1st_layer_2d_Pip...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_1st_layer_2d
+Compiling module xil_defaultlib.mlp_wrapper_mlp_2nd_layer_2d_Pip...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_2nd_layer_2d
+Compiling module xil_defaultlib.mlp_wrapper_fifo_w16_d2_S_ShiftR...
+Compiling module xil_defaultlib.mlp_wrapper_fifo_w16_d2_S_defaul...
+Compiling module xil_defaultlib.mlp_wrapper_mlp
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_mlp_wrapper_Pipeline...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi_ram(ME...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi_ram(ME...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi_ram(DE...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi_ram(ME...
+Compiling module xil_defaultlib.mlp_wrapper_control_s_axi
+Compiling module xil_defaultlib.mlp_wrapper
+Compiling module xil_defaultlib.AESL_axi_slave_control
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1340. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1349. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1390. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1457. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1466. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1507. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1574. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1583. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+WARNING: [XSIM 43-3373] "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/AESL_axi_slave_control.v" Line 1624. System function $fread is used as system task. This system function should have a LHS e.g. x=$fread().
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detect_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_report_unit(PROC_N...
+Compiling module xil_defaultlib.AESL_deadlock_detector_2
+Compiling module xil_defaultlib.df_fifo_intf_default
+Compiling module xil_defaultlib.df_process_intf_default
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_mlp_wrapper_top
+Compiling module work.glbl
+Built simulation snapshot mlp_wrapper
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sun Dec  6 22:38:12 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/mlp_wrapper/xsim_script.tcl
+# xsim {mlp_wrapper} -autoloadwcfg -tclbatch {mlp_wrapper.tcl}
+Time resolution is 1 ps
+source mlp_wrapper.tcl
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 11 [0.00%] @ "125000"
+// RTL Simulation : 1 / 11 [49.01%] @ "8525000"
+// RTL Simulation : 2 / 11 [49.01%] @ "11075000"
+// RTL Simulation : 3 / 11 [49.01%] @ "13785000"
+// RTL Simulation : 4 / 11 [49.01%] @ "16335000"
+// RTL Simulation : 5 / 11 [49.01%] @ "23365000"
+// RTL Simulation : 6 / 11 [49.01%] @ "32645000"
+// RTL Simulation : 7 / 11 [49.01%] @ "35945000"
+// RTL Simulation : 8 / 11 [49.01%] @ "38705000"
+// RTL Simulation : 9 / 11 [49.01%] @ "42135000"
+// RTL Simulation : 10 / 11 [49.01%] @ "49165000"
+// RTL Simulation : 11 / 11 [100.00%] @ "51715000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 51775 ns : File "C:/Users/drunk/481/Final_Project/MLP_HLS_BUILD/P2_hidden_output_dataflow/mlp_p2a/hls/sim/verilog/mlp_wrapper.autotb.v" Line 325
+## quit
+INFO: [Common 17-206] Exiting xsim at Sun Dec  6 22:38:14 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+PASS: persistent input/weights, repeated inference and weight reload
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 2 seconds. Total elapsed time: 33.019 seconds; peak allocated memory: 329.242 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 37s

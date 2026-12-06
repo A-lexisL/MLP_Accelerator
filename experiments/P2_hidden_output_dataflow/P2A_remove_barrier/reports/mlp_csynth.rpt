@@ -1,0 +1,244 @@
+
+
+================================================================
+== Vitis HLS Report for 'mlp'
+================================================================
+* Date:           Sun Dec  6 22:27:25 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        mlp_p2a
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  6.888 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+----------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
+    |   min   |   max   |    min   |    max   | min | max |   Type   |
+    +---------+---------+----------+----------+-----+-----+----------+
+    |       87|       87|  0.870 us|  0.870 us|   82|   82|  dataflow|
+    +---------+---------+----------+----------+-----+-----+----------+
+
+    + Detail: 
+        * Instance: 
+        +---------------------+------------------+---------+---------+----------+----------+-----+-----+---------+
+        |                     |                  |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+        |       Instance      |      Module      |   min   |   max   |    min   |    max   | min | max |   Type  |
+        +---------------------+------------------+---------+---------+----------+----------+-----+-----+---------+
+        |mlp_1st_layer_2d_U0  |mlp_1st_layer_2d  |       81|       81|  0.810 us|  0.810 us|   81|   81|       no|
+        |mlp_2nd_layer_2d_U0  |mlp_2nd_layer_2d  |       74|       74|  0.740 us|  0.740 us|   74|   74|       no|
+        +---------------------+------------------+---------+---------+----------+----------+-----+-----+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     12|    -|
+|FIFO             |        -|    -|      99|     68|    -|
+|Instance         |        1|   12|     508|    737|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     18|    -|
+|Register         |        -|    -|       2|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        1|   12|     609|    835|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |       ~0|    5|      ~0|      1|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +---------------------+------------------+---------+----+-----+-----+-----+
+    |       Instance      |      Module      | BRAM_18K| DSP|  FF | LUT | URAM|
+    +---------------------+------------------+---------+----+-----+-----+-----+
+    |mlp_1st_layer_2d_U0  |mlp_1st_layer_2d  |        1|  10|  347|  557|    0|
+    |mlp_2nd_layer_2d_U0  |mlp_2nd_layer_2d  |        0|   2|  161|  180|    0|
+    +---------------------+------------------+---------+----+-----+-----+-----+
+    |Total                |                  |        1|  12|  508|  737|    0|
+    +---------------------+------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +---------------+---------+----+----+-----+------+-----+---------+
+    |      Name     | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +---------------+---------+----+----+-----+------+-----+---------+
+    |hidden_fifo_U  |        0|  99|   0|    -|     2|   16|       32|
+    +---------------+---------+----+----+-----+------+-----+---------+
+    |Total          |        0|  99|   0|    0|     2|   16|       32|
+    +---------------+---------+----+----+-----+------+-----+---------+
+
+    * Expression: 
+    +--------------------------------------+----------+----+---+----+------------+------------+
+    |             Variable Name            | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------------------+----------+----+---+----+------------+------------+
+    |ap_idle                               |       and|   0|  0|   2|           1|           1|
+    |ap_sync_ready                         |       and|   0|  0|   2|           1|           1|
+    |mlp_1st_layer_2d_U0_ap_start          |       and|   0|  0|   2|           1|           1|
+    |mlp_2nd_layer_2d_U0_ap_start          |       and|   0|  0|   2|           1|           1|
+    |ap_sync_mlp_1st_layer_2d_U0_ap_ready  |        or|   0|  0|   2|           1|           1|
+    |ap_sync_mlp_2nd_layer_2d_U0_ap_ready  |        or|   0|  0|   2|           1|           1|
+    +--------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                 |          |   0|  0|  12|           6|           6|
+    +--------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +------------------------------------------+----+-----------+-----+-----------+
+    |                   Name                   | LUT| Input Size| Bits| Total Bits|
+    +------------------------------------------+----+-----------+-----+-----------+
+    |ap_sync_reg_mlp_1st_layer_2d_U0_ap_ready  |   9|          2|    1|          2|
+    |ap_sync_reg_mlp_2nd_layer_2d_U0_ap_ready  |   9|          2|    1|          2|
+    +------------------------------------------+----+-----------+-----+-----------+
+    |Total                                     |  18|          4|    2|          4|
+    +------------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +------------------------------------------+---+----+-----+-----------+
+    |                   Name                   | FF| LUT| Bits| Const Bits|
+    +------------------------------------------+---+----+-----+-----------+
+    |ap_sync_reg_mlp_1st_layer_2d_U0_ap_ready  |  1|   0|    1|          0|
+    |ap_sync_reg_mlp_2nd_layer_2d_U0_ap_ready  |  1|   0|    1|          0|
+    +------------------------------------------+---+----+-----+-----------+
+    |Total                                     |  2|   0|    2|          0|
+    +------------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------------------------------------------------------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+|                                     RTL Ports                                     | Dir | Bits|  Protocol  |                               Source Object                              |    C Type    |
++-----------------------------------------------------------------------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+|output_matrix_address0                                                             |  out|    6|   ap_memory|                                                             output_matrix|         array|
+|output_matrix_ce0                                                                  |  out|    1|   ap_memory|                                                             output_matrix|         array|
+|output_matrix_d0                                                                   |  out|    8|   ap_memory|                                                             output_matrix|         array|
+|output_matrix_q0                                                                   |   in|    8|   ap_memory|                                                             output_matrix|         array|
+|output_matrix_we0                                                                  |  out|    1|   ap_memory|                                                             output_matrix|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_address0  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_ce0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_d0        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_q0        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_we0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_address1  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_ce1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_d1        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_q1        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_we1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_address0  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_ce0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_d0        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_q0        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_we0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_address1  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_ce1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_d1        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_q1        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_we1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_address0  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_ce0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_d0        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_q0        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_we0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_address1  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_ce1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_d1        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_q1        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_we1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_address0  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_ce0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_d0        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_q0        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_we0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_address1  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_ce1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_d1        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_q1        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_we1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_address0  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_ce0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_d0        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_q0        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_we0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_address1  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_ce1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_d1        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_q1        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_we1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_address0  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_ce0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_d0        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_q0        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_we0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_address1  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_ce1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_d1        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_q1        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2_we1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_2|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_address0  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_ce0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_d0        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_q0        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_we0       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_address1  |  out|    6|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_ce1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_d1        |  out|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_q1        |   in|    8|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1_we1       |  out|    1|   ap_memory|  mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_1|         array|
+|stored_weights1_address0                                                           |  out|    4|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_ce0                                                                |  out|    1|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_d0                                                                 |  out|    8|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_q0                                                                 |   in|    8|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_we0                                                                |  out|    1|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_address1                                                           |  out|    4|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_ce1                                                                |  out|    1|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_d1                                                                 |  out|    8|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_q1                                                                 |   in|    8|   ap_memory|                                                           stored_weights1|         array|
+|stored_weights1_we1                                                                |  out|    1|   ap_memory|                                                           stored_weights1|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_address0    |  out|    2|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_ce0         |  out|    1|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_d0          |  out|    8|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_q0          |   in|    8|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_we0         |  out|    1|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_address1    |  out|    2|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_ce1         |  out|    1|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_d1          |  out|    8|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_q1          |   in|    8|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_we1         |  out|    1|   ap_memory|    mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const|         array|
+|ap_clk                                                                             |   in|    1|  ap_ctrl_hs|                                                                       mlp|  return value|
+|ap_rst                                                                             |   in|    1|  ap_ctrl_hs|                                                                       mlp|  return value|
+|ap_start                                                                           |   in|    1|  ap_ctrl_hs|                                                                       mlp|  return value|
+|ap_done                                                                            |  out|    1|  ap_ctrl_hs|                                                                       mlp|  return value|
+|ap_ready                                                                           |  out|    1|  ap_ctrl_hs|                                                                       mlp|  return value|
+|ap_idle                                                                            |  out|    1|  ap_ctrl_hs|                                                                       mlp|  return value|
+|ap_continue                                                                        |   in|    1|  ap_ctrl_hs|                                                                       mlp|  return value|
++-----------------------------------------------------------------------------------+-----+-----+------------+--------------------------------------------------------------------------+--------------+
+

@@ -1,0 +1,10 @@
+P2A screenshots required in Vitis Unified IDE 2024.2:
+1. Dataflow Viewer: hidden producer -> hidden_pair FIFO -> output consumer. Open P2A component, run/open C Synthesis, then Analysis > Dataflow Viewer (if available).
+2. Hidden stage Schedule Viewer: open hidden function or loop from Synthesis reports.
+3. Output stage Schedule Viewer: open output function or loop from Synthesis reports.
+4. Hidden loop performance: trip count, iteration latency, achieved II.
+5. Output loop performance: trip count, iteration latency, achieved II.
+6. FIFO/channel detail: width, depth, storage, stalls if reported.
+7. Top synthesis utilization: LUT/FF/DSP/BRAM and estimated clock.
+8. C/RTL Co-Simulation Summary: PASS, latency, interval.
+GUI labels may vary; use Vitis Explorer > mlp_p2a > hls > Reports if Analysis menu differs.

@@ -1,0 +1,11 @@
+P0 versus selected P1 screenshots in Vitis Unified IDE 2024.2:
+
+1. Hidden loop performance table: trip count, iteration latency, target II, achieved II, loop latency.
+2. Hidden Schedule Viewer: choose the selected P1 hidden module in C SYNTHESIS > Reports > Schedule Viewer.
+3. Hidden operator binding: capture all DSP MAC and fabric multiplier instances in the Synthesis report's Bind Op section. Highest priority if 14 paths are achieved.
+4. Storage mapping: capture stored_input, stored_weights1, hidden_matrix, and SIGMOID_TABLE mappings in Bind Storage / Storage Report. Generated array names may require comparison with the archived text report.
+5. Top-level utilization: LUT, FF, DSP, BRAM_18K, URAM in C SYNTHESIS > Reports > Synthesis.
+6. Hidden-module utilization: LUT, FF, DSP, BRAM_18K.
+7. C/RTL Co-Simulation Summary: Verilog Pass, latency, interval, and total cycles in C/RTL CO-SIMULATION > Reports > Cosimulation.
+
+If the CLI-generated reports are not listed, refresh the component in Vitis Components Explorer. Do not rerun synthesis just to refresh the GUI.

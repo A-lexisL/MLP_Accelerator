@@ -1,0 +1,1027 @@
+<profile>
+    <ReportVersion>
+        <Version>2024.2</Version>
+    </ReportVersion>
+    <UserAssignments>
+        <unit>ns</unit>
+        <ProductFamily>zynq</ProductFamily>
+        <Part>xc7z020-clg400-1</Part>
+        <TopModelName>mlp_wrapper</TopModelName>
+        <TargetClockPeriod>10.00</TargetClockPeriod>
+        <ClockUncertainty>2.70</ClockUncertainty>
+        <FlowTarget>vivado</FlowTarget>
+    </UserAssignments>
+    <PerformanceEstimates>
+        <PipelineType>no</PipelineType>
+        <SummaryOfTimingAnalysis>
+            <unit>ns</unit>
+            <EstimatedClockPeriod>6.952</EstimatedClockPeriod>
+        </SummaryOfTimingAnalysis>
+        <SummaryOfOverallLatency>
+            <unit>clock cycles</unit>
+            <Best-caseLatency>1</Best-caseLatency>
+            <Average-caseLatency>104</Average-caseLatency>
+            <Worst-caseLatency>454</Worst-caseLatency>
+            <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>1.040 us</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>4.540 us</Worst-caseRealTimeLatency>
+            <Interval-min>2</Interval-min>
+            <Interval-max>455</Interval-max>
+        </SummaryOfOverallLatency>
+        <SummaryOfViolations>
+            <IssueType>-</IssueType>
+            <ViolationType>-</ViolationType>
+            <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:16</SourceLocation>
+        </SummaryOfViolations>
+    </PerformanceEstimates>
+    <AreaEstimates>
+        <Resources>
+            <BRAM_18K>2</BRAM_18K>
+            <DSP>9</DSP>
+            <FF>1380</FF>
+            <LUT>2330</LUT>
+            <URAM>0</URAM>
+        </Resources>
+        <AvailableResources>
+            <BRAM_18K>280</BRAM_18K>
+            <DSP>220</DSP>
+            <FF>106400</FF>
+            <LUT>53200</LUT>
+            <URAM>0</URAM>
+        </AvailableResources>
+    </AreaEstimates>
+    <InterfaceSummary>
+        <RtlPorts>
+            <name>s_axi_control_AWVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_AWREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_AWADDR</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>10</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_WVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_WREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_WDATA</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>32</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_WSTRB</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>4</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_ARVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_ARREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_ARADDR</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>10</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_RVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_RREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_RDATA</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>32</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_RRESP</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>2</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_BVALID</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_BREADY</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>s_axi_control_BRESP</name>
+            <Object>control</Object>
+            <Type>array</Type>
+            <IOProtocol>s_axi</IOProtocol>
+            <Dir>out</Dir>
+            <Bits>2</Bits>
+            <Attribute>unknown</Attribute>
+            <CType>int</CType>
+            <HasCtrl>1</HasCtrl>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_clk</name>
+            <Object>mlp_wrapper</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_rst_n</name>
+            <Object>mlp_wrapper</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>interrupt</name>
+            <Object>mlp_wrapper</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>unknown</Attribute>
+        </RtlPorts>
+    </InterfaceSummary>
+    <RTLDesignHierarchy>
+        <TopModule MAX_DEPTH="3">
+            <ModuleName>mlp_wrapper</ModuleName>
+            <InstancesList>
+                <Instance>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1_fu_346</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>346</ID>
+                    <BindInstances>icmp_ln8_fu_215_p2 add_ln8_fu_221_p2 add_ln8_1_fu_238_p2 icmp_ln10_fu_244_p2 select_ln6_fu_250_p3 select_ln8_fu_258_p3 add_ln10_fu_270_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP_fu_366</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>366</ID>
+                    <BindInstances>icmp_ln8_fu_237_p2 add_ln8_2_fu_243_p2 add_ln8_fu_260_p2 icmp_ln10_fu_266_p2 select_ln6_fu_272_p3 select_ln8_fu_280_p3 add_ln11_fu_304_p2 add_ln10_fu_315_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP_fu_388</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>388</ID>
+                    <BindInstances>icmp_ln10_fu_69_p2 add_ln10_fu_75_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_fu_400</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>400</ID>
+                    <BindInstances>icmp_ln21_fu_414_p2 add_ln21_fu_420_p2 mac_muladd_8ns_8ns_16ns_17_4_1_U7 mac_muladd_8ns_8ns_16ns_17_4_1_U7 mul_8ns_8ns_16_1_1_U1 mac_muladd_8ns_8ns_16ns_17_4_1_U8 mac_muladd_8ns_8ns_16ns_17_4_1_U8 mul_8ns_8ns_16_1_1_U2 mac_muladd_8ns_8ns_16ns_17_4_1_U9 mac_muladd_8ns_8ns_16ns_17_4_1_U9 mul_8ns_8ns_16_1_1_U3 mac_muladd_8ns_8ns_16ns_17_4_1_U10 mac_muladd_8ns_8ns_16ns_17_4_1_U10 mac_muladd_8ns_8ns_16ns_17_4_1_U7 mac_muladd_8ns_8ns_16ns_17_4_1_U8 add_ln13_13_fu_524_p2 add_ln13_2_fu_528_p2 mac_muladd_8ns_8ns_16ns_17_4_1_U9 mac_muladd_8ns_8ns_16ns_17_4_1_U10 add_ln13_15_fu_548_p2 add_ln13_5_fu_552_p2 add_ln13_6_fu_566_p2 output_fu_572_p2 icmp_ln26_fu_678_p2 index_fu_683_p3 mac_muladd_8ns_8ns_16ns_17_4_1_U11 mac_muladd_8ns_8ns_16ns_17_4_1_U11 mul_8ns_8ns_16_1_1_U4 mac_muladd_8ns_8ns_16ns_17_4_1_U12 mac_muladd_8ns_8ns_16ns_17_4_1_U12 mul_8ns_8ns_16_1_1_U5 mac_muladd_8ns_8ns_16ns_17_4_1_U13 mac_muladd_8ns_8ns_16ns_17_4_1_U13 mul_8ns_8ns_16_1_1_U6 mac_muladd_8ns_8ns_16ns_17_4_1_U14 mac_muladd_8ns_8ns_16ns_17_4_1_U14 mac_muladd_8ns_8ns_16ns_17_4_1_U11 mac_muladd_8ns_8ns_16ns_17_4_1_U12 add_ln13_17_fu_604_p2 add_ln13_9_fu_608_p2 mac_muladd_8ns_8ns_16ns_17_4_1_U13 mac_muladd_8ns_8ns_16ns_17_4_1_U14 add_ln13_18_fu_628_p2 add_ln13_12_fu_632_p2 add_ln13_14_fu_646_p2 output_1_fu_652_p2 icmp_ln26_1_fu_695_p2 index_1_fu_700_p3 SIGMOID_TABLE_U</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP_fu_452</InstName>
+                    <ModuleName>mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>452</ID>
+                    <BindInstances>icmp_ln49_fu_143_p2 add_ln49_fu_149_p2 mul_8ns_8ns_16_1_1_U43 mac_muladd_8ns_8ns_16ns_17_4_1_U44 mac_muladd_8ns_8ns_16ns_17_4_1_U44 mac_muladd_8ns_8ns_16ns_17_4_1_U44 output_fu_184_p2 icmp_ln53_fu_199_p2</BindInstances>
+                </Instance>
+            </InstancesList>
+            <BindInstances>hidden_matrix_U hidden_matrix_2_U and_ln54_fu_471_p2 or_ln67_fu_568_p2 mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_10_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_9_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_8_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_17_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_16_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_15_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_14_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_13_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_12_U mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_11_U control_s_axi_U</BindInstances>
+        </TopModule>
+    </RTLDesignHierarchy>
+    <ModuleInformation>
+        <Module>
+            <Name>mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP</Name>
+            <Loops>
+                <MLP_1ST_LAYER_2D_OUTER_LOOP/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>6.343</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>71</Best-caseLatency>
+                    <Average-caseLatency>71</Average-caseLatency>
+                    <Worst-caseLatency>71</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.710 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.710 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.710 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>65</PipelineInitiationInterval>
+                    <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <MLP_1ST_LAYER_2D_OUTER_LOOP>
+                        <Name>MLP_1ST_LAYER_2D_OUTER_LOOP</Name>
+                        <Slack>7.30</Slack>
+                        <TripCount>64</TripCount>
+                        <Latency>69</Latency>
+                        <AbsoluteTimeLatency>0.690 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>7</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <InstanceList/>
+                    </MLP_1ST_LAYER_2D_OUTER_LOOP>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:19~C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:63~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:55</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <MLP_1ST_LAYER_2D_OUTER_LOOP>
+                            <Name>MLP_1ST_LAYER_2D_OUTER_LOOP</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:21~C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:63~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:55</SourceLocation>
+                        </MLP_1ST_LAYER_2D_OUTER_LOOP>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <BRAM_18K>1</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>~0</UTIL_BRAM>
+                    <DSP>8</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>3</UTIL_DSP>
+                    <FF>281</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>677</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>1</UTIL_LUT>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln21_fu_414_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:21" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln21" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln21_fu_420_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:21" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln21" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U7" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U7" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln12_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U1" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_7" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U8" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_8" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U8" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln12_9" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_9" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U9" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_10" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U9" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln12_11" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U3" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_11" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U10" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_12" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U10" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln13" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U7" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U8" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_13_fu_524_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_13" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_2_fu_528_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U9" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_3" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U10" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_4" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_15_fu_548_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_15" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_5_fu_552_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_5" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_6_fu_566_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_6" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="output_fu_572_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="output" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln26_fu_678_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln26" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="index_fu_683_p3" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="index" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U11" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_21" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U11" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln12_13" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U4" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_22" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U12" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_23" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U12" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln12_15" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U5" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_24" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U13" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_25" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U13" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln12_17" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U6" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_26" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U14" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:12" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_20" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U14" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln13_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U11" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_7" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U12" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_8" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_17_fu_604_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_17" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_9_fu_608_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_9" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U13" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_10" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U14" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_11" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_18_fu_628_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_18" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_12_fu_632_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_12" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln13_14_fu_646_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln13_14" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="output_1_fu_652_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="output_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln26_1_fu_695_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln26_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="MLP_1ST_LAYER_2D_OUTER_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="index_1_fu_700_p3" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="index_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="storage" BRAM="1" BUNDLEDNAME="" DISPNAME="bind_storage rom_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="rom_2p" PRAGMA="" RTLNAME="SIGMOID_TABLE_U" SOURCE="" STORAGESIZE="8 256 1" STORAGESUBTYPE="" STORAGEUSAGE="rom_2p" URAM="0" VARIABLE="SIGMOID_TABLE" VISIBLE="true"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP</Name>
+            <Loops>
+                <MLP_2ND_LAYER_2D_OUTER_LOOP/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>6.270</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>71</Best-caseLatency>
+                    <Average-caseLatency>71</Average-caseLatency>
+                    <Worst-caseLatency>71</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.710 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.710 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.710 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>65</PipelineInitiationInterval>
+                    <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <MLP_2ND_LAYER_2D_OUTER_LOOP>
+                        <Name>MLP_2ND_LAYER_2D_OUTER_LOOP</Name>
+                        <Slack>7.30</Slack>
+                        <TripCount>64</TripCount>
+                        <Latency>69</Latency>
+                        <AbsoluteTimeLatency>0.690 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>7</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <InstanceList/>
+                    </MLP_2ND_LAYER_2D_OUTER_LOOP>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:47~C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:64~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:55</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <MLP_2ND_LAYER_2D_OUTER_LOOP>
+                            <Name>MLP_2ND_LAYER_2D_OUTER_LOOP</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:49~C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:64~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:55</SourceLocation>
+                        </MLP_2ND_LAYER_2D_OUTER_LOOP>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <DSP>1</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>~0</UTIL_DSP>
+                    <FF>132</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>176</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln49_fu_143_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:49" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln49" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln49_fu_149_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:49" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln49" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_8ns_8ns_16_1_1_U43" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="temp" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U44" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="temp_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op zext" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="zext" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U44" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="zext_ln40" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_8ns_8ns_16ns_17_4_1_U44" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln40" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="output_fu_184_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="output" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_2ND_LAYER_2D_OUTER_LOOP" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln53_fu_199_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:53" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln53" VISIBLE="false"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP1</Name>
+            <Loops>
+                <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>6.952</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>452</Best-caseLatency>
+                    <Average-caseLatency>452</Average-caseLatency>
+                    <Worst-caseLatency>452</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>4.520 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>4.520 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>4.520 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>449</PipelineInitiationInterval>
+                    <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                        <Name>MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</Name>
+                        <Slack>7.30</Slack>
+                        <TripCount>448</TripCount>
+                        <Latency>450</Latency>
+                        <AbsoluteTimeLatency>4.500 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>4</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <InstanceList/>
+                    </MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:6~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:49</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                            <Name>MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:49</SourceLocation>
+                        </MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>52</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>148</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln8_fu_215_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln8_fu_221_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln8" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln8_1_fu_238_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln8_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln10_fu_244_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:10" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln10" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="select_ln6_fu_250_p3" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:6" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="select_ln8_fu_258_p3" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln10_fu_270_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:10" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln10" VISIBLE="true"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</Name>
+            <Loops>
+                <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>6.816</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>19</Best-caseLatency>
+                    <Average-caseLatency>19</Average-caseLatency>
+                    <Worst-caseLatency>19</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.190 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.190 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.190 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>17</PipelineInitiationInterval>
+                    <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                        <Name>MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</Name>
+                        <Slack>7.30</Slack>
+                        <TripCount>16</TripCount>
+                        <Latency>17</Latency>
+                        <AbsoluteTimeLatency>0.170 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>3</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <InstanceList/>
+                    </MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:6~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:43</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                            <Name>MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:43</SourceLocation>
+                        </MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>21</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>138</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln8_fu_237_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln8_2_fu_243_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln8_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln8_fu_260_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln8" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln10_fu_266_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:10" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln10" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="select_ln6_fu_272_p3" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:6" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="select_ln8_fu_280_p3" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:8" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln11_fu_304_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:11" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln11" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_OUTER_LOOP_MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln10_fu_315_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:10" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln10" VISIBLE="true"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>mlp_wrapper_Pipeline_MLP_COPY_MATRIX_INNER_LOOP</Name>
+            <Loops>
+                <MLP_COPY_MATRIX_INNER_LOOP/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>4.741</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>5</Best-caseLatency>
+                    <Average-caseLatency>5</Average-caseLatency>
+                    <Worst-caseLatency>5</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>50.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>50.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>50.000 ns</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>4</PipelineInitiationInterval>
+                    <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <MLP_COPY_MATRIX_INNER_LOOP>
+                        <Name>MLP_COPY_MATRIX_INNER_LOOP</Name>
+                        <Slack>7.30</Slack>
+                        <TripCount>3</TripCount>
+                        <Latency>3</Latency>
+                        <AbsoluteTimeLatency>30.000 ns</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>2</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <InstanceList/>
+                    </MLP_COPY_MATRIX_INNER_LOOP>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:6~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:44</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <MLP_COPY_MATRIX_INNER_LOOP>
+                            <Name>MLP_COPY_MATRIX_INNER_LOOP</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:10~C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:44</SourceLocation>
+                        </MLP_COPY_MATRIX_INNER_LOOP>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>7</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>58</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln10_fu_69_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:10" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln10" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="MLP_COPY_MATRIX_INNER_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln10_fu_75_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:10" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln10" VISIBLE="true"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>mlp_wrapper</Name>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>6.952</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>1</Best-caseLatency>
+                    <Average-caseLatency>104</Average-caseLatency>
+                    <Worst-caseLatency>454</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>1.040 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>4.540 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>2 ~ 455</PipelineInitiationInterval>
+                    <PipelineType>no</PipelineType>
+                </SummaryOfOverallLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:16</SourceLocation>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <BRAM_18K>2</BRAM_18K>
+                    <AVAIL_BRAM>280</AVAIL_BRAM>
+                    <UTIL_BRAM>~0</UTIL_BRAM>
+                    <DSP>9</DSP>
+                    <AVAIL_DSP>220</AVAIL_DSP>
+                    <UTIL_DSP>4</UTIL_DSP>
+                    <FF>1380</FF>
+                    <AVAIL_FF>106400</AVAIL_FF>
+                    <UTIL_FF>1</UTIL_FF>
+                    <LUT>2330</LUT>
+                    <AVAIL_LUT>53200</AVAIL_LUT>
+                    <UTIL_LUT>4</UTIL_LUT>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="hidden_matrix_U" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:62" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p array" URAM="0" VARIABLE="hidden_matrix" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="hidden_matrix_2_U" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:62" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p array" URAM="0" VARIABLE="hidden_matrix_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln54_fu_471_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:54" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln54" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="or_ln67_fu_568_p2" SOURCE="C:/Users/drunk/481/Final_Project/MLP_Accelerator/wrapper/mlp_wrapper.cpp:67" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln67" VISIBLE="false"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_2p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_10_U" SOURCE="" STORAGESIZE="8 2 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_2p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_10" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_2p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_9_U" SOURCE="" STORAGESIZE="8 2 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_2p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_9" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_2p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_8_U" SOURCE="" STORAGESIZE="8 2 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_2p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_8" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_2p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7_U" SOURCE="" STORAGESIZE="8 2 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_2p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_7" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_2p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6_U" SOURCE="" STORAGESIZE="8 2 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_2p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_6" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_2p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5_U" SOURCE="" STORAGESIZE="8 2 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_2p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_5" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_2p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4_U" SOURCE="" STORAGESIZE="8 2 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_2p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_4" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_2p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_2p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3_U" SOURCE="" STORAGESIZE="8 2 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_2p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_3" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_17_U" SOURCE="" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_17" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_16_U" SOURCE="" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_16" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_15_U" SOURCE="" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_15" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_14_U" SOURCE="" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_14" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_13_U" SOURCE="" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_13" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_12_U" SOURCE="" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_12" VISIBLE="true"/>
+                <BindNode BINDTYPE="storage" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_storage ram_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="ram_1p" PRAGMA="" RTLNAME="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_11_U" SOURCE="" STORAGESIZE="8 64 1" STORAGESUBTYPE="" STORAGEUSAGE="ram_1p" URAM="0" VARIABLE="mlp_wrapper_unsigned_int_ap_uint_const_7_ap_uint_const_8_ap_uint_const_11" VISIBLE="true"/>
+                <BindNode BINDTYPE="adapter" BRAM="1" BUNDLEDNAME="control" DISPNAME="bind_adapter " DSP="0" ID="" IMPL="" LATENCY="" LOOP="" OPTYPE="" PRAGMA="" RTLNAME="control_s_axi_U" SOURCE="" STORAGESIZE="" STORAGESUBTYPE="s_axilite" STORAGEUSAGE="interface" URAM="0" VARIABLE=""/>
+            </BindNodes>
+        </Module>
+    </ModuleInformation>
+    <FIFOInformation/>
+    <UserConfigCommands/>
+    <Args>
+        <Arg ArgName="command" index="0" direction="in" srcType="unsigned int" srcSize="32">
+            <hwRefs>
+                <hwRef type="register" interface="s_axi_control" name="command" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="input_matrix" index="1" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
+            <hwRefs>
+                <hwRef type="memory" interface="s_axi_control" name="input_matrix" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="weight_matrix1" index="2" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
+            <hwRefs>
+                <hwRef type="memory" interface="s_axi_control" name="weight_matrix1" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="weight_matrix2" index="3" direction="in" srcType="ap_uint&lt;8&gt; const *" srcSize="8">
+            <hwRefs>
+                <hwRef type="memory" interface="s_axi_control" name="weight_matrix2" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="output_matrix" index="4" direction="out" srcType="ap_uint&lt;8&gt;*" srcSize="8">
+            <hwRefs>
+                <hwRef type="memory" interface="s_axi_control" name="output_matrix" usage="data" direction="out"/>
+            </hwRefs>
+        </Arg>
+    </Args>
+    <ReturnValue ReturnValueName="srcType">unsigned int</ReturnValue>
+    <ReturnValue ReturnValueName="srcSize">32</ReturnValue>
+    <ReturnValue ReturnValueName="hwRefs" type="register" interface="s_axi_control" name="ap_return" usage="data" direction="out"/>
+    <Interfaces>
+        <Interface InterfaceName="s_axi_control" type="axi4lite" busTypeName="aximm" mode="slave" dataWidth="32" addrWidth="10" portPrefix="s_axi_control_" paramPrefix="C_S_AXI_CONTROL_">
+            <ports>
+                <port>s_axi_control_ARADDR</port>
+                <port>s_axi_control_ARREADY</port>
+                <port>s_axi_control_ARVALID</port>
+                <port>s_axi_control_AWADDR</port>
+                <port>s_axi_control_AWREADY</port>
+                <port>s_axi_control_AWVALID</port>
+                <port>s_axi_control_BREADY</port>
+                <port>s_axi_control_BRESP</port>
+                <port>s_axi_control_BVALID</port>
+                <port>s_axi_control_RDATA</port>
+                <port>s_axi_control_RREADY</port>
+                <port>s_axi_control_RRESP</port>
+                <port>s_axi_control_RVALID</port>
+                <port>s_axi_control_WDATA</port>
+                <port>s_axi_control_WREADY</port>
+                <port>s_axi_control_WSTRB</port>
+                <port>s_axi_control_WVALID</port>
+            </ports>
+            <memories>
+                <memorie memorieName="weight_matrix1" offset="32" range="16"/>
+                <memorie memorieName="weight_matrix2" offset="48" range="8"/>
+                <memorie memorieName="output_matrix" offset="64" range="64"/>
+                <memorie memorieName="input_matrix" offset="512" range="512"/>
+            </memories>
+            <registers>
+                <register offset="0x00" name="CTRL" access="RW" description="Control signals" range="32">
+                    <fields>
+                        <field offset="0" width="1" name="AP_START" access="RW" description="Control signal Register for 'ap_start'."/>
+                        <field offset="1" width="1" name="AP_DONE" access="R" description="Control signal Register for 'ap_done'."/>
+                        <field offset="2" width="1" name="AP_IDLE" access="R" description="Control signal Register for 'ap_idle'."/>
+                        <field offset="3" width="1" name="AP_READY" access="R" description="Control signal Register for 'ap_ready'."/>
+                        <field offset="4" width="3" name="RESERVED_1" access="R" description="Reserved.  0s on read."/>
+                        <field offset="7" width="1" name="AUTO_RESTART" access="RW" description="Control signal Register for 'auto_restart'."/>
+                        <field offset="8" width="1" name="RESERVED_2" access="R" description="Reserved.  0s on read."/>
+                        <field offset="9" width="1" name="INTERRUPT" access="R" description="Control signal Register for 'interrupt'."/>
+                        <field offset="10" width="22" name="RESERVED_3" access="R" description="Reserved.  0s on read."/>
+                    </fields>
+                </register>
+                <register offset="0x04" name="GIER" access="RW" description="Global Interrupt Enable Register" range="32">
+                    <fields>
+                        <field offset="0" width="1" name="Enable" access="RW" description="Master enable for the device interrupt output to the system interrupt controller: 0 = Disabled, 1 = Enabled"/>
+                        <field offset="1" width="31" name="RESERVED" access="R" description="Reserved.  0s on read."/>
+                    </fields>
+                </register>
+                <register offset="0x08" name="IP_IER" access="RW" description="IP Interrupt Enable Register" range="32">
+                    <fields>
+                        <field offset="0" width="1" name="CHAN0_INT_EN" access="RW" description="Enable Channel 0 (ap_done) Interrupt.  0 = Disabled, 1 = Enabled."/>
+                        <field offset="1" width="1" name="CHAN1_INT_EN" access="RW" description="Enable Channel 1 (ap_ready) Interrupt.  0 = Disabled, 1 = Enabled."/>
+                        <field offset="2" width="30" name="RESERVED_0" access="R" description="Reserved.  0s on read."/>
+                    </fields>
+                </register>
+                <register offset="0x0c" name="IP_ISR" access="RW" description="IP Interrupt Status Register" range="32">
+                    <fields>
+                        <field offset="0" width="1" name="CHAN0_INT_ST" access="RTOW" description="Channel 0 (ap_done) Interrupt Status. 0 = No Channel 0 interrupt, 1 = Channel 0 interrupt."/>
+                        <field offset="1" width="1" name="CHAN1_INT_ST" access="RTOW" description="Channel 1 (ap_ready) Interrupt Status. 0 = No Channel 1 interrupt, 1 = Channel 1 interrupt."/>
+                        <field offset="2" width="30" name="RESERVED_0" access="R" description="Reserved.  0s on read."/>
+                    </fields>
+                </register>
+                <register offset="0x10" name="ap_return" access="R" description="Data signal of ap_return" range="32">
+                    <fields>
+                        <field offset="0" width="32" name="ap_return" access="R" description="Bit 31 to 0 of ap_return"/>
+                    </fields>
+                </register>
+                <register offset="0x18" name="command" access="W" description="Data signal of command" range="32">
+                    <fields>
+                        <field offset="0" width="32" name="command" access="W" description="Bit 31 to 0 of command"/>
+                    </fields>
+                </register>
+            </registers>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="24" argName="command"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="512" argName="input_matrix"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="32" argName="weight_matrix1"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="48" argName="weight_matrix2"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="64" argName="output_matrix"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="ap_clk" type="clock" busTypeName="clock" mode="slave">
+            <busParams>
+                <busParam busParamName="ASSOCIATED_BUSIF">s_axi_control</busParam>
+                <busParam busParamName="ASSOCIATED_RESET">ap_rst_n</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_clk">CLK</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_clk</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="ap_rst_n" type="reset" busTypeName="reset" mode="slave">
+            <busParams>
+                <busParam busParamName="POLARITY">ACTIVE_LOW</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_rst_n">RST</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_rst_n</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="interrupt" type="interrupt" busTypeName="interrupt" mode="master" dataWidth="1">
+            <busParams>
+                <busParam busParamName="SENSITIVITY">LEVEL_HIGH</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="interrupt">INTERRUPT</portMap>
+            </portMaps>
+            <ports>
+                <port>interrupt</port>
+            </ports>
+        </Interface>
+    </Interfaces>
+    <ReportHWInterface>
+        <section name="HW Interfaces" level="0">
+            <item name="S_AXILITE Interfaces">
+                <table>
+                    <keys size="6">Interface, Data Width, Address Width, Offset, Register, Resource Estimate</keys>
+                    <column name="s_axi_control">32, 10, 24, 0, BRAM=1</column>
+                </table>
+            </item>
+            <item name="S_AXILITE Registers">
+                <table>
+                    <keys size="7">Interface, Register, Offset, Width, Access, Description, Bit Fields</keys>
+                    <column name="s_axi_control">CTRL, 0x00, 32, RW, Control signals, 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT</column>
+                    <column name="s_axi_control">GIER, 0x04, 32, RW, Global Interrupt Enable Register, 0=Enable</column>
+                    <column name="s_axi_control">IP_IER, 0x08, 32, RW, IP Interrupt Enable Register, 0=CHAN0_INT_EN 1=CHAN1_INT_EN</column>
+                    <column name="s_axi_control">IP_ISR, 0x0c, 32, RW, IP Interrupt Status Register, 0=CHAN0_INT_ST 1=CHAN1_INT_ST</column>
+                    <column name="s_axi_control">ap_return, 0x10, 32, R, Data signal of ap_return, </column>
+                    <column name="s_axi_control">command, 0x18, 32, W, Data signal of command, </column>
+                </table>
+            </item>
+            <item name="TOP LEVEL CONTROL">
+                <table>
+                    <keys size="3">Interface, Type, Ports</keys>
+                    <column name="ap_clk">clock, ap_clk</column>
+                    <column name="ap_rst_n">reset, ap_rst_n</column>
+                    <column name="interrupt">interrupt, interrupt</column>
+                    <column name="ap_ctrl">ap_ctrl_hs, </column>
+                </table>
+            </item>
+        </section>
+    </ReportHWInterface>
+    <ReportSWInterface>
+        <section name="SW I/O Information" level="0">
+            <item name="Top Function Arguments">
+                <table>
+                    <keys size="3">Argument, Direction, Datatype</keys>
+                    <column name="command">in, unsigned int</column>
+                    <column name="input_matrix">in, ap_uint&lt;8&gt; const *</column>
+                    <column name="weight_matrix1">in, ap_uint&lt;8&gt; const *</column>
+                    <column name="weight_matrix2">in, ap_uint&lt;8&gt; const *</column>
+                    <column name="output_matrix">out, ap_uint&lt;8&gt;*</column>
+                    <column name="return">out, unsigned int</column>
+                </table>
+            </item>
+            <item name="SW-to-HW Mapping">
+                <table>
+                    <keys size="4">Argument, HW Interface, HW Type, HW Info</keys>
+                    <column name="command">s_axi_control, register, name=command offset=0x18 range=32</column>
+                    <column name="input_matrix">s_axi_control, memory, name=input_matrix offset=512 range=512</column>
+                    <column name="weight_matrix1">s_axi_control, memory, name=weight_matrix1 offset=32 range=16</column>
+                    <column name="weight_matrix2">s_axi_control, memory, name=weight_matrix2 offset=48 range=8</column>
+                    <column name="output_matrix">s_axi_control, memory, name=output_matrix offset=64 range=64</column>
+                    <column name="return">s_axi_control, register, name=ap_return offset=0x10 range=32</column>
+                </table>
+            </item>
+        </section>
+    </ReportSWInterface>
+    <ResolutionUrl key="ZZZ">docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&amp;url=ug1448-hls-guidance&amp;resourceid=ZZZ.html</ResolutionUrl>
+    <PragmaReport>
+        <Pragma type="unroll" location="../../MLP_Accelerator/compute/mlp.cpp:24" status="valid" parentFunction="mlp_1st_layer_2d" variable="" isDirective="0" options=""/>
+        <Pragma type="interface" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:21" status="valid" parentFunction="mlp_wrapper" variable="command" isDirective="0" options="s_axilite port=command bundle=control"/>
+        <Pragma type="interface" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:22" status="valid" parentFunction="mlp_wrapper" variable="input_matrix" isDirective="0" options="s_axilite port=input_matrix bundle=control"/>
+        <Pragma type="interface" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:23" status="valid" parentFunction="mlp_wrapper" variable="weight_matrix1" isDirective="0" options="s_axilite port=weight_matrix1 bundle=control"/>
+        <Pragma type="interface" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:24" status="valid" parentFunction="mlp_wrapper" variable="weight_matrix2" isDirective="0" options="s_axilite port=weight_matrix2 bundle=control"/>
+        <Pragma type="interface" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:25" status="valid" parentFunction="mlp_wrapper" variable="output_matrix" isDirective="0" options="s_axilite port=output_matrix bundle=control"/>
+        <Pragma type="interface" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:26" status="valid" parentFunction="mlp_wrapper" variable="return" isDirective="0" options="s_axilite port=return bundle=control"/>
+        <Pragma type="reset" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:34" status="valid" parentFunction="mlp_wrapper" variable="weights_ready" isDirective="0" options="variable=weights_ready"/>
+        <Pragma type="reset" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:35" status="valid" parentFunction="mlp_wrapper" variable="input_ready" isDirective="0" options="variable=input_ready"/>
+        <Pragma type="reset" location="../../MLP_Accelerator/wrapper/mlp_wrapper.cpp:36" status="valid" parentFunction="mlp_wrapper" variable="output_valid" isDirective="0" options="variable=output_valid"/>
+    </PragmaReport>
+</profile>
+

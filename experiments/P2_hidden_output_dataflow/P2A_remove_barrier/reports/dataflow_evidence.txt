@@ -1,0 +1,7 @@
+Vitis HLS 2024.2 synthesis log excerpt; full log in ../logs/synthesis.console.log
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'hidden_fifo' with compact=bit mode in 16-bits (C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:79:27)
+INFO: [XFORM 203-712] Applying dataflow to function 'mlp' (C:/Users/drunk/481/Final_Project/MLP_Accelerator/compute/mlp.cpp:81:1), detected/extracted 2 process function(s): 
+
+	 'mlp_1st_layer_2d'
+WARNING: [HLS 200-1449] Process mlp_2nd_layer_2d has both a predecessor and reads an input from its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this input via a predecessor process.
+INFO: [RTMG 210-285] Implementing FIFO 'hidden_fifo_U(mlp_wrapper_fifo_w16_d2_S)' using Shift Registers.

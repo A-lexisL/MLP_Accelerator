@@ -1,0 +1,177 @@
+
+
+================================================================
+== Vitis HLS Report for 'mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP'
+================================================================
+* Date:           Sun Dec  6 21:32:17 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        mlp_p1a
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  6.270 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |       71|       71|  0.710 us|  0.710 us|   65|   65|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                               |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |           Loop Name           |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- MLP_2ND_LAYER_2D_OUTER_LOOP  |       69|       69|         7|          1|          1|    64|       yes|
+        +-------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    1|       -|      -|    -|
+|Expression       |        -|    -|       0|     67|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    0|       0|     41|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     36|    -|
+|Register         |        -|    -|     132|     32|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    1|     132|    176|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|   ~0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +------------------------+--------------------+---------+----+---+----+-----+
+    |        Instance        |       Module       | BRAM_18K| DSP| FF| LUT| URAM|
+    +------------------------+--------------------+---------+----+---+----+-----+
+    |mul_8ns_8ns_16_1_1_U43  |mul_8ns_8ns_16_1_1  |        0|   0|  0|  41|    0|
+    +------------------------+--------------------+---------+----+---+----+-----+
+    |Total                   |                    |        0|   0|  0|  41|    0|
+    +------------------------+--------------------+---------+----+---+----+-----+
+
+    * DSP: 
+    +------------------------------------+--------------------------------+--------------+
+    |              Instance              |             Module             |  Expression  |
+    +------------------------------------+--------------------------------+--------------+
+    |mac_muladd_8ns_8ns_16ns_17_4_1_U44  |mac_muladd_8ns_8ns_16ns_17_4_1  |  i0 + i1 * i2|
+    +------------------------------------+--------------------------------+--------------+
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------+----------+----+---+----+------------+------------+
+    |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------+----------+----+---+----+------------+------------+
+    |add_ln49_fu_149_p2   |         +|   0|  0|  14|           7|           1|
+    |output_fu_184_p2     |         +|   0|  0|  25|          18|          18|
+    |icmp_ln49_fu_143_p2  |      icmp|   0|  0|  15|           7|           8|
+    |icmp_ln53_fu_199_p2  |      icmp|   0|  0|  11|           3|           1|
+    |ap_enable_pp0        |       xor|   0|  0|   2|           1|           2|
+    +---------------------+----------+----+---+----+------------+------------+
+    |Total                |          |   0|  0|  67|          36|          30|
+    +---------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_i_1     |   9|          2|    7|         14|
+    |i_fu_62                  |   9|          2|    7|         14|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  36|          8|   16|         32|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +------------------------------------+----+----+-----+-----------+
+    |                Name                | FF | LUT| Bits| Const Bits|
+    +------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                           |   1|   0|    1|          0|
+    |ap_done_reg                         |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1             |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2             |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter3             |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter4             |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter5             |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter6             |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg    |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter2_reg    |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter3_reg    |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter4_reg    |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter5_reg    |   1|   0|    1|          0|
+    |conv3_i11_i_i_i13_i_1_cast_reg_229  |   8|   0|   16|          8|
+    |conv3_i11_i_i_i13_i_cast_reg_234    |   8|   0|   16|          8|
+    |hidden_matrix_load_reg_264          |   8|   0|    8|          0|
+    |i_fu_62                             |   7|   0|    7|          0|
+    |icmp_ln53_reg_274                   |   1|   0|    1|          0|
+    |output_4_cast_cast_reg_224          |  16|   0|   18|          2|
+    |zext_ln49_reg_243                   |   7|   0|   64|         57|
+    |zext_ln49_reg_243                   |  64|  32|   64|         57|
+    +------------------------------------+----+----+-----+-----------+
+    |Total                               | 132|  32|  207|        132|
+    +------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------------------+-----+-----+------------+--------------------------------------------------+--------------+
+|         RTL Ports        | Dir | Bits|  Protocol  |                   Source Object                  |    C Type    |
++--------------------------+-----+-----+------------+--------------------------------------------------+--------------+
+|ap_clk                    |   in|    1|  ap_ctrl_hs|  mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP|  return value|
+|ap_rst                    |   in|    1|  ap_ctrl_hs|  mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP|  return value|
+|ap_start                  |   in|    1|  ap_ctrl_hs|  mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP|  return value|
+|ap_done                   |  out|    1|  ap_ctrl_hs|  mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP|  return value|
+|ap_idle                   |  out|    1|  ap_ctrl_hs|  mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP|  return value|
+|ap_ready                  |  out|    1|  ap_ctrl_hs|  mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP|  return value|
+|hidden_matrix_address0    |  out|    6|   ap_memory|                                     hidden_matrix|         array|
+|hidden_matrix_ce0         |  out|    1|   ap_memory|                                     hidden_matrix|         array|
+|hidden_matrix_q0          |   in|    8|   ap_memory|                                     hidden_matrix|         array|
+|conv3_i11_i_i_i13_i       |   in|    8|     ap_none|                               conv3_i11_i_i_i13_i|        scalar|
+|hidden_matrix_2_address0  |  out|    6|   ap_memory|                                   hidden_matrix_2|         array|
+|hidden_matrix_2_ce0       |  out|    1|   ap_memory|                                   hidden_matrix_2|         array|
+|hidden_matrix_2_q0        |   in|    8|   ap_memory|                                   hidden_matrix_2|         array|
+|conv3_i11_i_i_i13_i_1     |   in|    8|     ap_none|                             conv3_i11_i_i_i13_i_1|        scalar|
+|output_4_cast             |   in|   16|     ap_none|                                     output_4_cast|        scalar|
+|output_matrix_address0    |  out|    6|   ap_memory|                                     output_matrix|         array|
+|output_matrix_ce0         |  out|    1|   ap_memory|                                     output_matrix|         array|
+|output_matrix_we0         |  out|    1|   ap_memory|                                     output_matrix|         array|
+|output_matrix_d0          |  out|    8|   ap_memory|                                     output_matrix|         array|
++--------------------------+-----+-----+------------+--------------------------------------------------+--------------+
+

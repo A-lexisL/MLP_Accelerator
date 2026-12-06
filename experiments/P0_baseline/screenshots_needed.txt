@@ -1,0 +1,15 @@
+P0 baseline screenshots required (Vitis Unified IDE 2024.2):
+
+Open workspace C:\Users\drunk\481\Final_Project\MLP_HLS_BUILD and select mlp_baseline.
+After selecting the component, expand Flow Navigator > C SYNTHESIS > Reports.
+
+1. Top-level Synthesis Summary: open Synthesis report, select mlp_wrapper, capture timing and latency.
+2. Hidden-layer loop performance table: in Synthesis report select mlp_wrapper_Pipeline_MLP_1ST_LAYER_2D_OUTER_LOOP_MLP_1ST_LAYER_2D_INNER_LOOP; capture Trip Count, Iteration Latency, target II, achieved II.
+3. Output-layer loop performance table: select mlp_wrapper_Pipeline_MLP_2ND_LAYER_2D_OUTER_LOOP; capture the same loop columns.
+4. Hidden-layer Schedule Viewer: Flow Navigator > C SYNTHESIS > Reports > Schedule Viewer; select the hidden-layer module in the module hierarchy.
+5. Hidden-layer operator binding/resource allocation: Synthesis report > hidden-layer module > Bind Op / Utilization; capture the DSP MAC and fabric multiplier rows. If available, use the Function Call Graph module's context menu to open Schedule Viewer.
+6. Memory/storage report: Synthesis report > Storage Report (or Utilization > Memory); capture the generated banks for stored_input/stored_weights1, hidden_matrix, and SIGMOID_TABLE. The stored arrays may have generated names; use metrics.md for the RTL cross-check.
+7. Top-level Utilization Summary: Synthesis report > mlp_wrapper > Utilization Estimates > Summary; capture LUT, FF, DSP, BRAM_18K, URAM.
+8. C/RTL Co-Simulation Summary: Flow Navigator > C/RTL CO-SIMULATION > Reports; capture the Verilog Pass row and latency/interval/total cycles.
+
+If a report is not listed immediately after the command-line run, refresh the component/workspace in the Explorer. The report files are archived under experiments/P0_baseline/reports/.
