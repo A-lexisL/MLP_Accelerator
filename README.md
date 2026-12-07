@@ -43,4 +43,4 @@ Each experiment README explains its case and links its reports, logs and ZIP. To
 
 `software/arm/` contains the shared standalone Cortex-A9 benchmark for P0, P1A and P2A. See its README for Vitis application setup and timing definitions. The application uses the supplied CSV initializers and the common packaged AXI-Lite register map.
 
-`vivado/export_reports.tcl` exports reports from completed synthesis and implementation runs. Results belong in `experiments/board_validation/`; its README compares all versions, `arm_performance.md` records ARM timings, and each version has one `report.md` plus raw Vivado reports. Extracted IP repositories and Vivado build projects are outside this Git repository.
+Results belong in `experiments/board_validation/`; its README compares all versions, `arm_performance.md` records ARM timings, and each version has one `report.md` plus raw Vivado reports. Extracted IP repositories and Vivado build projects are outside this Git repository.
