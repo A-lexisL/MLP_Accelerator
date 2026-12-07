@@ -1,0 +1,2 @@
+batch,samples,ticks,timer_hz,compute_us,end_to_end_ms
+1,64,17443,325000000,53.67076923076923,1139.4164000521414

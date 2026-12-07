@@ -1,0 +1,50 @@
+{
+  "samples": 70,
+  "port": "COM4",
+  "baud": 115200,
+  "batch_size": 17,
+  "outputs_match_python": 70,
+  "labels_match_python": 70,
+  "batches": [
+    {
+      "samples": 17,
+      "ticks": 4584,
+      "timer_hz": 325000000,
+      "compute_us": 14.104615384615384,
+      "end_to_end_ms": 305.99849997088313,
+      "batch": 1
+    },
+    {
+      "samples": 17,
+      "ticks": 4605,
+      "timer_hz": 325000000,
+      "compute_us": 14.169230769230769,
+      "end_to_end_ms": 307.9306000145152,
+      "batch": 2
+    },
+    {
+      "samples": 17,
+      "ticks": 4606,
+      "timer_hz": 325000000,
+      "compute_us": 14.172307692307692,
+      "end_to_end_ms": 299.198399996385,
+      "batch": 3
+    },
+    {
+      "samples": 17,
+      "ticks": 4603,
+      "timer_hz": 325000000,
+      "compute_us": 14.163076923076924,
+      "end_to_end_ms": 302.4981000344269,
+      "batch": 4
+    },
+    {
+      "samples": 2,
+      "ticks": 584,
+      "timer_hz": 325000000,
+      "compute_us": 1.7969230769230768,
+      "end_to_end_ms": 45.40999996243045,
+      "batch": 5
+    }
+  ]
+}

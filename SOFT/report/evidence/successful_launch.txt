@@ -1,0 +1,24 @@
+09:58:29 INFO  : connect -url tcp:127.0.0.1:3121
+09:58:29 INFO  : The updated bitstream files are copied from platform to folder 'E:\2026_3Junior_1AU\ECE4810J\lab\lab2\vitis_section5\mlp_soft\_ide\bitstream' in project 'E:\2026_3Junior_1AU\ECE4810J\lab\lab2\vitis_section5\mlp_soft'.
+09:58:29 INFO  : The updated ps init files are copied from platform to folder 'E:\2026_3Junior_1AU\ECE4810J\lab\lab2\vitis_section5\mlp_soft\_ide\psinit' in project 'E:\2026_3Junior_1AU\ECE4810J\lab\lab2\vitis_section5\mlp_soft'.
+09:58:29 INFO  : bpremove -all
+09:58:29 INFO  : Context for 'APU' is selected.
+09:58:30 INFO  : System reset is completed.
+09:58:33 INFO  : 'after 3000' command is executed.
+09:58:33 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A7022FA" && level==0 && jtag_device_ctx=="jsn-Arty Z7-003017A7022FA-23727093-0"}' command is executed.
+09:58:35 INFO  : Device configured successfully with "E:/2026_3Junior_1AU/ECE4810J/lab/lab2/vitis_section5/mlp_soft/_ide/bitstream/Zynq_CPU_lab2section5_wrapper.bit"
+09:58:35 INFO  : targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A7022FA" && jtag_device_ctx=="jsn-Arty Z7-003017A7022FA-4ba00477-0"}
+09:58:38 INFO  : loadhw -hw E:/2026_3Junior_1AU/ECE4810J/lab/lab2/vitis_section5/lab2_section5_platform/export/lab2_section5_platform/hw/Zynq_CPU_lab2section5_wrapper.xsa -mem-ranges [list {0x40000000 0xbfffffff}]
+09:58:38 INFO  : configparams force-mem-access 1
+09:58:38 INFO  : targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A7022FA" && jtag_device_ctx=="jsn-Arty Z7-003017A7022FA-4ba00477-0"}
+09:58:38 INFO  : targets -set -nocase -filter {name =~ "*A9*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A7022FA" && jtag_device_ctx=="jsn-Arty Z7-003017A7022FA-4ba00477-0"}
+09:58:38 INFO  : rst -processor
+09:58:39 INFO  : dow E:/2026_3Junior_1AU/ECE4810J/lab/lab2/vitis_section5/lab2_section5_platform/export/lab2_section5_platform/sw/boot/fsbl.elf
+09:58:39 INFO  : set bp_58_39_fsbl_bp [bpadd -addr &FsblHandoffJtagExit]
+09:58:40 INFO  : con -block -timeout 60
+09:58:40 INFO  : bpremove $bp_58_39_fsbl_bp
+09:58:40 INFO  : targets -set -nocase -filter {name =~ "*A9*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A7022FA" && jtag_device_ctx=="jsn-Arty Z7-003017A7022FA-4ba00477-0"}
+09:58:40 INFO  : rst -processor
+09:58:40 INFO  : dow E:/2026_3Junior_1AU/ECE4810J/lab/lab2/vitis_section5/mlp_soft/build/mlp_soft.elf
+09:58:40 INFO  : con
+09:58:40 INFO  : configparams force-mem-access 0

@@ -1,0 +1,19 @@
+{
+  "samples": 64,
+  "port": "COM4",
+  "baud": 115200,
+  "batch_size": 64,
+  "outputs_match_python": 64,
+  "labels_match_python": 64,
+  "batches": [
+    {
+      "samples": 64,
+      "ticks": 17443,
+      "timer_hz": 325000000,
+      "compute_us": 53.67076923076923,
+      "end_to_end_ms": 1139.4164000521414,
+      "batch": 1
+    }
+  ],
+  "labels_match_ground_truth": 64
+}

@@ -1,0 +1,31 @@
+Command: cmd.exe /C set CC= && set CXX= && empyro.bat build_app -s e:\2026_3Junior_1AU\ECE4810J\lab\lab2\vitis_section5\mlp_soft\src -b e:\2026_3Junior_1AU\ECE4810J\lab\lab2\vitis_section5\mlp_soft\build
+[INFO]: Starting Application build process
+[INFO]: Building Application
+[1/5] ==========Application Build Information ==========
+
+Compiler Flags:  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=E:/2026_3Junior
+_1AU/ECE4810J/lab/lab2/vitis_section5/lab2_section5_platform/export/lab2_section5_platform/sw/standa
+lone_ps7_cortexa9_0/Xilinx.spec -IE:/2026_3Junior_1AU/ECE4810J/lab/lab2/vitis_section5/lab2_section5
+_platform/export/lab2_section5_platform/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0 
+ -g3     -U__clang__  
+
+Linker Flags:       -Wl,-T -Wl,"E:/2026_3Junior_1AU/ECE4810J/lab/lab2/vitis_section5/mlp_soft/src/ls
+
+cript.ld" -L"E:/2026_3Junior_1AU/ECE4810J/lab/lab2/vitis_section5/mlp_soft/src/" -L"E:/2026_3Junior_
+
+1AU/ECE4810J/lab/lab2/vitis_section5/lab2_section5_platform/export/lab2_section5_platform/sw/standal
+
+one_ps7_cortexa9_0/lib/" -L"/" -Wl,--start-group,-lxilstandalone,-lxiltimer,-lxil,-lgcc,-lc -Wl,--en
+
+d-group
+
+
+===========================================
+[2/5] Building C object CMakeFiles/mlp_soft.elf.dir/mlp_soft.c.obj
+[3/5] Building C object CMakeFiles/mlp_soft.elf.dir/uart_protocol.c.obj
+[4/5] Building C object CMakeFiles/mlp_soft.elf.dir/main.c.obj
+[5/5] Linking C executable mlp_soft.elf
+   text	   data	    bss	    dec	    hex	filename
+
+  56183	   1792	  23756	  81731	  13f43	mlp_soft.elf
+

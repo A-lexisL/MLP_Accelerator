@@ -1,0 +1,952 @@
+Verified rebuild in a fresh workspace, 2026-12-07.
+Stage 1: platform and FSBL built from the packaged XSA.
+
+****** Xilinx Vitis Development Environment
+****** Vitis v2026.1 (64-bit)
+****** SW Build 6511674 on 2026-06-16-13:14:45
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+Vitis Server started on port '58551'.
+Platform lab2_section5_platform creation started.
+SDT generated successfully.
+[INFO]: Validating inputs
+[INFO]: Starting domain creation
+
+[INFO]: Found HLS driver within SDT, copying the sources
+[INFO]: Validating inputs
+
+[INFO]: Starting domain creation
+
+[INFO]: Found HLS driver within SDT, copying the sources
+[INFO]: Generating Domain-specific DTS for ps7_cortexa9_0
+[INFO]: Generating Domain-specific DTS for ps7_cortexa9_0
+[INFO]: Generating required metadata from domain specific DT
+[INFO]: Generating required metadata from domain specific DT
+[INFO]: Found cmake at D:\AMD\2026.1\Vitis\\tps\win64\cmake-4.0.1\bin\cmake.EXE
+
+[INFO]: cmake version: cmake version 4.0.1
+
+[INFO]: Found mb-gcc at D:\AMD\2026.1\Vitis\\gnu\microblaze\nt\bin\mb-gcc.EXE
+
+[INFO]: mb-gcc version: microblaze-xilinx-elf-gcc.exe (GCC) 13.4.0
+[INFO]: Found cmake at D:\AMD\2026.1\Vitis\\tps\win64\cmake-4.0.1\bin\cmake.EXE
+
+[INFO]: cmake version: cmake version 4.0.1
+
+[INFO]: Found mb-gcc at D:\AMD\2026.1\Vitis\\gnu\microblaze\nt\bin\mb-gcc.EXE
+
+[INFO]: mb-gcc version: microblaze-xilinx-elf-gcc.exe (GCC) 13.4.0
+[INFO]: Successfully created Domain at C:\Users\surface\Documents\ChatGPT\481\w8\lab2_section5_platform\zynq_fsbl\zynq_fsbl_bsp
+[INFO]: Successfully created Domain at C:\Users\surface\Documents\ChatGPT\481\w8\lab2_section5_platform\ps7_cortexa9_0\standalone_ps7_cortexa9_0\bsp
+Domain standalone_ps7_cortexa9_0 added successfully.
+[INFO]: Validating inputs
+[INFO]: Generating Linker script for zynq_fsbl
+[INFO]: Successfully Created Application sources at C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl
+Platform FSBL Boot domain added successfully.
+Platform creation finished successfully.
+Platform Quick Build initiated.
+Initiating build for the lab2_section5_platform component.
+Generating Export directory
+Generated platform metadata for creating application(s) based on platform lab2_section5_platform.
+Initiating build for the lab2_section5_platform component.
+[INFO]: Configuring CMake with updated BSP configurations
+[INFO]: Configuring CMake with updated BSP configurations
+-- The C compiler identification is GNU 13.4.0
+-- The C compiler identification is GNU 13.4.0
+-- The CXX compiler identification is GNU 13.4.0
+
+-- Detecting C compiler ABI info
+-- The CXX compiler identification is GNU 13.4.0
+
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+
+-- Check for working C compiler: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc.exe - skipped
+
+-- Detecting C compile features
+
+-- Detecting C compile features - done
+
+-- Detecting CXX compiler ABI info
+-- Detecting C compiler ABI info - done
+
+-- Check for working C compiler: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc.exe - skipped
+
+-- Detecting C compile features
+
+-- Detecting C compile features - done
+
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+
+-- Check for working CXX compiler: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-g++.exe - skipped
+
+-- Detecting CXX compile features
+
+-- Detecting CXX compile features - done
+
+-- The ASM compiler identification is GNU
+
+-- Found assembler: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc.exe
+-- Detecting CXX compiler ABI info - done
+
+-- Check for working CXX compiler: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-g++.exe - skipped
+
+-- Detecting CXX compile features
+
+-- Detecting CXX compile features - done
+
+-- The ASM compiler identification is GNU
+
+-- Found assembler: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc.exe
+-- Configuring done (6.0s)
+-- Generating done (0.5s)
+
+-- Build files have been written to: C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp
+The log will be written to the file: C:\Users\surface\Documents\ChatGPT\481\w8\lab2_section5_platform\logs\standalone_ps7_cortexa9_0_build.log
+-- Configuring done (6.2s)
+
+-- Generating done (0.5s)
+
+-- Build files have been written to: C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp
+The log will be written to the file: C:\Users\surface\Documents\ChatGPT\481\w8\lab2_section5_platform\logs\zynq_fsbl_build.log
+-- Configuring done (0.7s)
+
+-- Generating done (0.3s)
+
+-- Build files have been written to: C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/build_configs/gen_bsp
+
+[INFO]: Building BSP
+-- Configuring done (0.8s)
+
+-- Generating done (0.5s)
+
+-- Build files have been written to: C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp
+[INFO]: Building BSP
+[1/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/print.c.obj
+
+[2/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_assert.c.obj
+
+[3/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_mem.c.obj
+
+[4/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testcache.c.obj
+
+[5/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testmem.c.obj
+
+[6/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xpm_init.c.obj
+
+[7/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testio.c.obj
+
+[8/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_printf.c.obj
+
+[9/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xplatform_info.c.obj
+
+[10/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/outbyte.c.obj
+
+[11/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_util.c.obj
+
+[12/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/_exit.c.obj
+
+[13/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/inbyte.c.obj
+
+[14/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/close.c.obj
+
+[15/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/read.c.obj
+
+[16/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/fcntl.c.obj
+
+[17/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/sbrk.c.obj
+
+[18/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/unlink.c.obj
+
+[19/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/xcortexa9_g.c.obj
+
+[20/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/write.c.obj
+
+[21/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/isatty.c.obj
+
+[22/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/intr/xinterrupt_wrap.c.obj
+
+[23/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/cpputest_time.c.obj
+
+[24/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/_sbrk.c.obj
+
+[25/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_sutil.c.obj
+[26/139] ========== BSP Build Information ==========
+
+
+
+Compiler PATH: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc.exe
+
+
+
+Compiler FLAGS:  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/Users/surfac
+
+e/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/Xilin
+
+x.spec -IC:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_
+
+ps7_cortexa9_0/bsp/include  -O2 -g -Wall -Wextra -fno-tree-loop-distribute-patterns -DNDEBUG
+
+
+
+
+
+===========================================
+
+** The above flags are BSP level flags. Increase verbosity to see component specific flags **
+
+===========================================
+
+[27/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/fstat.c.obj
+
+[28/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/getpid.c.obj
+
+[29/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/open.c.obj
+
+[30/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/kill.c.obj
+
+[31/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/getentropy.c.obj
+
+[32/139] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/boot.S.obj
+
+[33/139] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/xil-crt0.S.obj
+
+[34/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/abort.c.obj
+
+[35/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/errno.c.obj
+
+[36/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/xil_exception.c.obj
+
+[37/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/_open.c.obj
+
+[38/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/vectors.c.obj
+[39/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/gettimeofday.c.obj
+
+[40/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/time.c.obj
+
+[41/139] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/translation_table.S.obj
+
+[42/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/xpm_counter.c.obj
+
+[43/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/putnum.c.obj
+
+[44/139] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/cpu_init.S.obj
+
+[45/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/xl2cc_counter.c.obj
+
+[46/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/lseek.c.obj
+
+[47/139] Building C object libsrc/coresightps_dcc/src/CMakeFiles/coresightps_dcc.dir/xcoresightpsdcc.c.obj
+
+[48/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/xil_cache.c.obj
+
+[49/139] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps_selftest.c.obj
+
+[50/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/xil_spinlock.c.obj
+
+[51/139] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/asm_vectors.S.obj
+
+[52/139] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_g.c.obj
+
+[53/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/xil_misc_psreset_api.c.obj
+
+[54/139] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_hw.c.obj
+
+[55/139] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg.c.obj
+
+[56/139] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_selftest.c.obj
+
+[57/139] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/xil_mmu.c.obj
+
+[58/139] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps_sinit.c.obj
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/dmaps/src/xdmaps_sinit.c: In function 'XDmaPs_GetDrvIndex':
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/dmaps/src/xdmaps_sinit.c:101:32: warning: unused parameter 'InstancePtr' [-Wunused-parameter]
+
+  101 | u32 XDmaPs_GetDrvIndex(XDmaPs *InstancePtr, UINTPTR BaseAddress)
+
+      |                        ~~~~~~~~^~~~~~~~~~~
+
+[59/139] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_g.c.obj
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/emacps/src/xemacps_g.c:16:9: warning: missing initializer for field 'S1GDiv0' of 'XEmacPs_Config' [-Wmissing-field-initializers]
+
+   16 |         },
+
+      |         ^
+
+In file included from C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/emacps/src/xemacps_g.c:1:
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/ps7_cortexa9_0/standalone_ps7_cortexa9_0/bsp/libsrc/emacps/src/xemacps.h:540:13: note: 'S1GDiv0' declared here
+
+  540 |         u16 S1GDiv0;    /**< 1Gbps Clock Divider 0 */
+
+      |             ^~~~~~~
+
+[60/139] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps_g.c.obj
+
+[61/139] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_intr.c.obj
+[1/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/print.c.obj
+
+[2/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/inbyte.c.obj
+
+[3/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/xcortexa9_g.c.obj
+
+[4/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testcache.c.obj
+
+[5/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/sbrk.c.obj
+
+[6/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testmem.c.obj
+
+[7/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/outbyte.c.obj
+
+[8/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_util.c.obj
+
+[9/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/unlink.c.obj
+
+[10/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xplatform_info.c.obj
+
+[11/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_assert.c.obj
+
+[12/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_mem.c.obj
+
+[13/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testio.c.obj
+
+[14/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/read.c.obj
+
+[15/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_printf.c.obj
+
+[16/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/_sbrk.c.obj
+
+[17/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/cpputest_time.c.obj
+
+[18/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/close.c.obj
+
+[19/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/fcntl.c.obj
+
+[20/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_sutil.c.obj
+
+[21/145] ========== BSP Build Information ==========
+
+
+
+Compiler PATH: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc.exe
+
+
+
+Compiler FLAGS:  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/Users/surfac
+e/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/Xilinx.spec -IC:/Users/sur
+
+face/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/include  -O2 -g -Wall -
+
+Wextra -fno-tree-loop-distribute-patterns -DNDEBUG
+
+
+
+===========================================
+
+** The above flags are BSP level flags. Increase verbosity to see component specific flags **
+
+===========================================
+
+[22/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/_exit.c.obj
+
+[23/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/write.c.obj
+
+[24/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/putnum.c.obj
+
+[25/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/intr/xinterrupt_wrap.c.obj
+
+[26/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/errno.c.obj
+
+[27/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/kill.c.obj
+
+[28/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xpm_init.c.obj
+
+[29/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/isatty.c.obj
+
+[30/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/abort.c.obj
+
+[31/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/lseek.c.obj
+
+[32/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/getentropy.c.obj
+
+[33/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/gettimeofday.c.obj
+
+[34/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/open.c.obj
+
+[35/145] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/asm_vectors.S.obj
+
+[36/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/getpid.c.obj
+
+[37/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/vectors.c.obj
+
+[38/145] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/translation_table.S.obj
+
+[39/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/fstat.c.obj
+[40/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/time.c.obj
+
+[41/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/_open.c.obj
+
+[42/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/xpm_counter.c.obj
+
+[43/145] Building C object libsrc/coresightps_dcc/src/CMakeFiles/coresightps_dcc.dir/xcoresightpsdcc.c.obj
+
+[44/145] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/cpu_init.S.obj
+
+[45/145] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/boot.S.obj
+
+[46/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/xil_spinlock.c.obj
+
+[47/145] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_intr.c.obj
+
+[48/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/xil_exception.c.obj
+
+[49/145] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg.c.obj
+
+[50/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/xil_mmu.c.obj
+
+[51/145] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_g.c.obj
+
+[52/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/xil_misc_psreset_api.c.obj
+
+[53/145] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/gcc/xil-crt0.S.obj
+
+[54/145] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_selftest.c.obj
+
+[55/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/xl2cc_counter.c.obj
+
+[56/145] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/cortexa9/xil_cache.c.obj
+
+[57/145] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_hw.c.obj
+
+[58/145] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps_selftest.c.obj
+
+[59/145] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_g.c.obj
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/emacps/src/xemacps_g.c:16:9: warning: missing initializer for field 'S1GDiv0' of 'XEmacPs_Config' [-Wmissing-field-initializers]
+
+   16 |         },
+
+      |         ^
+
+In file included from C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/emacps/src/xemacps_g.c:1:
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/emacps/src/xemacps.h:540:13: note: 'S1GDiv0' declared here
+  540 |         u16 S1GDiv0;    /**< 1Gbps Clock Divider 0 */
+
+      |             ^~~~~~~
+
+[60/145] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps_hw.c.obj
+
+[61/145] Linking C static library libsrc\coresightps_dcc\src\libcoresightps_dcc.a
+
+[62/145] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_sinit.c.obj
+
+[63/145] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps_sinit.c.obj
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/dmaps/src/xdmaps_sinit.c: In function 'XDmaPs_GetDrvIndex':
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/libsrc/dmaps/src/xdmaps_sinit.c:101:32: warning: unused parameter 'InstancePtr' [-Wunused-parameter]
+
+  101 | u32 XDmaPs_GetDrvIndex(XDmaPs *InstancePtr, UINTPTR BaseAddress)
+[62/139] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_hw.c.obj[INFO]: Copying headers and built archives
+      |                        ~~~~~~~~^~~~~~~~~~~[INFO]: Copying headers and built archives
+[INFO]: Successfully built BSP. Generated libxil.a, libxilstandalone.a, libxiltimer.a
+
+
+
+[63/139] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps_hw.c.obj
+
+[64/139] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_sinit.c.obj
+
+[65/139] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps.c.obj
+
+[66/139] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_control.c.obj
+
+[67/139] Linking C static library libsrc\coresightps_dcc\src\libcoresightps_dcc.a
+
+[68/139] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_g.c.obj
+
+[69/139] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_sinit.c.obj
+
+[70/139] Linking C static library libsrc\standalone\src\libxilstandalone.a
+
+[71/139] Linking C static library libsrc\devcfg\src\libdevcfg.a
+
+[72/139] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_pcs.c.obj
+
+[73/139] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_intr.c.obj
+
+[74/139] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_sinit.c.obj
+
+[75/139] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_hw.c.obj
+
+[76/139] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_selftest.c.obj
+
+[77/139] Linking C static library libsrc\dmaps\src\libdmaps.a
+
+[78/139] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_options.c.obj
+
+[79/139] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_hw.c.obj
+
+[80/139] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_sinit.c.obj
+
+[81/139] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_intr.c.obj
+
+[82/139] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips.c.obj
+
+[83/139] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps.c.obj
+
+[84/139] Building C object libsrc/scutimer/src/CMakeFiles/scutimer.dir/xscutimer.c.obj
+
+[85/139] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_bdring.c.obj
+[86/139] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_g.c.obj
+
+[87/139] Building C object libsrc/scuwdt/src/CMakeFiles/scuwdt.dir/xscuwdt_g.c.obj
+
+[88/139] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_g.c.obj
+
+[89/139] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_selftest.c.obj
+
+[90/139] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_sinit.c.obj
+
+[91/139] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_intr.c.obj
+
+[92/139] Building C object libsrc/scutimer/src/CMakeFiles/scutimer.dir/xscutimer_g.c.obj
+
+[93/139] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic.c.obj
+
+[94/139] Building C object libsrc/scuwdt/src/CMakeFiles/scuwdt.dir/xscuwdt.c.obj
+
+[95/139] Building C object libsrc/scuwdt/src/CMakeFiles/scuwdt.dir/xscuwdt_sinit.c.obj
+
+[96/139] Linking C static library libsrc\emacps\src\libemacps.a
+
+[97/139] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops.c.obj
+
+[98/139] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_g.c.obj
+
+[99/139] Linking C static library libsrc\qspips\src\libqspips.a
+
+[100/139] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_hw.c.obj
+
+[101/139] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_selftest.c.obj
+
+[102/139] Linking C static library libsrc\gpiops\src\libgpiops.a
+
+[103/139] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_selftest.c.obj
+
+[104/139] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_sinit.c.obj
+
+[105/139] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_intr.c.obj
+
+[106/139] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_sinit.c.obj
+
+[107/139] Building C object libsrc/scuwdt/src/CMakeFiles/scuwdt.dir/xscuwdt_selftest.c.obj
+
+[108/139] Building C object libsrc/scutimer/src/CMakeFiles/scutimer.dir/xscutimer_sinit.c.obj
+
+[109/139] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_options.c.obj
+
+[110/139] Building C object libsrc/scutimer/src/CMakeFiles/scutimer.dir/xscutimer_selftest.c.obj
+[111/139] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_host.c.obj
+
+[112/139] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps.c.obj
+
+[113/139] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps.c.obj
+
+[114/139] Linking C static library libsrc\scugic\src\libscugic.a
+
+[115/139] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps.c.obj
+
+[116/139] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_card.c.obj
+
+[117/139] Linking C static library libsrc\scutimer\src\libscutimer.a
+
+[118/139] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_g.c.obj
+
+[119/139] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_options.c.obj
+
+[120/139] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_hw.c.obj
+
+[121/139] Linking C static library libsrc\scuwdt\src\libscuwdt.a
+
+[122/139] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_g.c.obj
+
+[123/139] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_intr.c.obj
+
+[124/139] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_endpoint.c.obj
+
+[125/139] Linking C static library libsrc\sdps\src\libsdps.a
+
+[126/139] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_hw.c.obj
+
+[127/139] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps_g.c.obj
+
+[128/139] Linking C static library libsrc\uartps\src\libuartps.a
+
+[129/139] Building C object libsrc/xiltimer/src/CMakeFiles/xiltimer.dir/xiltimer.c.obj
+
+[130/139] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_sinit.c.obj
+
+[131/139] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps.c.obj
+
+[132/139] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps_selftest.c.obj
+
+[133/139] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps_intr.c.obj
+
+[134/139] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps_sinit.c.obj
+
+[135/139] Building C object libsrc/xiltimer/src/CMakeFiles/xiltimer.dir/core/default_timer/globaltimer_sleep_zynq.c.obj
+[136/139] Linking C static library libsrc\usbps\src\libusbps.a
+
+[137/139] Linking C static library libsrc\xadcps\src\libxadcps.a
+
+[138/139] Linking C static library libsrc\xiltimer\src\libxiltimer.a
+
+[139/139] Archiving C static library libsrc/build_configs/gen_bsp/libxil.a
+[INFO]: Successfully built BSP. Generated libxil.a, libxilffs.a, libxilrsa.a, libxilstandalone.a, libxiltimer.a
+
+
+
+[64/145] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_bdring.c.obj
+
+[65/145] Linking C static library libsrc\standalone\src\libxilstandalone.a
+
+[66/145] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps.c.obj
+
+[67/145] Building C object libsrc/dmaps/src/CMakeFiles/dmaps.dir/xdmaps_g.c.obj
+
+[68/145] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_selftest.c.obj
+
+[69/145] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps.c.obj
+
+[70/145] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_pcs.c.obj
+
+[71/145] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_hw.c.obj
+
+[72/145] Building C object libsrc/devcfg/src/CMakeFiles/devcfg.dir/xdevcfg_sinit.c.obj
+
+[73/145] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_g.c.obj
+
+[74/145] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_g.c.obj
+
+[75/145] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_hw.c.obj
+
+[76/145] Linking C static library libsrc\dmaps\src\libdmaps.a
+
+[77/145] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips.c.obj
+
+[78/145] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_control.c.obj
+
+[79/145] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_selftest.c.obj
+
+[80/145] Linking C static library libsrc\devcfg\src\libdevcfg.a
+
+[81/145] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_options.c.obj
+
+[82/145] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_hw.c.obj
+
+[83/145] Building C object libsrc/emacps/src/CMakeFiles/emacps.dir/xemacps_intr.c.obj
+
+[84/145] Building C object libsrc/scuwdt/src/CMakeFiles/scuwdt.dir/xscuwdt.c.obj
+
+[85/145] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops.c.obj
+
+[86/145] Building C object libsrc/scutimer/src/CMakeFiles/scutimer.dir/xscutimer.c.obj
+[87/145] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_sinit.c.obj
+
+[88/145] Building C object libsrc/scuwdt/src/CMakeFiles/scuwdt.dir/xscuwdt_selftest.c.obj
+
+[89/145] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_intr.c.obj
+
+[90/145] Building C object libsrc/scutimer/src/CMakeFiles/scutimer.dir/xscutimer_sinit.c.obj
+
+[91/145] Building C object libsrc/qspips/src/CMakeFiles/qspips.dir/xqspips_sinit.c.obj
+
+[92/145] Building C object libsrc/gpiops/src/CMakeFiles/gpiops.dir/xgpiops_intr.c.obj
+
+[93/145] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_selftest.c.obj
+
+[94/145] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_sinit.c.obj
+
+[95/145] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic.c.obj
+
+[96/145] Building C object libsrc/scutimer/src/CMakeFiles/scutimer.dir/xscutimer_selftest.c.obj
+
+[97/145] Linking C static library libsrc\emacps\src\libemacps.a
+
+[98/145] Building C object libsrc/scutimer/src/CMakeFiles/scutimer.dir/xscutimer_g.c.obj
+
+[99/145] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_g.c.obj
+
+[100/145] Linking C static library libsrc\gpiops\src\libgpiops.a
+
+[101/145] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_sinit.c.obj
+
+[102/145] Building C object libsrc/scuwdt/src/CMakeFiles/scuwdt.dir/xscuwdt_g.c.obj
+
+[103/145] Building C object libsrc/scugic/src/CMakeFiles/scugic.dir/xscugic_hw.c.obj
+
+[104/145] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_g.c.obj
+
+[105/145] Linking C static library libsrc\qspips\src\libqspips.a
+
+[106/145] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_options.c.obj
+
+[107/145] Linking C static library libsrc\scutimer\src\libscutimer.a
+
+[108/145] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_hw.c.obj
+
+[109/145] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_sinit.c.obj
+
+[110/145] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_g.c.obj
+
+[111/145] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_host.c.obj
+[112/145] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps.c.obj
+
+[113/145] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps.c.obj
+
+[114/145] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_sinit.c.obj
+
+[115/145] Building C object libsrc/sdps/src/CMakeFiles/sdps.dir/xsdps_card.c.obj
+
+[116/145] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_selftest.c.obj
+
+[117/145] Building C object libsrc/scuwdt/src/CMakeFiles/scuwdt.dir/xscuwdt_sinit.c.obj
+
+[118/145] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_intr.c.obj
+
+[119/145] Linking C static library libsrc\scugic\src\libscugic.a
+
+[120/145] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_g.c.obj
+
+[121/145] Building C object libsrc/xilffs/src/CMakeFiles/xilffs.dir/diskio.c.obj
+
+[122/145] Linking C static library libsrc\sdps\src\libsdps.a
+
+[123/145] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps_intr.c.obj
+
+[124/145] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps.c.obj
+
+[125/145] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps_sinit.c.obj
+
+[126/145] Linking C static library libsrc\scuwdt\src\libscuwdt.a
+
+[127/145] Building C object libsrc/xilffs/src/CMakeFiles/xilffs.dir/ffsystem.c.obj
+
+[128/145] Building C object libsrc/xilffs/src/CMakeFiles/xilffs.dir/ffunicode.c.obj
+
+[129/145] Linking C static library libsrc\xilrsa\src\libxilrsa.a
+
+[130/145] Building C object libsrc/uartps/src/CMakeFiles/uartps.dir/xuartps_options.c.obj
+
+[131/145] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps_g.c.obj
+
+[132/145] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_hw.c.obj
+
+[133/145] Building C object libsrc/xiltimer/src/CMakeFiles/xiltimer.dir/core/default_timer/globaltimer_sleep_zynq.c.obj
+
+[134/145] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps_selftest.c.obj
+
+[135/145] Building C object libsrc/xiltimer/src/CMakeFiles/xiltimer.dir/xiltimer.c.obj
+
+[136/145] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_endpoint.c.obj
+[137/145] Building C object libsrc/usbps/src/CMakeFiles/usbps.dir/xusbps_intr.c.obj
+
+[138/145] Linking C static library libsrc\uartps\src\libuartps.a
+
+[139/145] Linking C static library libsrc\xiltimer\src\libxiltimer.a
+
+[140/145] Linking C static library libsrc\usbps\src\libusbps.a
+
+[141/145] Building C object libsrc/xadcps/src/CMakeFiles/xadcps.dir/xadcps.c.obj
+
+[142/145] Linking C static library libsrc\xadcps\src\libxadcps.a
+
+[143/145] Archiving C static library libsrc/build_configs/gen_bsp/libxil.a
+
+[144/145] Building C object libsrc/xilffs/src/CMakeFiles/xilffs.dir/ff.c.obj
+
+[145/145] Linking C static library libsrc\xilffs\src\libxilffs.a
+Generating Boot ELFs
+[INFO]: Starting Application build process
+[INFO]: Building BSP
+
+[INFO]: Copying headers and built archives
+
+[INFO]: Successfully built BSP. Generated libxil.a, libxilffs.a, libxilrsa.a, libxilstandalone.a, libxiltimer.a
+[INFO]: Building Application
+[1/2] Archiving C static library libsrc/build_configs/gen_bsp/libxil.a
+
+[2/2] ========== BSP Build Information ==========
+
+
+
+Compiler PATH: D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc.exe
+
+
+
+Compiler FLAGS:  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/Users/surfac
+
+e/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/Xilinx.spec -IC:/Users/sur
+
+face/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/include  -O2 -g -Wall -
+
+
+
+Wextra -fno-tree-loop-distribute-patterns -DNDEBUG
+
+
+
+
+
+===========================================
+
+** The above flags are BSP level flags. Increase verbosity to see component specific flags **
+
+===========================================
+
+[1/14] ==========Application Build Information ==========
+
+
+
+Compiler Flags:  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/Users/surfac
+
+e/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/Xilinx.spec -IC:/Users/sur
+
+face/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/zynq_fsbl_bsp/include -Wall -Wextra  
+
+    -O0  -g3     -U__clang__  
+
+
+
+Linker Flags:       -Os -Wl,--gc-sections -n -T"C:/Users/surface/Documents/ChatGPT/481/w8/lab2_secti
+
+on5_platform/zynq_fsbl/lscript.ld" -L"C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platfo
+
+
+rm/zynq_fsbl/zynq_fsbl_bsp/lib/" -L"/" -Wl,--start-group,-lxiltimer,-lxilffs,-lxilrsa,-lxil,-lxilsta
+
+
+
+ndalone,-lxiltimer,-lxilffs,-lxilrsa,-lgcc,-lc -Wl,--end-group
+
+
+
+
+
+===========================================
+
+[2/14] Building ASM object CMakeFiles/fsbl.elf.dir/fsbl_handoff.S.obj
+
+[3/14] Building C object CMakeFiles/fsbl.elf.dir/fsbl_hooks.c.obj
+
+[4/14] Building C object CMakeFiles/fsbl.elf.dir/rsa.c.obj
+
+[5/14] Building C object CMakeFiles/fsbl.elf.dir/image_mover.c.obj
+
+[6/14] Building C object CMakeFiles/fsbl.elf.dir/md5.c.obj
+
+[7/14] Building C object CMakeFiles/fsbl.elf.dir/main.c.obj
+
+[8/14] Building C object CMakeFiles/fsbl.elf.dir/pcap.c.obj
+
+[9/14] Building C object CMakeFiles/fsbl.elf.dir/nand.c.obj
+
+[10/14] Building C object CMakeFiles/fsbl.elf.dir/nor.c.obj
+
+[11/14] Building C object CMakeFiles/fsbl.elf.dir/sd.c.obj
+
+[12/14] Building C object CMakeFiles/fsbl.elf.dir/qspi.c.obj
+
+[13/14] Building C object CMakeFiles/fsbl.elf.dir/ps7_init.c.obj
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/ps7_init.c: In function 'ps7_config':
+
+C:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/zynq_fsbl/ps7_init.c:12376:35: warning: comparison of integer expressions of different signedness: 'long unsigned int' and 'int' [-Wsign-compare]
+
+12376 |                     while ((*addr < delay)) {
+
+      |                                   ^
+
+[14/14] Linking C executable fsbl.elf
+
+   text	   data	    bss	    dec	    hex	filename
+
+
+  91125	  10908	  76332	 178365	  2b8bd	fsbl.elf
+
+
+Generating Export directory
+Platform Build Finished successfully.
+
+Stage 2: application built from packaged sources in the same workspace.
+
+****** Xilinx Vitis Development Environment
+****** Vitis v2026.1 (64-bit)
+****** SW Build 6511674 on 2026-06-16-13:14:45
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+Vitis Server started on port '51445'.
+Initiating build for the mlp_soft component.
+Command: cmd.exe /C set CC= && set CXX= && empyro.bat build_app -s C:\Users\surface\Documents\ChatGPT\481\w8\mlp_soft\src -b C:\Users\surface\Documents\ChatGPT\481\w8\mlp_soft\build
+The log will be written to the file: C:\Users\surface\Documents\ChatGPT\481\w8\mlp_soft\build\build.log
+[INFO]: Starting Application build process
+[INFO]: Building Application
+[1/5] ==========Application Build Information ==========
+
+
+
+Compiler Flags:  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/Users/surfac
+
+e/Documents/ChatGPT/481/w8/lab2_section5_platform/export/lab2_section5_platform/sw/standalone_ps7_co
+
+rtexa9_0/Xilinx.spec -IC:/Users/surface/Documents/ChatGPT/481/w8/lab2_section5_platform/export/lab2_
+
+section5_platform/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__  
+
+
+
+Linker Flags:       -Wl,-T -Wl,"C:/Users/surface/Documents/ChatGPT/481/w8/mlp_soft/src/lscript.ld" -
+
+
+
+L"C:/Users/surface/Documents/ChatGPT/481/w8/mlp_soft/src/" -L"C:/Users/surface/Documents/ChatGPT/481
+
+
+
+/w8/lab2_section5_platform/export/lab2_section5_platform/sw/standalone_ps7_cortexa9_0/lib/" -L"/" -W
+
+
+
+l,--start-group,-lxilstandalone,-lxiltimer,-lxil,-lgcc,-lc -Wl,--end-group
+
+
+
+
+
+===========================================
+
+[2/5] Building C object CMakeFiles/mlp_soft.elf.dir/mlp_soft.c.obj
+
+[3/5] Building C object CMakeFiles/mlp_soft.elf.dir/uart_protocol.c.obj
+
+[4/5] Building C object CMakeFiles/mlp_soft.elf.dir/main.c.obj
+
+[5/5] Linking C executable mlp_soft.elf
+
+   text	   data	    bss	    dec	    hex	filename
+
+
+
+  56183	   1792	  23756	  81731	  13f43	mlp_soft.elf
+
+
+Build Finished successfully
+SOFT_REBUILD_OK: C:\Users\surface\Documents\ChatGPT\481\w8\mlp_soft\build\mlp_soft.elf
+Shutting down Vitis server running on port '51445'

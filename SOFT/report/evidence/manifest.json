@@ -1,0 +1,21 @@
+{
+  "src/data/labels.csv": "9adb59072cbee0df65c50971ea7ac84d684f2cdf2bd43008794da729020597ff",
+  "src/data/sigmoid.csv": "49be4cf7154554b61c78ce72d4c1613feef67461864025182915ffef118e25cd",
+  "src/data/w_hid.csv": "82f50097bdff487d0ef82c569a19153c8545828ba676bc42ad1458a58ff29498",
+  "src/data/w_out.csv": "417318430febc0b293520557b54718fc67a2b09075a42295e1dd7035752d5c0b",
+  "src/data/X.csv": "0babd3515b97e70d1b9419a337fd4028b2224d6c890d13fd71e9df8b206e044b",
+  "src/main.c": "b4372ad5ea4dffde965103edcdb564bd5a3a2b079fc635a9d65381ab5add19bd",
+  "src/mlp_inference.py": "29f3b8fae61f706a4f49514e0da834feb9d841626e0ab1bd2358aa0ba43289a3",
+  "src/mlp_soft.c": "adbb14f58af75c6a935e4d855901fabef8750f1c53be483847fdc49082144d65",
+  "src/mlp_soft.h": "99430886e7072bb694d013c4bfeabed4c674d963b3c4b705e8d3081beecdb35b",
+  "src/requirements.txt": "95fdad543f34e4a191cd17219e1a73b4ab4b0b5ad9806a25c3b49e7b48ab8ca0",
+  "src/serial_client.py": "fa7cc9688cff94fbc8097f138c20d247a0c8a68c0fb1f59466e80b8df47f7fe7",
+  "src/soft_model.h": "0d7dac6bdfb7faf47d6a0e0a436024111839ccc90087533a54c5c663d5ece783",
+  "src/tests/check_uart_board.py": "54faf63536ae6f257d438b87433a62f7719cd445acf6e48fc1a3fc44f17627c1",
+  "src/tests/test_uart_protocol.c": "88e66eebaecdbf39d7fbc55d7b432c741b5234d29afcea2742a2e8b54cb38d61",
+  "src/uart_protocol.c": "b3edf478d741a3f7d6b7dd27469076333984fb813e1597d32fe615725846a6d8",
+  "src/uart_protocol.h": "474e12466ea30a2c66554d6d0de98ffde2078b4ae8159ee6ca1f765901ae3a69",
+  "src/vitis/launch.example.json": "b50572647fe90db14385ec39efb160970d16c4c6d14bac34662934fbb032a84d",
+  "src/vitis/lscript.ld": "efb2ac4e76dba1dc9265e13de1cb61baa59e365d82d3701ebd50d2ad045282c7",
+  "src/vitis/UserConfig.cmake": "7e61781e04e504308e626c9fa46b5eb9a51498cc0a7876a490d2a673c6070feb"
+}

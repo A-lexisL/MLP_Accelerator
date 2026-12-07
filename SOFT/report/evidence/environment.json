@@ -1,0 +1,41 @@
+{
+  "test_date_local": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "board": "Digilent Arty Z7",
+  "processor": "ps7_cortexa9_0",
+  "cpu_hz_from_bsp": 650000000,
+  "timer_hz": 325000000,
+  "vitis": "2026.1",
+  "os": "standalone",
+  "boot_initialization": "FSBL over JTAG",
+  "platform": "lab2_section5_platform",
+  "application": "mlp_soft",
+  "optimization": "-O0",
+  "debug": "-g3",
+  "icache_enabled": true,
+  "dcache_enabled": true,
+  "cache_temperature": "not separately controlled",
+  "warmup": "none explicitly performed",
+  "repetitions_per_configuration": 1,
+  "uart": {
+    "port": "COM4",
+    "baud": 115200,
+    "format": "8N1",
+    "flow_control": "none",
+    "protocol": "ASCII CSV with per-row ACK"
+  },
+  "batch_capacity": 64,
+  "standard_batch_size": 64,
+  "timed_interval": "mlp_soft_batch only; excludes UART, parsing and printing",
+  "firmware_inputs": "received at runtime; not built in",
+  "parameters": "fixed in soft_model.h",
+  "vitis_workspace_original": "E:\\2026_3Junior_1AU\\ECE4810J\\lab\\lab2\\vitis_section5",
+  "platform_hardware_prerequisite": "matching Arty Z7 XSA with DDR and UART; not included",
+  "source_note": "Packaged C files match the tested firmware. Client defaults/import paths adapted for this self-contained directory.",
+  "elf_sections_bytes": {
+    "text": 56183,
+    "data": 1792,
+    "bss": 23756,
+    "total": 81731
+  }
+}

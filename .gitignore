@@ -51,3 +51,5 @@
 __pycache__/
 *.pyc
 /software/outputs/
+# New SOFT runs; retain the selected evidence in SOFT/report
+/SOFT/outputs/
