@@ -6,6 +6,8 @@ Prepared ELF files are stored outside the repository in `final_project/software_
 
 ## Application setup
 
+After exporting an XSA with bitstream, `python3 software/arm/prepare_hardware.py P0` extracts the PS initialization and bitstream needed by `run_board.tcl`; replace P0 with P1A or P2A as appropriate. Run this command from the repository root. See `REPRODUCING.md` for the complete hardware build flow.
+
 The command-line build below prepares the ELF without creating an Eclipse application. The following IDE steps are an alternative setup method.
 
 1. Export the implemented Vivado hardware as an XSA including the bitstream. Create a Vitis 2022 standalone platform for `ps7_cortexa9_0` and an Empty Application.

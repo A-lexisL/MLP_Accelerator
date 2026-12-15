@@ -6,11 +6,8 @@
 - `tests/`: Compute-core and wrapper testbenches, CSV data and `.inc` initializers. The compute core also uses the sigmoid table in this directory.
 - `software/`: Python reference implementation; its default input directory is `tests/`.
 
-## Legacy solution1 project (separate from the 2024.2 P0 release)
-### Compute
-For the first layer, HLS automatically unrolls the seven-feature dot product and flattens the sample/neuron loops into 128 pipelined iterations. The second layer is similar. Two layers run sequentially. 
+## AXI-Lite wrapper
 
-### Single-buffer wrapper
 `mlp_wrapper` is the AXI-Lite top-level function. It calls the existing `mlp` compute core and stores one committed input batch and one weight set in static internal buffers. The argument arrays are transfer windows; each load command copies the selected data into its owned buffer. Weights and inputs remain available until reloaded or reset.
 
 | Command | Value | Operation |
@@ -24,10 +21,9 @@ The return value is a bitmask: weights ready `0x01`, input ready `0x02`, output 
 
 ARM submits one command at a time with auto-restart disabled. Write the transfer windows, set the command and start the IP, wait for completion, then read the returned status. Read valid results before reloading data or starting another inference. The same committed batch can be run again without another load.
 
-In the Vitis HLS GUI, set Design Files to `compute/mlp.cpp` and `wrapper/mlp_wrapper.cpp`, select `mlp_wrapper` as top, and use the Vivado IP flow. Select only `tests/test_mlp_wrapper.cpp` as the C/C++ testbench. For compute-core verification, select `mlp` as top and `tests/test_mlp.cpp` as the testbench. Solutions in the same project share the file list.
 ## Experiments and IP packages
 
-The current `compute/mlp.cpp` is the selected **P2A** architecture. P0 and P1A are earlier, tested hardware snapshots; use their packaged IP rather than rebuilding them from the current P2A source.
+Use the per-variant source trees under `hls/snapshots/` to rebuild P0, P1A and P2A, or use the packaged IPs below for the archived board configurations.
 
 | Experiment | What to read | Executed case | IP package |
 |---|---|---|---|
@@ -49,3 +45,7 @@ Results belong in `experiments/board_validation/`; its README compares all versi
 ## ARM SOFT baseline
 
 See [SOFT](SOFT/README.md) for the CPU implementation, UART client, complete platform handoff, reproduction steps, and measured results.
+
+## Reproduction and submission files
+
+See [P0-P2A reproduction](REPRODUCING.md) for retained HLS source snapshots and portable build commands. `vivado/p0_system.tcl` retains the tested PS/AXI block design; `vivado/build_variant.tcl` can create P0, P1A and P2A without an existing baseline project.
