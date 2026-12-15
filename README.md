@@ -1,26 +1,26 @@
-# MLP_Accelerator
-## Directory layout
-
-- `compute/`: MLP compute core and its public header.
-- `wrapper/`: Single-buffer AXI-Lite wrapper and command/status interface.
-- `tests/`: Compute-core and wrapper testbenches, CSV data and `.inc` initializers. The compute core also uses the sigmoid table in this directory.
-- `software/`: Python reference implementation; its default input directory is `tests/`.
-
+# MLP_Accelerator
+## Directory layout
+
+- `compute/`: MLP compute core and its public header.
+- `wrapper/`: Single-buffer AXI-Lite wrapper and command/status interface.
+- `tests/`: Compute-core and wrapper testbenches, CSV data and `.inc` initializers. The compute core also uses the sigmoid table in this directory.
+- `software/`: Python reference implementation; its default input directory is `tests/`.
+
 ## AXI-Lite wrapper
-
-`mlp_wrapper` is the AXI-Lite top-level function. It calls the existing `mlp` compute core and stores one committed input batch and one weight set in static internal buffers. The argument arrays are transfer windows; each load command copies the selected data into its owned buffer. Weights and inputs remain available until reloaded or reset.
-
-| Command | Value | Operation |
-| --- | --- | --- |
-| `MLP_GET_STATUS` | 0 | Return the current readiness flags. |
-| `MLP_LOAD_WEIGHTS` | 1 | Commit the `2x8` and `1x3` weight matrices; invalidate old results. |
-| `MLP_LOAD_INPUT` | 2 | Commit the `64x7` input matrix; invalidate old results. |
-| `MLP_RUN` | 3 | Infer from committed data and write 64 labels. Both readiness flags must be set. |
-
-The return value is a bitmask: weights ready `0x01`, input ready `0x02`, output valid `0x04`, configuration missing `0x08`, and invalid command `0x10`. Error bits describe the current command. Hardware reset clears the three validity flags. Busy and command completion use the generated `ap_idle` and `ap_done` controls.
-
-ARM submits one command at a time with auto-restart disabled. Write the transfer windows, set the command and start the IP, wait for completion, then read the returned status. Read valid results before reloading data or starting another inference. The same committed batch can be run again without another load.
-
+
+`mlp_wrapper` is the AXI-Lite top-level function. It calls the existing `mlp` compute core and stores one committed input batch and one weight set in static internal buffers. The argument arrays are transfer windows; each load command copies the selected data into its owned buffer. Weights and inputs remain available until reloaded or reset.
+
+| Command | Value | Operation |
+| --- | --- | --- |
+| `MLP_GET_STATUS` | 0 | Return the current readiness flags. |
+| `MLP_LOAD_WEIGHTS` | 1 | Commit the `2x8` and `1x3` weight matrices; invalidate old results. |
+| `MLP_LOAD_INPUT` | 2 | Commit the `64x7` input matrix; invalidate old results. |
+| `MLP_RUN` | 3 | Infer from committed data and write 64 labels. Both readiness flags must be set. |
+
+The return value is a bitmask: weights ready `0x01`, input ready `0x02`, output valid `0x04`, configuration missing `0x08`, and invalid command `0x10`. Error bits describe the current command. Hardware reset clears the three validity flags. Busy and command completion use the generated `ap_idle` and `ap_done` controls.
+
+ARM submits one command at a time with auto-restart disabled. Write the transfer windows, set the command and start the IP, wait for completion, then read the returned status. Read valid results before reloading data or starting another inference. The same committed batch can be run again without another load.
+
 ## Experiments and IP packages
 
 Use the per-variant source trees under `hls/snapshots/` to rebuild P0, P1A and P2A, or use the packaged IPs below for the archived board configurations.
@@ -49,3 +49,9 @@ See [SOFT](SOFT/README.md) for the CPU implementation, UART client, complete pla
 ## Reproduction and submission files
 
 See [P0-P2A reproduction](REPRODUCING.md) for retained HLS source snapshots and portable build commands. `vivado/p0_system.tcl` retains the tested PS/AXI block design; `vivado/build_variant.tcl` can create P0, P1A and P2A without an existing baseline project.
+
+## P3 submission
+
+[Watch the P3 board demo](experiments/board_validation/P3/video/demo.mp4)
+
+[HLS sweep and IP](experiments/P3_chunk_sweep/README.md) | [Vivado design](vivado/p3/README.md) | [ARM and UART](software/arm/p3/README.md) | [Board results and hardware](experiments/board_validation/P3/report.md)

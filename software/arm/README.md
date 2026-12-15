@@ -56,3 +56,7 @@ Weights are loaded once and timed separately. Five warmup batches precede the me
 Times use the Cortex-A9 global timer and `COUNTS_PER_SECOND` from the actual BSP. Timer ticks are not PL clock cycles. The CSV output includes raw total/min/max ticks and approximate mean nanoseconds. RUN timing includes PS/MMIO overhead and is not a direct hardware cycle count. No timer-overhead subtraction is applied.
 
 Use the same CPU/PL clocks, BSP, compiler flags, cache settings, interconnect and repetition count for all three variants. Maintain a 100 MHz PL clock for the planned comparison only if implementation meets timing. A command timeout aborts the application; reset the accelerator before retrying.
+
+## P3 DDR benchmark
+
+See the [P3 ARM application and UART sender](p3/README.md) for the separate Vitis 2024.2 workflow.

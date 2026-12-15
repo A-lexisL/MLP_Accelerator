@@ -1,12 +1,12 @@
 # ARM C benchmark performance
 
-Arty Z7-20; Cortex-A9 650 MHz; PL 100 MHz; global timer 325 MHz; Vitis 2022.1 ARM GCC 11.2.0 with `-O2`. All variants share the same C source, BSP, AXI-Lite register map and dataset.
+P0/P1A/P2A use Arty Z7-20; Cortex-A9 650 MHz; PL 100 MHz; global timer 325 MHz; Vitis 2022.1 ARM GCC 11.2.0 with `-O2`. These three variants share the same C source, BSP, AXI-Lite register map and dataset.
 
 ## Measurement method
 
 Weights are loaded once. Five warmup batches precede 1000 individually timed RUN batches and 1000 individually timed input-to-output batches. Every batch contains the same supplied 64 samples; all labels are checked after every batch.
 
-RUN includes command submission, completion polling and status read with weights/input already committed. Input-to-output timing also includes writing 448 input bytes, LOAD_INPUT and reading 64 output labels. Label checks and UART printing are outside both timed regions. Weight setup, JTAG download and PC-to-board transfer are excluded.
+For P0–P2A, RUN includes command submission, completion polling and status read with weights/input already committed. Input-to-output timing also includes writing 448 input bytes, LOAD_INPUT and reading 64 output labels. Label checks and UART printing are outside both timed regions. Weight setup, JTAG download and PC-to-board transfer are excluded.
 
 Means use `total_ticks / (timer_hz * iterations)`, rather than the integer-rounded `mean_ns` field. Timer ticks are not PL clock cycles.
 
@@ -22,6 +22,10 @@ All captured batches passed the 64-label check.
 | P1A | Input to output | 34.107 | 34.055 | 34.422 | 1.876 |
 | P2A | RUN | 1.694 | 1.671 | 1.800 | 37.783 |
 | P2A | Input to output | 33.525 | 33.523 | 33.742 | 1.909 |
+| P3 | RUN | 8.250 | — | — | 7.757 |
+| P3 | Input to output | 10.403 | — | — | 6.152 |
+
+P3 uses Vivado/Vitis 2024.2, the same clocks and a [separate ARM application](../../software/arm/p3/README.md). Its RUN includes PL DDR transfers. Batch timing adds input copy, flush, output invalidation and readback. The [P3 demo recording](P3/video/demo.mp4) accompanies the experiment. The [benchmark totals](P3/benchmark_summary.txt) support means and throughput. Dashes indicate unrecorded extrema. Compare the complete transactions with the interface and toolchain changes in mind.
 
 ## Analysis
 

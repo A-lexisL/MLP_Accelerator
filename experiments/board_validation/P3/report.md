@@ -6,9 +6,15 @@ P3 keeps P2A's two-neuron hidden parallelism and FIFO-connected hidden/output DA
 
 The wrapper loads sequential input chunks into alternating local buffers A/B. Its DATAFLOW region overlaps loading the next chunk with computing and storing the current chunk. Within each chunk, the hidden and output stages remain connected by a `hidden_pair` stream. Both stages use pipelined sample loops. `valid_sample_count` limits load, compute and store for a short final chunk; the same compute path handles that tail. The 7-2-1 network, unsigned 8-bit data and threshold behavior are retained.
 
+## Build identity
+
+The board configuration uses `MLP_CHUNK_SIZE=16`. See the [Vivado design](../../../vivado/p3/README.md), [XSA and ELF](hardware/) and [ARM application](../../../software/arm/p3/README.md).
+
+Verify the archived handoff from the repository root with `sha256sum -c experiments/board_validation/P3/SHA256SUMS`.
+
 ## HLS results
 
-The HLS comparison below comes from [`../../P3_chunk_sweep/chunk_16/reports/mlp_maxi_wrapper_csynth.rpt`](../../P3_chunk_sweep/chunk_16/reports/mlp_maxi_wrapper_csynth.rpt), the corresponding hidden/output loop reports, and the [chunk-16 CSim/CoSim logs](../../P3_chunk_sweep/chunk_16/logs/). This is the **chunk-16 HLS experiment**, not a separately retained HLS report for the board XSA. Its top is `mlp_maxi_wrapper`, target is `xc7z020-clg400-1`, and tool version is Vitis HLS 2024.2. C Simulation and Verilog Co-Simulation pass with zero testbench mismatches.
+The HLS comparison below comes from [`../../P3_chunk_sweep/chunk_16/reports/mlp_maxi_wrapper_csynth.rpt`](../../P3_chunk_sweep/chunk_16/reports/mlp_maxi_wrapper_csynth.rpt), the corresponding hidden/output loop reports, and the [Verilog CoSim report](../../P3_chunk_sweep/chunk_16/reports/mlp_maxi_wrapper_cosim.rpt). This is the **chunk-16 HLS experiment**, not a separately retained HLS report for the board XSA. Its top is `mlp_maxi_wrapper`, target is `xc7z020-clg400-1`, and tool version is Vitis HLS 2024.2. C Simulation and Verilog Co-Simulation pass with zero testbench mismatches.
 
 | Metric | Chunk-16 HLS value |
 |---|---:|
@@ -19,7 +25,7 @@ The HLS comparison below comes from [`../../P3_chunk_sweep/chunk_16/reports/mlp_
 | Estimated LUT / FF | 6324 / 3464 |
 | Estimated DSP / BRAM_18K | 12 / 4 |
 
-The top report's maximum latency is `34,628,173,954` cycles because the variable sample count produces a very loose bound; it is **not** a measured 64-sample batch latency. The loop latencies above describe at most one 16-sample chunk and cannot be compared directly with P0–P2A's 64-sample loop latencies. The chunk-16 CoSim report records Verilog PASS, latency min/avg/max **42/177/669 cycles** and total execution **1895 cycles** for its multi-transaction testbench; those figures are likewise not a single 64-sample board RUN timing. The Vivado and board measurements below remain separate evidence; the stored artifacts do not establish that this exact chunk-16 HLS build was the exported board IP.
+The top report's maximum latency is `34,628,173,954` cycles because the variable sample count produces a very loose bound; it is **not** a measured 64-sample batch latency. The loop latencies above describe at most one 16-sample chunk and cannot be compared directly with P0–P2A's 64-sample loop latencies. The chunk-16 CoSim report records Verilog PASS, latency min/avg/max **42/177/669 cycles** and total execution **1895 cycles** for its multi-transaction testbench; those figures are likewise not a single 64-sample board RUN timing. The archived chunk-16 IP and integrated Vivado IP have matching RTL and different packaging metadata.
 
 ## Vivado synthesis and implementation
 
@@ -44,7 +50,18 @@ The stored Vitis 2024.2 screenshot shows the Arty Z7-20 Cortex-A9 application re
 BOARD VALIDATION PASS: samples=64 mismatches=0
 ```
 
-Thus 64 predictions were checked with zero mismatches. The screenshot establishes functional board validation. No comparable 1000-batch ARM timing benchmark, P3 first-result latency or measured throughput is recorded in these artifacts.
+All 64 predictions matched the expected labels. The [board demonstration](video/demo.mp4) is the archived recording of the experiment. The [validation screenshot](img/board_validation.png) shows the correctness result. The timing table uses [benchmark totals](benchmark_summary.txt) from the submission checklist.
+
+### ARM benchmark
+
+Five warmups precede 1000 batches per test at 64 samples per batch. Mean microseconds equal total ticks divided by 325,000. Throughput in Msamples/s equals 64 divided by that mean.
+
+| Test | Total ticks | Mean (us) | Throughput (Msamples/s) |
+|---|---:|---:|---:|
+| run_ps_observed | 2,681,351 | 8.250 | 7.757 |
+| batch_input_to_output | 3,381,028 | 10.403 | 6.152 |
+
+RUN includes PL DDR reads and writes. The batch adds CPU input copy, cache maintenance and CPU output copy. Both exclude UART, label checks and weight setup. See [timing boundaries](../../../software/arm/p3/README.md#timing-boundaries).
 
 ## Placement / Images
 

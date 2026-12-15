@@ -1,0 +1,6 @@
+P3 historical benchmark totals
+Source: P3_Final_Submission_File_Organization_Plan.md, section 3.
+Board demonstration: video/demo.mp4
+test,iterations,batch_samples,timer_hz,total_ticks
+run_ps_observed,1000,64,325000000,2681351
+batch_input_to_output,1000,64,325000000,3381028

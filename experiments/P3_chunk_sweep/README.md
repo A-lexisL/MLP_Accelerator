@@ -2,9 +2,16 @@
 
 Compare `MLP_CHUNK_SIZE=4`, `8`, `16`, `32`, and `64` with the same source, top (`mlp_maxi_wrapper`), FPGA (`xc7z020-clg400-1`), and 10 ns clock in Vitis HLS 2024.2. Chunk 64 is the single-chunk control: it cannot overlap loading the next chunk with computing the current chunk.
 
-The separate local components are in `MLP_HLS_BUILD/P3_chunk_sweep/chunk_4`, `chunk_8`, `chunk_16`, `chunk_32`, and `chunk_64`. Each component references the Git repository source directly. The runner saves selected synthesis and CoSim reports under the matching `chunk_<size>/reports/` here, and console output under `chunk_<size>/logs/`. The full generated HLS build stays outside Git.
+From the repository root in a Vitis 2024.2 command prompt use the [portable runner](../../hls/run_p3_chunk_sweep.py) with fresh directories outside Git.
 
-Run `MLP_HLS_BUILD\P3_chunk_sweep\run_chunk_sweep.cmd <size>` from a Windows Command Prompt initialized for Vitis 2024.2 to rerun one case. Without an argument, the script runs 4, 8, 16, 32, then 64. Each case runs CSim, C Synthesis, and Verilog CoSim, stopping at the first failure.
+```bat
+python hls/run_p3_chunk_sweep.py --out C:/build/sweep
+python hls/run_p3_chunk_sweep.py --out C:/build/release --sizes 16 --package
+```
+
+Each case runs CSim, synthesis and Verilog CoSim in sequence, stopping on failure. Reports and logs stay in the external case folder. Use `--config-only` to inspect generated configurations. Historical hls_config.cfg files contain archival machine paths. The runner resolves this checkout and sets both design and testbench chunk flags explicitly.
+
+The [chunk-16 HLS ZIP](chunk_16/IP%20package/mlp_maxi_wrapper.zip) and [Vivado user IP](chunk_16/IP%20package/vivado_user_ip.zip) contain matching RTL. Use the latter for the [tested block design](../../vivado/p3/README.md).
 
 ## Results (Vitis HLS 2024.2)
 
@@ -25,6 +32,6 @@ Chunk 32 passed CSim, synthesis, and Verilog CoSim with zero mismatches. Its 64-
 
 P2A's `mlp` compute module is estimated at 87 cycles after the input has been loaded; this is not a wrapper transaction latency. The P2A CoSim test also has a third valid RUN of 565 cycles after reloading weights. None of these numbers includes PS software preparation, cache maintenance, or board-level interconnect effects.
 
-Chunks 16 and 32 tie for the fastest 64-sample RUN among the five m_axi cases. Chunk 16 is the smaller choice for fixed 64-sample batches; chunk 32 is faster for the particular mix of smaller batches in this testbench. Chunk 16 is 63 cycles faster than chunk 8 (8.6%) and 49 cycles faster than the one-chunk control (6.8%) for the 64-sample RUN. This is an RTL CoSim comparison, not a board-level end-to-end measurement. The 10 ns target and 2.70 ns clock uncertainty leave no margin against the 7.300 ns HLS estimated clock; routed timing still needs verification. P2A's 6.952 ns HLS estimate leaves about 0.348 ns of margin under the same budget.
+Chunks 16 and 32 tie for the fastest 64-sample RUN among the five m_axi cases. Chunk 16 is the smaller choice for fixed 64-sample batches; chunk 32 is faster for the particular mix of smaller batches in this testbench. Chunk 16 is 63 cycles faster than chunk 8 (8.6%) and 49 cycles faster than the one-chunk control (6.8%) for the 64-sample RUN. This is an RTL CoSim comparison, not a board-level end-to-end measurement. The 10 ns target and 2.70 ns clock uncertainty leave no margin against the 7.300 ns HLS estimated clock; see the [P3 routed timing](../board_validation/P3/report.md) for the integrated chunk-16 design. P2A's 6.952 ns HLS estimate leaves about 0.348 ns of margin under the same budget.
 
 The input and output m_axi ports inferred variable-length bursts but remain 8 bits wide in all variants. Changing chunk size did not change datapath II or m_axi width. Larger chunks reduce the number of chunk launches (16, 8, 4, 2, and 1 launches for sizes 4, 8, 16, 32, and 64 respectively), while each load takes longer. The 64-sample RUN measurements favor sizes 16 and 32 equally; resource use favors 16.
