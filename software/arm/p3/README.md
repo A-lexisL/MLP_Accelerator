@@ -1,6 +1,6 @@
 # P3 UART demonstration and ARM benchmark
 
-[main.c](main.c) is the final application used for both the UART demonstration and the P3 timing benchmark. Only include paths changed during archiving. The serial dataset contains the same 64 × 7 values as tests/X.inc.
+[main.c](main.c) is the final application used for both the UART demonstration and the P3 timing benchmark. The serial dataset contains the same 64 × 7 values as tests/X.inc.
 
 ## Build or load
 

@@ -10,8 +10,6 @@ The wrapper loads sequential input chunks into alternating local buffers A/B. It
 
 The board configuration uses `MLP_CHUNK_SIZE=16`. See the [Vivado design](../../../vivado/p3/README.md), [XSA and ELF](hardware/) and [ARM application](../../../software/arm/p3/README.md).
 
-Verify the archived handoff from the repository root with `sha256sum -c experiments/board_validation/P3/SHA256SUMS`.
-
 ## HLS results
 
 The HLS comparison below comes from [`../../P3_chunk_sweep/chunk_16/reports/mlp_maxi_wrapper_csynth.rpt`](../../P3_chunk_sweep/chunk_16/reports/mlp_maxi_wrapper_csynth.rpt), the corresponding hidden/output loop reports, and the [Verilog CoSim report](../../P3_chunk_sweep/chunk_16/reports/mlp_maxi_wrapper_cosim.rpt). This is the **chunk-16 HLS experiment**, not a separately retained HLS report for the board XSA. Its top is `mlp_maxi_wrapper`, target is `xc7z020-clg400-1`, and tool version is Vitis HLS 2024.2. C Simulation and Verilog Co-Simulation pass with zero testbench mismatches.
@@ -50,7 +48,7 @@ The stored Vitis 2024.2 screenshot shows the Arty Z7-20 Cortex-A9 application re
 BOARD VALIDATION PASS: samples=64 mismatches=0
 ```
 
-All 64 predictions matched the expected labels. The [board demonstration](video/demo.mp4) is the archived recording of the experiment. The [validation screenshot](img/board_validation.png) shows the correctness result. The timing table uses [benchmark totals](benchmark_summary.txt) from the submission checklist.
+All 64 predictions matched the expected labels. The [board demonstration](video/demo.mp4) is the archived recording of the experiment. The [validation screenshot](img/board_validation.png) shows the correctness result. The timing table uses [benchmark totals](benchmark_summary.txt).
 
 ### ARM benchmark
 

@@ -9,7 +9,7 @@ python hls/run_p3_chunk_sweep.py --out C:/build/sweep
 python hls/run_p3_chunk_sweep.py --out C:/build/release --sizes 16 --package
 ```
 
-Each case runs CSim, synthesis and Verilog CoSim in sequence, stopping on failure. Reports and logs stay in the external case folder. Use `--config-only` to inspect generated configurations. Historical hls_config.cfg files contain archival machine paths. The runner resolves this checkout and sets both design and testbench chunk flags explicitly.
+Each case runs CSim, synthesis and Verilog CoSim in sequence, stopping on failure. Reports and logs stay in the external case folder. Use `--config-only` to inspect generated configurations. The runner resolves this checkout and sets both design and testbench chunk flags explicitly.
 
 The [chunk-16 HLS ZIP](chunk_16/IP%20package/mlp_maxi_wrapper.zip) and [Vivado user IP](chunk_16/IP%20package/vivado_user_ip.zip) contain matching RTL. Use the latter for the [tested block design](../../vivado/p3/README.md).
 

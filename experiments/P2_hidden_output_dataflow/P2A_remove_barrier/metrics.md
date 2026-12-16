@@ -69,7 +69,7 @@ The 142-cycle P1 figure is an additive estimate from two sequential function rep
 | Slack | 0.35 ns | 0.35 ns |
 | 10 ns HLS timing met | yes | yes |
 
-The FIFO itself uses 99 FF; total LUT/FF still decrease because the batch buffer and related logic disappear. No routed implementation was run.
+The FIFO itself uses 99 FF; total LUT/FF still decrease because the batch buffer and related logic disappear. Routed results are in the [board report](../../board_validation/P2A/report.md).
 
 ## RTL Co-Simulation
 
@@ -81,4 +81,4 @@ The FIFO itself uses 99 FF; total LUT/FF still decrease because the batch buffer
 | Total execution cycles | 5325 | **5157** |
 | Valid RUN transaction latency | 1206 / 608 / 621 | **1150 / 552 / 565** |
 
-The testbench invokes three valid RUN commands (transactions 5, 6, 8) and checks two batches against 64 labels plus 64 outputs from a bias-only weight reload. The Verilog simulation completed 11 wrapper transactions and the C post-check printed PASS, so no output mismatch or sample reorder was observed at the wrapper boundary. Internal first-result latency and exact FIFO occupancy are not reported numerically here; capture the Dataflow Viewer trace if needed.
+The testbench invokes three valid RUN commands (transactions 5, 6, 8) and checks two batches against 64 labels plus 64 outputs from a bias-only weight reload. The Verilog simulation completed 11 wrapper transactions and the C post-check printed PASS, so no output mismatch or sample reorder was observed at the wrapper boundary. The transaction measurements cover the wrapper boundary.

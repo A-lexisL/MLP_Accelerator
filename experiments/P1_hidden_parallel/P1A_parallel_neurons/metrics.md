@@ -61,7 +61,7 @@ The top-level maximum is dominated by the `MLP_LOAD_INPUT` copy path (452-cycle 
 | hidden_matrix | one 8-bit × 128 `ram_2p`, 1 BRAM | two 8-bit × 64 `ram_1p` banks, distributed in FF/LUT; 0 BRAM |
 | SIGMOID_TABLE | 256 × 8 `rom_1p`, 1 BRAM | 256 × 8 `rom_2p`, 1 BRAM, auto-inferred |
 
-The generated storage names for input and weights were cross-checked with array shapes and copy-loop RTL connections. Achieved hidden II=1 and no port-conflict/II warning provide no basis for P1B/P1C.
+The generated storage names for input and weights were cross-checked with array shapes and copy-loop RTL connections. The inferred banking supports hidden II=1 without a port-conflict warning.
 
 ## RTL Co-Simulation
 

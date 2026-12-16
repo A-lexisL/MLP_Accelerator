@@ -13,7 +13,7 @@ def run_case(base, size, package, config_only):
     work = base / f"chunk_{size}"
     work.mkdir(parents=True, exist_ok=False)
     cfg = work / "hls_config.cfg"
-    lines = ["part=xc7z020-clg400-1", "", "[hls]", "clock=10ns", "flow_target=vivado",
+    lines = ["part=xc7z020-clg400-1", "", "[hls]", "clock=10ns", "clock_uncertainty=27%", "flow_target=vivado",
              f"syn.cflags=-DMLP_CHUNK_SIZE={size}", f"tb.cflags=-DMLP_CHUNK_SIZE={size}",
              "syn.top=mlp_maxi_wrapper"]
     for kind, files in [

@@ -52,7 +52,7 @@ P2A achieves a 1.742x PS-observed RUN speedup over P0, while complete batch late
 
 ## P3 board validation
 
-P3's Vitis 2024.2 capture on Arty Z7-20 reports `BOARD VALIDATION PASS: samples=64 mismatches=0`: 64 Cortex-A9-controlled DDR input/output predictions matched the expected labels. Watch the [P3 board demonstration](P3/video/demo.mp4). The timing table uses [benchmark totals](P3/benchmark_summary.txt) from the submission checklist. The shorter batch and longer RUN reflect different transfer boundaries and toolchains. See [P3 board report](P3/report.md) and its [validation image](P3/img/board_validation.png).
+P3's Vitis 2024.2 capture on Arty Z7-20 reports `BOARD VALIDATION PASS: samples=64 mismatches=0`: 64 Cortex-A9-controlled DDR input/output predictions matched the expected labels. Watch the [P3 board demonstration](P3/video/demo.mp4). The timing table uses [benchmark totals](P3/benchmark_summary.txt). The shorter batch and longer RUN reflect different transfer boundaries and toolchains. See [P3 board report](P3/report.md) and its [validation image](P3/img/board_validation.png).
 
 ## Placement comparison
 
